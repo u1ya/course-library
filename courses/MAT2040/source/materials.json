@@ -1,0 +1,541 @@
+[
+  {
+    "title": "Assignment 01",
+    "category": "assignments",
+    "path": "materials/assignments/Assignment-01.pdf",
+    "original": "xid-12470229_1.pdf",
+    "pages": 4,
+    "sha256": "80d9ce879fa3048c7ba455c28329a41957554425741baf84ee0a811551258940"
+  },
+  {
+    "title": "Assignment 01 - Solutions",
+    "category": "assignments",
+    "path": "materials/assignments/Assignment-01---Solutions.pdf",
+    "original": "xid-12530297_1.pdf",
+    "pages": 13,
+    "sha256": "68dac532774105c62d3b9eaf4f50f0a834df6af428c103fcd8445bcd06706a53"
+  },
+  {
+    "title": "Assignment 02",
+    "category": "assignments",
+    "path": "materials/assignments/Assignment-02.pdf",
+    "original": "xid-12531101_1.pdf",
+    "pages": 4,
+    "sha256": "589c63eb5328f259cc19e3b8b794aafda2e50a1212da6a7de0ed4ab1b5e66a30"
+  },
+  {
+    "title": "Assignment 02 - Solutions",
+    "category": "assignments",
+    "path": "materials/assignments/Assignment-02---Solutions.pdf",
+    "original": "xid-12675897_1.pdf",
+    "pages": 12,
+    "sha256": "fbac52687ceb73d7b110f477d629f4781d43687febb11868fcbb09a97b0a8d5c"
+  },
+  {
+    "title": "Assignment 03",
+    "category": "assignments",
+    "path": "materials/assignments/Assignment-03.pdf",
+    "original": "xid-12680053_1.pdf",
+    "pages": 4,
+    "sha256": "1393bb4c57fc540ff7c12c58e202529337f7e8f3b4bf4b56e3bd761c1f09dbcb"
+  },
+  {
+    "title": "Assignment 03 - Solutions",
+    "category": "assignments",
+    "path": "materials/assignments/Assignment-03---Solutions.pdf",
+    "original": "xid-12845084_1.pdf",
+    "pages": 14,
+    "sha256": "af1fcf46024f02fed5c4d7f5cd6d60f2b685922fe1fa5272186db6303a6d26a5"
+  },
+  {
+    "title": "Assignment 04",
+    "category": "assignments",
+    "path": "materials/assignments/Assignment-04.pdf",
+    "original": "xid-12780424_1.pdf",
+    "pages": 3,
+    "sha256": "d34f2429b12451eb596d765749e957786aa2dfe31d0da2d43f1adc13f71e040c"
+  },
+  {
+    "title": "Assignment 04 - Solutions",
+    "category": "assignments",
+    "path": "materials/assignments/Assignment-04---Solutions.pdf",
+    "original": "xid-12891965_1.pdf",
+    "pages": 14,
+    "sha256": "fb4dc43768502d888a9a22b7c8ba3998bca0f8c7d6cbfd8fb9887796f8967cb5"
+  },
+  {
+    "title": "Assignment 05",
+    "category": "assignments",
+    "path": "materials/assignments/Assignment-05.pdf",
+    "original": "xid-12969915_1.pdf",
+    "pages": 5,
+    "sha256": "5c292deff4f05dd9cba080c39f1de7c528401fac37c87b7fbd03a060ca38465a"
+  },
+  {
+    "title": "Assignment 05 - Solutions",
+    "category": "assignments",
+    "path": "materials/assignments/Assignment-05---Solutions.pdf",
+    "original": "xid-13114640_1.pdf",
+    "pages": 13,
+    "sha256": "c8b5db6273ab2d1f3a8a6f127d06a72a44a20ee83d2165172271cf0bf23b5403"
+  },
+  {
+    "title": "Assignment 06",
+    "category": "assignments",
+    "path": "materials/assignments/Assignment-06.pdf",
+    "original": "xid-13092489_1.pdf",
+    "pages": 4,
+    "sha256": "9393d1e56f68b83f73d02065bec32161f4b47557753030fe25c828864e20b864"
+  },
+  {
+    "title": "Assignment 06 - Solutions",
+    "category": "assignments",
+    "path": "materials/assignments/Assignment-06---Solutions.pdf",
+    "original": "xid-13163801_1.pdf",
+    "pages": 15,
+    "sha256": "cbbe162fe5b28a20af8a5819a5406ccdec0af9d28ceafbb63309df07211813c9"
+  },
+  {
+    "title": "Assignment 07",
+    "category": "assignments",
+    "path": "materials/assignments/Assignment-07.pdf",
+    "original": "xid-13182488_1.pdf",
+    "pages": 3,
+    "sha256": "95f4e42a545e8468a6e56f869fa56fdc7184321d23232dc35b24a26ef74e75a6"
+  },
+  {
+    "title": "Assignment 07 - Solutions",
+    "category": "assignments",
+    "path": "materials/assignments/Assignment-07---Solutions.pdf",
+    "original": "xid-13387076_1.pdf",
+    "pages": 9,
+    "sha256": "5fd08de8e891ce881d474ed83e175df3ff600fbae47365de653e2220b7406ec5"
+  },
+  {
+    "title": "Assignment 08",
+    "category": "assignments",
+    "path": "materials/assignments/Assignment-08.pdf",
+    "original": "xid-13331287_1.pdf",
+    "pages": 3,
+    "sha256": "66ec61a77773c54ed631c68acb87604259215cd9ff474bf05c860b3cf436e1e7"
+  },
+  {
+    "title": "Assignment 09",
+    "category": "assignments",
+    "path": "materials/assignments/Assignment-09.pdf",
+    "original": "xid-13360492_1.pdf",
+    "pages": 3,
+    "sha256": "7a3f6d8e94ae49285bd91ad750ed98ee77ff473ceb25d89779ecf53851f2d172"
+  },
+  {
+    "title": "Tutorial 01",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-01.pdf",
+    "original": "xid-12487282_1.pdf",
+    "pages": 6,
+    "sha256": "327015cff9a7a6e4c06182277a48de27daf131f78714d1486032c03c372c810f"
+  },
+  {
+    "title": "Tutorial 01 - Solutions",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-01---Solutions.pdf",
+    "original": "xid-12487283_1.pdf",
+    "pages": 14,
+    "sha256": "5f6ba0edd8b2115a31eb541e9a0e4f703f5253be1bc7e44a7d0660f865ca6e60"
+  },
+  {
+    "title": "Tutorial 02",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-02.pdf",
+    "original": "xid-12541684_1.pdf",
+    "pages": 6,
+    "sha256": "b056e7f72a980f9119e9a2e8a2619394911f065342233be2323c602e1c82b532"
+  },
+  {
+    "title": "Tutorial 02 - Solutions",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-02---Solutions.pdf",
+    "original": "xid-12541685_1.pdf",
+    "pages": 11,
+    "sha256": "6c1e535926dbd416c14b9cf78bdd3ffa02b841b6f690a72f6c6f46692b228324"
+  },
+  {
+    "title": "Tutorial 03",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-03.pdf",
+    "original": "xid-12638044_1.pdf",
+    "pages": 6,
+    "sha256": "7f567ae488b0bccf7f03d49d71daa13123566602edda13894f26f934f6075070"
+  },
+  {
+    "title": "Tutorial 03 - Solutions",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-03---Solutions.pdf",
+    "original": "xid-12638045_1.pdf",
+    "pages": 14,
+    "sha256": "122f68e3075f344e51a417e7205b1a9b197496eadd9452916ce9a388d564a574"
+  },
+  {
+    "title": "Tutorial 04",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-04.pdf",
+    "original": "xid-12717473_1.pdf",
+    "pages": 6,
+    "sha256": "c8408753562b6e8af2631003dc8a951b94567584b05d385151c287a618858d9e"
+  },
+  {
+    "title": "Tutorial 04 - Solutions",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-04---Solutions.pdf",
+    "original": "xid-12717474_1.pdf",
+    "pages": 15,
+    "sha256": "b07d31664a4784fa6af8b3e829283cec26d8d945ca4d318a582bca64b5996b33"
+  },
+  {
+    "title": "Tutorial 05 - Solutions",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-05---Solutions.pdf",
+    "original": "xid-12804773_1.pdf",
+    "pages": 12,
+    "sha256": "c5549c51aeb82e0434d6e29c02d2e6b63af65faaa0143dbbc887e204ddaa4373"
+  },
+  {
+    "title": "Tutorial 05",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-05.pdf",
+    "original": "xid-12804774_1.pdf",
+    "pages": 5,
+    "sha256": "260fd67921a5837db6a5426b63247db8165ea5a22c556916b7c8ad2b5eb22be7"
+  },
+  {
+    "title": "Tutorial 06",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-06.pdf",
+    "original": "xid-12880866_1.pdf",
+    "pages": 6,
+    "sha256": "55cb4c7e64b083efaa8b879185c0f2aadc667eedb00b5335d849e036f4194ae8"
+  },
+  {
+    "title": "Tutorial 06 - Solutions",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-06---Solutions.pdf",
+    "original": "xid-12880867_1.pdf",
+    "pages": 17,
+    "sha256": "fcd0d9d63c5442db50acef269d61ea60d55a9e17fa343806b393a5cd520bbc3a"
+  },
+  {
+    "title": "Tutorial 07 - Solutions",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-07---Solutions.pdf",
+    "original": "xid-12970960_1.pdf",
+    "pages": 12,
+    "sha256": "3dfe375aeb48d9e01360434d928679a1f9f1f4e3333a255d6791d8b662fec239"
+  },
+  {
+    "title": "Tutorial 07",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-07.pdf",
+    "original": "xid-12970961_1.pdf",
+    "pages": 6,
+    "sha256": "b25b59fb36085148cc618ccaa78adf6ea1e55e9c8b203f735b65b36236acd5ab"
+  },
+  {
+    "title": "Tutorial 08",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-08.pdf",
+    "original": "xid-13042377_1.pdf",
+    "pages": 5,
+    "sha256": "e9ef1462cc91df59c878af69cf1492c9447b0d338ce1c4e874b713e17f7eec16"
+  },
+  {
+    "title": "Tutorial 08 - Solutions",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-08---Solutions.pdf",
+    "original": "xid-13042378_1.pdf",
+    "pages": 14,
+    "sha256": "b5a48128d4f36894a23f16a44fa4f78adf67c53d83b4bf95a48c74907ae72713"
+  },
+  {
+    "title": "Tutorial 09",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-09.pdf",
+    "original": "xid-13188892_1.pdf",
+    "pages": 5,
+    "sha256": "559ec98e8e47c1e971ba3d122d0cc14e8d17926bc430fba941bae6642fa927bd"
+  },
+  {
+    "title": "Tutorial 09 - Solutions",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-09---Solutions.pdf",
+    "original": "xid-13188893_1.pdf",
+    "pages": 12,
+    "sha256": "7ce6e8192e00e2f4202e5ff9c00258ebe69266186fe0d6ecd39a1450835c174c"
+  },
+  {
+    "title": "Tutorial 10",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-10.pdf",
+    "original": "xid-13236970_1.pdf",
+    "pages": 6,
+    "sha256": "69d891765e099d277de23aefda0aae5b2dbab6165ce4561d68e02bb7707cb16d"
+  },
+  {
+    "title": "Tutorial 10 - Solutions",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-10---Solutions.pdf",
+    "original": "xid-13236971_1.pdf",
+    "pages": 17,
+    "sha256": "d96b3471f971fccdf7012c6315da1dbc6fe22ddd35fb98b39a1729487f9525bb"
+  },
+  {
+    "title": "Tutorial 11",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-11.pdf",
+    "original": "xid-13300382_1.pdf",
+    "pages": 6,
+    "sha256": "0dd437ff41bf6ea97aa67331f57eb8305bf61e8641631f68e1d221abdcfe203d"
+  },
+  {
+    "title": "Tutorial 11 - Solutions",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-11---Solutions.pdf",
+    "original": "xid-13300383_1.pdf",
+    "pages": 16,
+    "sha256": "0eeeb07d461552b1b6eb6cbe90962a85dc68d6b20e380b60ec699f74aa45b54f"
+  },
+  {
+    "title": "Tutorial 13",
+    "category": "tutorials",
+    "path": "materials/tutorials/Tutorial-13.pdf",
+    "original": "xid-13387071_1.pdf",
+    "pages": 6,
+    "sha256": "99b38f1d654a16e1996d6541c50785786e69bf1b1b9f8c77d66710d3b5993a08"
+  },
+  {
+    "title": "Lecture 01 - Linear systems I",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-01---Linear-systems-I.pdf",
+    "original": "xid-12484259_1.pdf",
+    "pages": 4,
+    "sha256": "fb603f9092e3a3bf8bdd15294206efd4e8ee0c02e2bb4bd1f1f323d9a23ca4d0"
+  },
+  {
+    "title": "Lecture 02 - REF and RREF",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-02---REF-and-RREF.pdf",
+    "original": "xid-12484260_1.pdf",
+    "pages": 6,
+    "sha256": "5fb9014846fc3f61ac0f341b463e172e1a71466b18e817c857ffaa47bcaf0c8d"
+  },
+  {
+    "title": "Lecture 03 - Matrix algebra",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-03---Matrix-algebra.pdf",
+    "original": "xid-12484261_1.pdf",
+    "pages": 6,
+    "sha256": "4cbdee0a8c1d79782f2f8f02751df8ab4ec8a524233615486c014ec13bf6953c"
+  },
+  {
+    "title": "Lecture 04 - Matrix inverse I",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-04---Matrix-inverse-I.pdf",
+    "original": "xid-12514706_1.pdf",
+    "pages": 4,
+    "sha256": "1a45630c34acc7945fb37dc1f31b6f0c2d8f3af8177daf2fe60cf9ee0282669f"
+  },
+  {
+    "title": "Lecture 05 - Matrix inverse II",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-05---Matrix-inverse-II.pdf",
+    "original": "xid-12571245_1.pdf",
+    "pages": 4,
+    "sha256": "9abd4508a3fda2c9013d29c026c8de2b8788790fda892dc0007912e033d80497"
+  },
+  {
+    "title": "Lecture 06 - LU decomposition",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-06---LU-decomposition.pdf",
+    "original": "xid-12571247_1.pdf",
+    "pages": 4,
+    "sha256": "99f37738657516aa0d364019608bd2b6bfcefed2600d544285c279148c89d087"
+  },
+  {
+    "title": "Lecture 07 - Vectors",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-07---Vectors.pdf",
+    "original": "xid-12629200_1.pdf",
+    "pages": 6,
+    "sha256": "712b976151030bf27f4b05b9e1fdbba9dbf1c5192fe5fd40613a95cd5a4a4317"
+  },
+  {
+    "title": "Lecture 08 - Vector spaces I",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-08---Vector-spaces-I.pdf",
+    "original": "xid-12704703_1.pdf",
+    "pages": 4,
+    "sha256": "8e50af51c122c8ef5fce049db99e2d3dfe21211ce23f2ea729902cc18a3093d3"
+  },
+  {
+    "title": "Lecture 09 - Vector spaces II",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-09---Vector-spaces-II.pdf",
+    "original": "xid-12704707_1.pdf",
+    "pages": 4,
+    "sha256": "9c0e2e0ca930b38cb603f7d532bbbc353c8916bad4a8dbecb103db2f0fe42a34"
+  },
+  {
+    "title": "Lecture 10 - Basis",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-10---Basis.pdf",
+    "original": "xid-12768353_1.pdf",
+    "pages": 6,
+    "sha256": "7dd9f614d78c3b2b479cdc27c9291a30817019efe4210ffc3f41d5a16a03b8a1"
+  },
+  {
+    "title": "Lecture 11 - Null and column space",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-11---Null-and-column-space.pdf",
+    "original": "xid-12793558_1.pdf",
+    "pages": 4,
+    "sha256": "d5ea034add3aa55c3f786d7b5ddbb7ac830ec2a7edb73c04cd754c6ca7b0581d"
+  },
+  {
+    "title": "Lecture 12 - Row space",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-12---Row-space.pdf",
+    "original": "xid-12793559_1.pdf",
+    "pages": 6,
+    "sha256": "c8e0447cf881953fa899b1f79198a6fa90142b2bbd63102b94787086e09f1b8a"
+  },
+  {
+    "title": "Lecture 13 - Determinants I",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-13---Determinants-I.pdf",
+    "original": "xid-12955263_1.pdf",
+    "pages": 6,
+    "sha256": "8db2d2bfeba03acee0d87bffae0579603620159ebeb244ce54f9a97ce086c6e0"
+  },
+  {
+    "title": "Lecture 14 - Determinants II",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-14---Determinants-II.pdf",
+    "original": "xid-13008914_1.pdf",
+    "pages": 4,
+    "sha256": "bcde165ce851e08ca129a8df9792bea98c90a0f862e4dd3e1ead304dced69a39"
+  },
+  {
+    "title": "Lecture 15 - Leibniz formula",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-15---Leibniz-formula.pdf",
+    "original": "xid-13022877_1.pdf",
+    "pages": 2,
+    "sha256": "49b528165873154cba2ca1e1060a372d63ee0117f7efda3f74f83316ea5c922e"
+  },
+  {
+    "title": "Lecture 16 - Linear transformations I",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-16---Linear-transformations-I.pdf",
+    "original": "xid-13022882_1.pdf",
+    "pages": 4,
+    "sha256": "cebe2372f0d8e2f02306554b00be720997d9c0e0aa8dad265d2f76875a8a420a"
+  },
+  {
+    "title": "Lecture 17 - Matrix representation",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-17---Matrix-representation.pdf",
+    "original": "xid-13022888_1.pdf",
+    "pages": 4,
+    "sha256": "cb0516748f36fc44a38a8e750e6bbd26ac744c6b2ce7a704a3090a4b36c70ed3"
+  },
+  {
+    "title": "Lecture 18 - Orthogonality I",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-18---Orthogonality-I.pdf",
+    "original": "xid-13153260_1.pdf",
+    "pages": 6,
+    "sha256": "ba690713cb3dc37895fc5b14d82f10e2bcda970ef5962f3970895bfe03d45e87"
+  },
+  {
+    "title": "Lecture 19 - Direct sums and projections",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-19---Direct-sums-and-projections.pdf",
+    "original": "xid-13153261_1.pdf",
+    "pages": 6,
+    "sha256": "3daf24c0019b4093785f0ba23fbd7712fbbf820498c8307efc9852645919f771"
+  },
+  {
+    "title": "Lecture 20 - Inner products",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-20---Inner-products.pdf",
+    "original": "xid-13153262_1.pdf",
+    "pages": 6,
+    "sha256": "209e391534c760418991e64707c71380dba2721210ec9597088e035698c169a2"
+  },
+  {
+    "title": "Lecture 21 - Gram-Schmidt and QR",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-21---Gram-Schmidt-and-QR.pdf",
+    "original": "xid-13153266_1.pdf",
+    "pages": 4,
+    "sha256": "4e164890d41afe4faa9a90d0cde2d24c758ff7fcbac7d8e85c9537f4f3dfac3f"
+  },
+  {
+    "title": "Lecture 22 - Eigenvalues",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-22---Eigenvalues.pdf",
+    "original": "xid-13275644_1.pdf",
+    "pages": 5,
+    "sha256": "6e9f7c5e1df5131b463a1f13ca79f5feb701907a32012fb0d8373158d72dd3a7"
+  },
+  {
+    "title": "Lecture 23 - Diagonalization",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-23---Diagonalization.pdf",
+    "original": "xid-13275649_1.pdf",
+    "pages": 6,
+    "sha256": "68f5a642c25858abcf5b0e14f402ef24df2fbb983a75f1908434a608e6f570aa"
+  },
+  {
+    "title": "Lecture 24 - Quadratic forms",
+    "category": "lectures",
+    "path": "materials/lectures/Lecture-24---Quadratic-forms.pdf",
+    "original": "xid-13275654_1.pdf",
+    "pages": 4,
+    "sha256": "50233c976fcf9603bdcb862ba4fe1c7c85145a403d9bd5e9cd8a31150923ce47"
+  },
+  {
+    "title": "MAT2040 (2)",
+    "category": "additional",
+    "path": "materials/additional/MAT2040 (2).pdf",
+    "original": "MAT2040 (2).pdf",
+    "sha256": "61923d04878b813cba6a5f580eb63480bed689c3d6a9c95da1ba15d75af3d38c"
+  },
+  {
+    "title": "MAT2040",
+    "category": "additional",
+    "path": "materials/additional/MAT2040.pdf",
+    "original": "MAT2040.pdf",
+    "sha256": "00a9ad5d8905e10aadf1a80f3ad5e66f36311f28b5a4c60924df609c65b4c861"
+  },
+  {
+    "title": "MAT2040_final_sample",
+    "category": "exams",
+    "path": "materials/exams/MAT2040_final_sample.pdf",
+    "original": "MAT2040_final_sample.pdf",
+    "sha256": "a14059c9d6602ca29f75ad6e3eafa9254f8f9ada6a1733b262c29cec5bf8fde9"
+  },
+  {
+    "title": "MAT2040_HW5_Questions",
+    "category": "additional",
+    "path": "materials/additional/MAT2040_HW5_Questions.pdf",
+    "original": "MAT2040_HW5_Questions.pdf",
+    "sha256": "50e1349e89e4533a468033d34e010800fdf8f3f273cb297a32ec4cfe25742171"
+  },
+  {
+    "title": "MAT2040_midterm_sample (1)",
+    "category": "exams",
+    "path": "materials/exams/MAT2040_midterm_sample (1).pdf",
+    "original": "MAT2040_midterm_sample (1).pdf",
+    "sha256": "09c9d3df65dc724576af5d08a490bbb0eac50d06f32f3a2dfd12427a8ef2795f"
+  }
+]

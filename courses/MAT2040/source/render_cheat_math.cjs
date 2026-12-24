@@ -1,0 +1,10 @@
+const fs=require('fs'),vm=require('vm');
+const ref=fs.readFileSync('../../Telegram Desktop/Calc1-Ace-MAT1001-Prep.html','utf8');
+const script=[...ref.matchAll(/<script>([\s\S]*?)<\/script>/g)][0][1];
+const context=vm.createContext({console});
+vm.runInContext(script,context);
+const formulas=JSON.parse(fs.readFileSync('cheat-formulas.json','utf8'));
+const output={};
+for(const tex of formulas)output[tex]=context.katex.renderToString(tex,{throwOnError:true,strict:false});
+fs.writeFileSync('cheat-math.json',JSON.stringify(output));
+console.log('Validated and rendered',formulas.length,'unique formulas');

@@ -1,0 +1,132 @@
+MAT2040 Linear Algebra Final Exam
+SSE, CUHK(SZ)
+Dec 20, 2023
+Seat No.: Student ID:
+i. The exam contains 11 questions. Answer all the questions in the
+Answer Book.
+ii. Unless otherwise speciﬁed, be sure to give full explanations for
+your answers. The correct reasoning alone is worth more credit
+than the correct answer by itself.
+Table of Notations
+R the set of real numbers
+without otherwise speciﬁed, all matrices have entries from R
+Pn the set of all polynomial with degree less or equal to n
+Rn the set of all (column) vectors of n entries from R
+the n-dimensional Euclidean vector spaces
+0 the zero vector or the all zero matrix, whose size is implied in the context or
+speciﬁed in the subscript
+In the n×n identity matrix
+AT the transpose of matrix A
+det(A),|A| the determinant of matrix A
+Col(A) the column space of matrix A
+Null(A) the null space of matrix A
+Span(A) linear span of the set of vectors A
+rank(A) rank of a matrix A
+dim(V) dimension of a vector space V
+adj(A) adjoint matrix of A
+[x]B the coordinate vector of x with respect to the basis B
+C[a,b ] the set of all the continuous functions deﬁned on the closed interval [ a,b ]
+1
+
+1. (8 points)
+A =
+
+
+1 b b
+b 1 b
+b b 1
+
+,
+where b is a given real number.
+(a) (6 points) Compute the determinant of A.
+(b) (2 points) Find the conditions of b such that A is singular.
+2. (10 points) Deﬁne L : R3→ R3 by
+L(x) =
+
+
+x1− 2x2
+3x1 + 4x3
+2x1 + 5x2−x3
+
+.
+(a) (4 points) Show that L is a linear transformation.
+(b) (6 points) Let E ={w1, w2, w3} be a basis of R3, where
+w1 =
+
+
+1
+0
+0
+
+, w2 =
+
+
+1
+1
+0
+
+, w3 =
+
+
+1
+1
+1
+
+.
+Find the matrix representation of L with respect to the basis E of R3 (takingE
+as the basis for both domain and co-domain).
+3. (14 points) Please solve the following questions related to least-square method.
+(a) (6 points) Consider the following data points
+(x,y ) = (0, 2), (1, 3), (2, 3), (3, 4)
+and ﬁt the data points using the linear model y =c0 +c1x with the least-square
+method. Determine c0 and c1.
+(b) (8 points) Given the inconsistent linear system Ax = b,where A∈ Rm×n, b∈
+Rm and rank(A)=n. Consider the least-square solution ˆ xof the linear system.
+Find the projection vector p of b onto Col(A). Show that the projection matrix
+P satisﬁes (Im−P )2 =Im−P .
+4. (14 points) Let
+A =
+
+
+1 1 −1
+1 0 2
+1 1 0
+1 0 1
+
+,
+where the columns of A are linearly independent.
+MAT2040 Final Exam, Page 2 of 3 Dec 20, 2023
+
+(a) (8 points) Use the Gram-Schmidt process to ﬁnd an orthonormal basis for the
+column space of A.
+(b) (6 points) Decompose A into a product QR, where Q has an orthonormal set
+of column vectors and R is an upper triangular matrix.
+5. (14 points) Given a symmetric matrix A∈ R3×3 which the sum of each row equal
+to 3. And x1 = [−1, 0, 1]T , x2 = [0,−1, 1]T are two linearly independent solutions of
+the homogeneous linear system Ax = 0.
+(a) (4 points) Get all eigenvalues of A.
+(b) (6 points) Find an orthogonal matrix Q and diagonal matrix Λ withQTAQ = Λ.
+(c) (4 points) Find A4.
+6. (10 points) Let A be the real symmetric matrix associated with the following quadrat-
+ic form:
+Q(x1,x 2,x 3) = 2x21 + 2x22 + 2x23− 2x1x2− 2x2x3.
+(a) (4 points) Find the matrix A.
+(b) (6 points) Is the matrix A positive deﬁnite? Please justify your answer.
+7. (6 points) Suppose A is an n×n real matrix such that A3 = A, and let λ be an
+eigenvalue ofA. Show that λ must be either 0, 1, or −1.
+8. (6 points) Let λ1,λ 2 be two distinct eigenvalues of an n×n real matrix A, x1 is the
+eigenvector of matrix A belonging to the eigenvalue λ1, and x2 is the eigenvector of
+matrix A belonging to the eigenvalue λ2. Show that x1 + x2 is not an eigenvector of
+the matrix A.
+9. (8 points) Let A∈ Rn×n be a diagonalizable matrix, and suppose the characteristic
+polynomial ofA ispA(λ) = det(A−λI) = (−1)nλn +an−1λn−1 +··· +a1λ+a0, where
+ai∈ R,i = 0,··· ,n− 1.
+(a) (6 points) Show that ( −1)nAn +an−1An−1 +··· +a1A +a0In =O (O denotes
+the zero matrix).
+(b) (2 points) If det( A)⁄= 0, then ﬁnd A−1.
+10. (6 points) Let A∈ Rn×n, AT = A, and A is positive deﬁnite. Show that there is
+a positive deﬁnite matrix B∈ Rn×n such that B2 = A. (Hint: using the Spectral
+Theorem)
+11. (4 points) Let A∈ Rn×n and AT =A, show that there exists a real number t0 such
+that tIn +A is positive deﬁnite when t>t 0.
+MAT2040 Final Exam, Page 3 of 3 Dec 20, 2023

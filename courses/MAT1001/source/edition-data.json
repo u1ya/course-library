@@ -1,0 +1,5053 @@
+{
+  "statements": [
+    {
+      "id": "s-2-1-56-0",
+      "sid": "2.1",
+      "page": 56,
+      "kind": "Rule",
+      "title": "Average Speed",
+      "label": "Rule",
+      "text": "Average Speed\n\nWhen ƒ(t) measures the distance traveled at time t,\n\nAverage speed over 3 t1, t2 4 = distance traveled\n\nelapsed time = ƒ(t2) - ƒ(t1)\n\nt2 - t1",
+      "image": "assets/statements/s-2-1-56-0.webp",
+      "width": 1094,
+      "height": 231,
+      "bounds": [
+        236.75,
+        170.7239990234375,
+        597.25,
+        243.5240020751953
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-2-1-58-1",
+      "sid": "2.1",
+      "page": 58,
+      "kind": "Definition",
+      "title": "Average Rate of Change",
+      "label": "Definition",
+      "text": "DEFINITION The average rate of change of y = ƒ(x) with respect to x over \n\nthe interval 3x1, x2 4 is\n\n∆y\n\n∆x = ƒ(x2) - ƒ(x1)\n\nx2 - x1 = ƒ(x1 + h) - ƒ(x1)\n\nh , h ≠ 0.",
+      "image": "assets/statements/s-2-1-58-1.webp",
+      "width": 1094,
+      "height": 240,
+      "bounds": [
+        236.75,
+        339.50799560546875,
+        597.25,
+        415.7080078125
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-2-2-66-3",
+      "sid": "2.2",
+      "page": 66,
+      "kind": "Theorem",
+      "title": "Limit Laws",
+      "label": "THEOREM 1",
+      "text": "THEOREM 1—Limit Laws\n\nIf L, M, c, and k are real numbers and\n\nlim\n\nxSc\n\nƒ(x) = L and lim\n\nxSc\n\ng(x) = M, then\n\n1. Sum Rule: lim\n\nxSc\n\n(ƒ(x) + g(x)) = L + M\n\n2. Difference Rule: lim\n\nxSc\n\n(ƒ(x) - g(x)) = L - M\n\n3. Constant Multiple Rule: lim\n\nxSc\n\n(k # ƒ(x)) = k # L\n\n4. Product Rule: lim\n\nxSc\n\n(ƒ(x) # g(x)) = L # M\n\n5. Quotient Rule: lim\n\nxSc\n\nƒ(x)\n\ng(x) = L\n\nM, M ≠ 0\n\n6. Power Rule: lim\n\nxSc\n\n3ƒ(x)4 n = Ln, n a positive integer\n\n7. Root Rule: lim\n\nxSc\n\n2\n\nn ƒ(x) = 2n L = L1>n\n\n, n a positive integer\n\n(If n is even, we assume that ƒ(x) Ú 0 for x in an interval containing c.)",
+      "image": "assets/statements/s-2-2-66-3.webp",
+      "width": 1094,
+      "height": 746,
+      "bounds": [
+        236.75,
+        392.9620056152344,
+        597.25,
+        637.5180053710938
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-2-2-67-4",
+      "sid": "2.2",
+      "page": 67,
+      "kind": "Theorem",
+      "title": "Limits of Polynomials",
+      "label": "THEOREM 2",
+      "text": "THEOREM 2—Limits of Polynomials\n\nIf P(x) = anxn + an-1xn-1 + g + a0, then\n\nlim\n\nxSc\n\nP(x) = P(c) = ancn + an-1cn-1 + g + a0.",
+      "image": "assets/statements/s-2-2-67-4.webp",
+      "width": 1094,
+      "height": 212,
+      "bounds": [
+        260.75,
+        315.0589904785156,
+        621.25,
+        381.6189880371094
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-2-2-67-5",
+      "sid": "2.2",
+      "page": 67,
+      "kind": "Theorem",
+      "title": "Limits of Rational Functions",
+      "label": "THEOREM 3",
+      "text": "THEOREM 3—Limits of Rational Functions\n\nIf P(x) and Q(x) are polynomials and Q(c) ≠ 0, then\n\nlim\n\nxSc\n\nP(x)\n\nQ(x) = P(c)Q(c)\n\n.",
+      "image": "assets/statements/s-2-2-67-5.webp",
+      "width": 1094,
+      "height": 233,
+      "bounds": [
+        260.75,
+        222.98500061035156,
+        621.25,
+        296.625
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-2-2-70-6",
+      "sid": "2.2",
+      "page": 70,
+      "kind": "Theorem",
+      "title": "The Sandwich Theorem",
+      "label": "THEOREM 4",
+      "text": "THEOREM 4—The Sandwich Theorem\n\nSuppose that g(x) … ƒ(x) … h(x) for all x in some open interval containing c, \n\nexcept possibly at x = c itself. Suppose also that\n\nlim\n\nxSc\n\ng(x) = lim\n\nxSc\n\nh(x) = L.\n\nThen lim\n\nxSc\n\nƒ(x) = L.",
+      "image": "assets/statements/s-2-2-70-6.webp",
+      "width": 1094,
+      "height": 313,
+      "bounds": [
+        236.75,
+        648.25,
+        597.25,
+        748.75
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-2-3-75-7",
+      "sid": "2.3",
+      "page": 75,
+      "kind": "Definition",
+      "title": "Precise Definition of a Limit (ε–δ)",
+      "label": "Definition",
+      "text": "DEFINITION Let ƒ(x) be defined on an open interval about c, except possibly at c\n\nitself. We say that the limit of ƒ(x) as x approaches c is the number L, and write\n\nlim\n\nxSc\n\nƒ(x) = L,\n\nif, for every number e 7 0, there exists a corresponding number d 7 0 such that\n\n\u0018 ƒ(x) - L \u0018 6 e whenever 0 6 \u0018 x - c \u0018 6 d.",
+      "image": "assets/statements/s-2-3-75-7.webp",
+      "width": 1095,
+      "height": 317,
+      "bounds": [
+        260.2489013671875,
+        393.4106140136719,
+        621.2510986328125,
+        494.93560791015625
+      ],
+      "supplement": true
+    },
+    {
+      "id": "s-2-4-84-8",
+      "sid": "2.4",
+      "page": 84,
+      "kind": "Theorem",
+      "title": "Two-Sided Limits and One-Sided Limits",
+      "label": "THEOREM 6",
+      "text": "THEOREM 6 Suppose that a function f is defined on an open interval \n\ncontaining c, except perhaps at c itself. Then ƒ(x) has a limit as x approaches c\n\nif and only if it has left-hand and right-hand limits there and these one-sided \n\nlimits are equal:\n\nlim\n\nxSc\n\nƒ(x) = L 3 limxSc- ƒ(x) = L and limxSc+ ƒ(x) = L.",
+      "image": "assets/statements/s-2-4-84-8.webp",
+      "width": 1094,
+      "height": 286,
+      "bounds": [
+        236.75,
+        371.32000732421875,
+        597.25,
+        462.5
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-2-4-85-9",
+      "sid": "2.4",
+      "page": 85,
+      "kind": "Definition",
+      "title": "Precise Definitions of One-Sided Limits",
+      "label": "Definition",
+      "text": "DEFINITIONS (a) Assume the domain of ƒ contains an interval (c, d ) to the \n\nright of c. We say that ƒ(x) has right-hand limit L at c, and write\n\nlimxSc+ ƒ(x) = L\n\nif for every number e 7 0 there exists a corresponding number d 7 0 such that \n\n\u0018 ƒ(x) - L \u0018 6 e whenever c 6 x 6 c + d.\n\n(b) Assume the domain of ƒ contains an interval (b, c) to the left of c. We say that \n\nƒ has left-hand limit L at c, and write\n\nlimxSc- ƒ(x) = L\n\nif for every number e 7 0 there exists a corresponding number d 7 0 such that \n\n0 ƒ(x) - L 0 6 e whenever c - d 6 x 6 c.",
+      "image": "assets/statements/s-2-4-85-9.webp",
+      "width": 1095,
+      "height": 619,
+      "bounds": [
+        260.24969482421875,
+        485.5040283203125,
+        621.2503051757812,
+        688.0040283203125
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-2-4-86-10",
+      "sid": "2.4",
+      "page": 86,
+      "kind": "Theorem",
+      "title": "Limit of sin θ / θ as θ → 0",
+      "label": "THEOREM 7",
+      "text": "THEOREM 7—Limit of the Ratio sin U,U as U u 0\n\nlim\n\nuS0\n\nsin u\n\nu = 1 (u in radians) (1)",
+      "image": "assets/statements/s-2-4-86-10.webp",
+      "width": 1095,
+      "height": 198,
+      "bounds": [
+        236.2490997314453,
+        171.32550048828125,
+        597.2511596679688,
+        233.2255096435547
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-2-5-91-11",
+      "sid": "2.5",
+      "page": 91,
+      "kind": "Definition",
+      "title": "Continuity at Interior Points and Endpoints",
+      "label": "Definition",
+      "text": "DEFINITIONS Let c be a real number that is either an interior point or an \n\nendpoint of an interval in the domain of ƒ.\n\nThe function ƒ is continuous at c if\n\nlim\n\nxSc\n\nƒ(x) = ƒ(c).\n\nThe function ƒ is right-continuous at c (or continuous from the right) if\n\nlimxSc+ ƒ(x) = ƒ(c).\n\nThe function ƒ is left-continuous at c (or continuous from the left) if\n\nlimxSc- ƒ(x) = ƒ(c).",
+      "image": "assets/statements/s-2-5-91-11.webp",
+      "width": 1095,
+      "height": 489,
+      "bounds": [
+        260.75,
+        92.75,
+        621.7518310546875,
+        251.57000732421875
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-2-5-92-12",
+      "sid": "2.5",
+      "page": 92,
+      "kind": "Rule",
+      "title": "Continuity Test",
+      "label": "Rule",
+      "text": "Continuity Test\n\nA function ƒ(x) is continuous at a point x = c if and only if it meets the following \n\nthree conditions.\n\n1. ƒ(c) exists (c lies in the domain of ƒ).\n\n2. limxSc ƒ(x) exists (ƒ has a limit as x S c).\n\n3. limxSc ƒ(x) = ƒ(c) (the limit equals the function value).",
+      "image": "assets/statements/s-2-5-92-12.webp",
+      "width": 1094,
+      "height": 318,
+      "bounds": [
+        236.75,
+        367.6709899902344,
+        597.250244140625,
+        469.6709899902344
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-2-5-94-13",
+      "sid": "2.5",
+      "page": 94,
+      "kind": "Theorem",
+      "title": "Properties of Continuous Functions",
+      "label": "THEOREM 8",
+      "text": "THEOREM 8—Properties of Continuous Functions\n\nIf the functions ƒ and g are continuous at x = c, then the following algebraic \n\ncombinations are continuous at x = c.\n\n1. Sums: ƒ + g\n\n2. Differences: ƒ - g\n\n3. Constant multiples: k # ƒ, for any number k\n\n4. Products: ƒ # g\n\n5. Quotients: ƒ>g, provided g(c) ≠ 0\n\n6. Powers: ƒn\n\n, n a positive integer\n\n7. Roots: 2\n\nn ƒ, provided it is defined on an interval \n\ncontaining c, where n is a positive integer",
+      "image": "assets/statements/s-2-5-94-13.webp",
+      "width": 1095,
+      "height": 543,
+      "bounds": [
+        236.24899291992188,
+        571.5698852539062,
+        597.250732421875,
+        748.7655029296875
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-2-5-94-14",
+      "sid": "2.5",
+      "page": 94,
+      "kind": "Theorem",
+      "title": "Compositions of Continuous Functions",
+      "label": "THEOREM 9",
+      "text": "THEOREM 9—Compositions of Continuous Functions\n\nIf ƒ is continuous at c and g is continuous at ƒ(c), then the composition g ∘ ƒ is \n\ncontinuous at c.",
+      "image": "assets/statements/s-2-5-94-14.webp",
+      "width": 1093,
+      "height": 176,
+      "bounds": [
+        236.24899291992188,
+        92.75,
+        596.7490234375,
+        147.25
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-2-5-95-15",
+      "sid": "2.5",
+      "page": 95,
+      "kind": "Theorem",
+      "title": "Limits of Continuous Functions",
+      "label": "THEOREM 10",
+      "text": "THEOREM 10—Limits of Continuous Functions\n\nIf limxSc ƒ(x) = b and g is continuous at the point b, then\n\nlim\n\nxSc\n\ng(ƒ(x)) = g(b).",
+      "image": "assets/statements/s-2-5-95-15.webp",
+      "width": 1094,
+      "height": 212,
+      "bounds": [
+        260.75006103515625,
+        92.75006103515625,
+        621.2500610351562,
+        159.25006103515625
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-2-5-96-16",
+      "sid": "2.5",
+      "page": 96,
+      "kind": "Theorem",
+      "title": "The Intermediate Value Theorem for Continuous Functions",
+      "label": "THEOREM 11",
+      "text": "THEOREM 11—The Intermediate Value Theorem for Continuous Functions\n\nIf ƒ is a continuous function on a closed interval 3a, b4 , and if y0 is any value \n\nbetween ƒ(a) and ƒ(b), then y0 = ƒ(c) for some c in 3a, b4 .\n\nx\n\ny\n\n0 ac b\n\ny = f(x)\n\nf(b)\n\nf(a)\n\ny0",
+      "image": "assets/statements/s-2-5-96-16.webp",
+      "width": 1094,
+      "height": 633,
+      "bounds": [
+        236.75,
+        197.72999572753906,
+        597.25,
+        404.78997802734375
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-2-6-102-17",
+      "sid": "2.6",
+      "page": 102,
+      "kind": "Definition",
+      "title": "Limits at Infinity",
+      "label": "Definition",
+      "text": "DEFINITIONS\n\n1. We say that ƒ(x) has the limit L as x approaches infinity and write\n\nlimxSq ƒ(x) = L\n\nif, for every number e 7 0, there exists a corresponding number M such that \n\nfor all x in the domain of ƒ \n\n\u0018 ƒ(x) - L \u0018 6 e whenever x 7 M.\n\n2. We say that ƒ(x) has the limit L as x approaches negative infinity and write\n\nlim xS -q ƒ(x) = L\n\nif, for every number e 7 0, there exists a corresponding number N such that \n\nfor all x in the domain of ƒ\n\n\u0018 ƒ(x) - L \u0018 6 e whenever x 6 N.",
+      "image": "assets/statements/s-2-6-102-17.webp",
+      "width": 1094,
+      "height": 571,
+      "bounds": [
+        236.75,
+        462.3080139160156,
+        597.25,
+        648.8079833984375
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-2-6-103-18",
+      "sid": "2.6",
+      "page": 103,
+      "kind": "Theorem",
+      "title": "Limit Laws at Infinity",
+      "label": "THEOREM 12",
+      "text": "THEOREM 12 All the Limit Laws in Theorem 1 are true when we replace \n\nlimxSc by limxS q or limxS - q. That is, the variable x may approach a finite \n\nnumber c or {q.",
+      "image": "assets/statements/s-2-6-103-18.webp",
+      "width": 1094,
+      "height": 176,
+      "bounds": [
+        260.75,
+        635.469970703125,
+        621.25,
+        689.8699951171875
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-2-6-104-19",
+      "sid": "2.6",
+      "page": 104,
+      "kind": "Definition",
+      "title": "Horizontal Asymptote",
+      "label": "Definition",
+      "text": "DEFINITION A line y = b is a horizontal asymptote of the graph of a function \n\ny = ƒ(x) if either\n\nlimxS q ƒ(x) = b or lim xS - q ƒ(x) = b.",
+      "image": "assets/statements/s-2-6-104-19.webp",
+      "width": 1094,
+      "height": 215,
+      "bounds": [
+        236.75,
+        602.0380249023438,
+        597.25,
+        669.5780029296875
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-2-6-108-20",
+      "sid": "2.6",
+      "page": 108,
+      "kind": "Definition",
+      "title": "Infinite Limits",
+      "label": "Definition",
+      "text": "DEFINITIONS\n\n1. We say that ƒ(x) approaches infinity as x approaches c, and write\n\nlim\n\nxSc\n\n ƒ(x) = q,\n\nif for every positive real number B there exists a corresponding d 7 0 such \n\nthat\n\nƒ(x) 7 B whenever 0 6 \u0018 x - c \u0018 6 d.\n\n2. We say that ƒ(x) approaches negative infinity as x approaches c, and write\n\nlim\n\nxSc\n\n ƒ(x) = -q,\n\nif for every negative real number -B there exists a corresponding d 7 0\n\nsuch that\n\nƒ(x) 6 -B whenever 0 6 \u0018 x - c \u0018 6 d.",
+      "image": "assets/statements/s-2-6-108-20.webp",
+      "width": 1095,
+      "height": 606,
+      "bounds": [
+        236.75,
+        92.74996948242188,
+        597.7516479492188,
+        290.77996826171875
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-2-6-109-21",
+      "sid": "2.6",
+      "page": 109,
+      "kind": "Definition",
+      "title": "Vertical Asymptote",
+      "label": "Definition",
+      "text": "DEFINITION A line x = a is a vertical asymptote of the graph of a function \n\ny = ƒ(x) if either\n\nlimxSa+ ƒ(x) = {q or limxSa- ƒ(x) = {q.",
+      "image": "assets/statements/s-2-6-109-21.webp",
+      "width": 1096,
+      "height": 212,
+      "bounds": [
+        260.49951171875,
+        263.7799987792969,
+        621.50146484375,
+        330.3999938964844
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-1-120-22",
+      "sid": "3.1",
+      "page": 120,
+      "kind": "Definition",
+      "title": "Slope of a Curve and Tangent Line",
+      "label": "Definition",
+      "text": "DEFINITIONS The slope of the curve y = ƒ(x) at the point P(x0, ƒ(x0)) is the \n\nnumber\n\nlim\n\nhS0\n\nƒ(x0 + h) - ƒ(x0)\n\nh\n\n(provided the limit exists).\n\nThe tangent line to the curve at P is the line through P with this slope.",
+      "image": "assets/statements/s-3-1-120-22.webp",
+      "width": 1094,
+      "height": 287,
+      "bounds": [
+        236.75,
+        105.05000305175781,
+        597.25,
+        196.5500030517578
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-1-121-23",
+      "sid": "3.1",
+      "page": 121,
+      "kind": "Definition",
+      "title": "Derivative at a Point",
+      "label": "Definition",
+      "text": "DEFINITION The derivative of a function ƒ at a point x0, denoted ƒ′(x0), is\n\nƒ′(x0) = lim\n\nhS0\n\nƒ(x0 + h) - ƒ(x0)\n\nh\n\nprovided this limit exists.",
+      "image": "assets/statements/s-3-1-121-23.webp",
+      "width": 1094,
+      "height": 251,
+      "bounds": [
+        260.75,
+        139.5,
+        621.25,
+        219.0
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-1-122-24",
+      "sid": "3.1",
+      "page": 122,
+      "kind": "Rule",
+      "title": "Interpretations of the Difference Quotient Limit",
+      "label": "Rule",
+      "text": "The following are all interpretations for the limit of the difference quotient\n\nlim\n\nhS0\n\nƒ(x0 + h) - ƒ(x0)\n\nh .\n\n1. The slope of the graph of y = ƒ(x) at x = x0\n\n2. The slope of the tangent line to the curve y = ƒ(x) at x = x0\n\n3. The rate of change of ƒ(x) with respect to x at the x = x0\n\n4. The derivative ƒ′(x0) at x = x0",
+      "image": "assets/statements/s-3-1-122-24.webp",
+      "width": 1094,
+      "height": 386,
+      "bounds": [
+        236.75,
+        334.75,
+        597.25,
+        459.25
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-2-124-25",
+      "sid": "3.2",
+      "page": 124,
+      "kind": "Definition",
+      "title": "Derivative as a Function",
+      "label": "Definition",
+      "text": "DEFINITION The derivative of the function ƒ(x) with respect to the variable x\n\nis the function ƒ′ whose value at x is\n\nƒ′(x) = lim\n\nhS0\n\nƒ(x + h) - ƒ(x)\n\nh ,\n\nprovided the limit exists.",
+      "image": "assets/statements/s-3-2-124-25.webp",
+      "width": 1094,
+      "height": 287,
+      "bounds": [
+        236.75,
+        142.3560028076172,
+        597.25,
+        233.8560028076172
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-2-125-26",
+      "sid": "3.2",
+      "page": 125,
+      "kind": "Rule",
+      "title": "Alternative Formula for the Derivative",
+      "label": "Rule",
+      "text": "Alternative Formula for the Derivative\n\nƒ′(x) = lim\n\nzSx\n\nƒ(z) - ƒ(x)\n\nz - x",
+      "image": "assets/statements/s-3-2-125-26.webp",
+      "width": 1094,
+      "height": 193,
+      "bounds": [
+        260.75,
+        589.9199829101562,
+        621.25,
+        650.4199829101562
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-2-129-27",
+      "sid": "3.2",
+      "page": 129,
+      "kind": "Theorem",
+      "title": "Differentiability Implies Continuity",
+      "label": "THEOREM 1",
+      "text": "THEOREM 1—Differentiability Implies Continuity If ƒ has a derivative at \n\nx = c, then ƒ is continuous at x = c.",
+      "image": "assets/statements/s-3-2-129-27.webp",
+      "width": 1094,
+      "height": 140,
+      "bounds": [
+        260.75,
+        659.0819702148438,
+        621.25,
+        701.5819702148438
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-3-133-28",
+      "sid": "3.3",
+      "page": 133,
+      "kind": "Rule",
+      "title": "Derivative of a Constant Function",
+      "label": "Rule",
+      "text": "Derivative of a Constant Function\n\nIf ƒ has the constant value ƒ(x) = c, then\n\ndƒ\n\ndx = ddx (c) = 0.",
+      "image": "assets/statements/s-3-3-133-28.webp",
+      "width": 1094,
+      "height": 229,
+      "bounds": [
+        260.75,
+        504.2380065917969,
+        621.25,
+        576.738037109375
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-3-133-29",
+      "sid": "3.3",
+      "page": 133,
+      "kind": "Rule",
+      "title": "Derivative of a Positive Integer Power",
+      "label": "Rule",
+      "text": "Derivative of a Positive Integer Power\n\nIf n is a positive integer, then\n\nd\n\ndx\n\nxn = nxn-1.",
+      "image": "assets/statements/s-3-3-133-29.webp",
+      "width": 1094,
+      "height": 229,
+      "bounds": [
+        260.75,
+        220.88999938964844,
+        621.25,
+        293.3900146484375
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-3-134-30",
+      "sid": "3.3",
+      "page": 134,
+      "kind": "Rule",
+      "title": "Power Rule (General Version)",
+      "label": "Rule",
+      "text": "Power Rule (General Version)\n\nIf n is any real number, then\n\nd\n\ndx\n\nxn = nxn-1,\n\nfor all x where the powers xn and xn-1 are defined.",
+      "image": "assets/statements/s-3-3-134-30.webp",
+      "width": 1093,
+      "height": 287,
+      "bounds": [
+        236.25,
+        588.4429931640625,
+        596.75,
+        679.9429931640625
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-3-134-31",
+      "sid": "3.3",
+      "page": 134,
+      "kind": "Rule",
+      "title": "Derivative Constant Multiple Rule",
+      "label": "Rule",
+      "text": "Derivative Constant Multiple Rule\n\nIf u is a differentiable function of x, and c is a constant, then\n\nd\n\ndx (cu) = c\n\ndu\n\ndx .",
+      "image": "assets/statements/s-3-3-134-31.webp",
+      "width": 1094,
+      "height": 230,
+      "bounds": [
+        236.75,
+        212.1269989013672,
+        597.25,
+        284.62701416015625
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-3-135-32",
+      "sid": "3.3",
+      "page": 135,
+      "kind": "Rule",
+      "title": "Derivative Sum Rule",
+      "label": "Rule",
+      "text": "Derivative Sum Rule\n\nIf u and y are differentiable functions of x, then their sum u + y is differentiable \n\nat every point where u and y are both differentiable. At such points,\n\nd\n\ndx (u + y) = dudx\n\n+ dy\n\ndx .",
+      "image": "assets/statements/s-3-3-135-32.webp",
+      "width": 1094,
+      "height": 269,
+      "bounds": [
+        260.75,
+        432.4549865722656,
+        621.25,
+        517.9549560546875
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-3-136-33",
+      "sid": "3.3",
+      "page": 136,
+      "kind": "Rule",
+      "title": "Derivative Product Rule",
+      "label": "Rule",
+      "text": "Derivative Product Rule\n\nIf u and y are differentiable at x, then so is their product uy, and\n\nd\n\ndx (uy) = u\n\ndy\n\ndx\n\n+ du\n\ndx y.",
+      "image": "assets/statements/s-3-3-136-33.webp",
+      "width": 1094,
+      "height": 230,
+      "bounds": [
+        236.75,
+        211.41200256347656,
+        597.25,
+        283.9119873046875
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-3-137-34",
+      "sid": "3.3",
+      "page": 137,
+      "kind": "Rule",
+      "title": "Derivative Quotient Rule",
+      "label": "Rule",
+      "text": "Derivative Quotient Rule\n\nIf u and y are differentiable at x and if y(x) ≠ 0, then the quotient u>y is differ\u0002entiable at x, and\n\nd\n\ndx au\n\nyb =\n\ny du\n\ndx - u\n\ndy\n\ndx\n\ny2 .",
+      "image": "assets/statements/s-3-3-137-34.webp",
+      "width": 1094,
+      "height": 305,
+      "bounds": [
+        260.75,
+        154.77000427246094,
+        621.25,
+        252.27000427246094
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-4-142-35",
+      "sid": "3.4",
+      "page": 142,
+      "kind": "Definition",
+      "title": "Instantaneous Rate of Change",
+      "label": "Definition",
+      "text": "DEFINITION The instantaneous rate of change of ƒ with respect to x at x0 is \n\nthe derivative\n\nƒ′(x0) = lim\n\nhS0\n\nƒ(x0 + h) - ƒ(x0)\n\nh ,\n\nprovided the limit exists.",
+      "image": "assets/statements/s-3-4-142-35.webp",
+      "width": 1094,
+      "height": 287,
+      "bounds": [
+        236.75,
+        472.45001220703125,
+        597.25,
+        563.9500122070312
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-4-143-36",
+      "sid": "3.4",
+      "page": 143,
+      "kind": "Definition",
+      "title": "Instantaneous Velocity",
+      "label": "Definition",
+      "text": "DEFINITION Velocity (instantaneous velocity) is the derivative of position \n\nwith respect to time. If a body’s position at time t is s = ƒ(t), then the body’s \n\nvelocity at time t is\n\ny(t) = ds\n\ndt = lim\n\n∆tS0\n\nƒ(t + ∆t) - ƒ(t)\n\n∆t .",
+      "image": "assets/statements/s-3-4-143-36.webp",
+      "width": 1094,
+      "height": 270,
+      "bounds": [
+        260.75,
+        557.3610229492188,
+        621.25,
+        643.3610229492188
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-4-143-37",
+      "sid": "3.4",
+      "page": 143,
+      "kind": "Definition",
+      "title": "Speed",
+      "label": "Definition",
+      "text": "DEFINITION Speed is the absolute value of velocity.\n\nSpeed = \u001c y(t)\u001c = `\n\nds\n\ndt\n\n`",
+      "image": "assets/statements/s-3-4-143-37.webp",
+      "width": 1093,
+      "height": 198,
+      "bounds": [
+        260.25,
+        317.9129943847656,
+        620.75,
+        379.9129943847656
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-4-144-38",
+      "sid": "3.4",
+      "page": 144,
+      "kind": "Definition",
+      "title": "Acceleration and Jerk",
+      "label": "Definition",
+      "text": "DEFINITIONS Acceleration is the derivative of velocity with respect to time. \n\nIf a body’s position at time t is s = ƒ(t), then the body’s acceleration at time t is\n\na(t) = dy\n\ndt = d2\n\ns\n\ndt\n\n2 .\n\nJerk is the derivative of acceleration with respect to time:\n\nj(t) = da\n\ndt = d3\n\ns\n\ndt\n\n3 .",
+      "image": "assets/statements/s-3-4-144-38.webp",
+      "width": 1094,
+      "height": 380,
+      "bounds": [
+        236.75,
+        237.02099609375,
+        597.25,
+        359.52099609375
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-5-152-39",
+      "sid": "3.5",
+      "page": 152,
+      "kind": "Rule",
+      "title": "Derivative of Sine",
+      "label": "Rule",
+      "text": "The derivative of the sine function is the cosine function:\n\nd\n\ndx (sin x) = cos x.",
+      "image": "assets/statements/s-3-5-152-39.webp",
+      "width": 1094,
+      "height": 197,
+      "bounds": [
+        236.75,
+        180.7169952392578,
+        597.25,
+        242.2169952392578
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-5-153-40",
+      "sid": "3.5",
+      "page": 153,
+      "kind": "Rule",
+      "title": "Derivative of Cosine",
+      "label": "Rule",
+      "text": "The derivative of the cosine function is the negative of the sine function:\n\nd\n\ndx (cos x) = -sin x.",
+      "image": "assets/statements/s-3-5-153-40.webp",
+      "width": 1094,
+      "height": 197,
+      "bounds": [
+        260.75,
+        318.1400146484375,
+        621.25,
+        379.6400146484375
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-5-155-41",
+      "sid": "3.5",
+      "page": 155,
+      "kind": "Rule",
+      "title": "Derivatives of Tangent, Cotangent, Secant and Cosecant",
+      "label": "Rule",
+      "text": "The derivatives of the other trigonometric functions:\n\nd\n\ndx (tan x) = sec2 x\n\nd\n\ndx (cot x) = -csc2 x\n\nd\n\ndx (sec x) = sec x tan x\n\nd\n\ndx (csc x) = -csc x cot x",
+      "image": "assets/statements/s-3-5-155-41.webp",
+      "width": 1094,
+      "height": 277,
+      "bounds": [
+        260.75,
+        459.5069885253906,
+        621.25,
+        548.0069580078125
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-6-160-42",
+      "sid": "3.6",
+      "page": 160,
+      "kind": "Theorem",
+      "title": "The Chain Rule",
+      "label": "THEOREM 2",
+      "text": "THEOREM 2—The Chain Rule If ƒ(u) is differentiable at the point u = g(x)\n\nand g(x) is differentiable at x, then the composite function (ƒ ∘ g)(x) = ƒ(g(x)) is \n\ndifferentiable at x, and\n\n(ƒ ∘ g)′(x) = ƒ′(g(x)) # g′(x).\n\nIn Leibniz’s notation, if y = ƒ(u) and u = g(x), then\n\ndy\n\ndx = dydu\n\n# du\n\ndx ,\n\nwhere dy>du is evaluated at u = g(x).",
+      "image": "assets/statements/s-3-6-160-42.webp",
+      "width": 1094,
+      "height": 431,
+      "bounds": [
+        236.75,
+        608.75,
+        597.25,
+        748.25
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-7-168-43",
+      "sid": "3.7",
+      "page": 168,
+      "kind": "Rule",
+      "title": "Implicit Differentiation",
+      "label": "Rule",
+      "text": "Implicit Differentiation\n\n1. Differentiate both sides of the equation with respect to x, treating y as a dif\u0002ferentiable function of x.\n\n2. Collect the terms with dy>dx on one side of the equation and solve for dy>dx.",
+      "image": "assets/statements/s-3-7-168-43.webp",
+      "width": 1094,
+      "height": 238,
+      "bounds": [
+        236.75,
+        673.25,
+        597.25,
+        748.75
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-8-173-44",
+      "sid": "3.8",
+      "page": 173,
+      "kind": "Rule",
+      "title": "Related Rates Problem Strategy",
+      "label": "Rule",
+      "text": "Related Rates Problem Strategy\n\n1. Draw a picture and name the variables and constants. Use t for time. Assume \n\nthat all variables are differentiable functions of t.\n\n2. Write down the numerical information (in terms of the symbols you have cho\u0002sen).\n\n3. Write down what you are asked to find (usually a rate, expressed as a deriva\u0002tive).\n\n4. Write an equation that relates the variables. You may have to combine two or \n\nmore equations to get a single equation that relates the variable whose rate you \n\nwant to the variables whose rates you know.\n\n5. Differentiate with respect to t. Then express the rate you want in terms of the \n\nrates and variables whose values you know.\n\n6. Evaluate. Use known values to find the unknown rate.",
+      "image": "assets/statements/s-3-8-173-44.webp",
+      "width": 1094,
+      "height": 598,
+      "bounds": [
+        260.75,
+        553.25,
+        621.25,
+        748.75
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-9-181-45",
+      "sid": "3.9",
+      "page": 181,
+      "kind": "Definition",
+      "title": "Linearization and Linear Approximation",
+      "label": "Definition",
+      "text": "DEFINITIONS If ƒ is differentiable at x = a, then the approximating function\n\nL(x) = ƒ(a) + ƒ′(a)(x - a)\n\nis the linearization of ƒ at a. The approximation\n\nƒ(x) ≈ L(x)\n\nof ƒ by L is the standard linear approximation of ƒ at a. The point x = a is the \n\ncenter of the approximation.",
+      "image": "assets/statements/s-3-9-181-45.webp",
+      "width": 1094,
+      "height": 356,
+      "bounds": [
+        260.75,
+        323.15301513671875,
+        621.25,
+        437.65301513671875
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-9-183-46",
+      "sid": "3.9",
+      "page": 183,
+      "kind": "Definition",
+      "title": "Differentials",
+      "label": "Definition",
+      "text": "DEFINITION Let y = ƒ(x) be a differentiable function. The differential dx is \n\nan independent variable. The differential dy is\n\ndy = ƒ′(x) dx.",
+      "image": "assets/statements/s-3-9-183-46.webp",
+      "width": 1094,
+      "height": 193,
+      "bounds": [
+        260.75,
+        320.3080139160156,
+        621.25,
+        380.8080139160156
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-3-9-187-47",
+      "sid": "3.9",
+      "page": 187,
+      "kind": "Rule",
+      "title": "Change in a Function and Its Differential",
+      "label": "Rule",
+      "text": "Change in y = ƒ(x) near x = a\n\nIf y = ƒ(x) is differentiable at x = a and x changes from a to a + ∆x, the \n\nchange ∆y in ƒ is given by\n\n∆y = ƒ′(a) ∆x + e ∆x (1)\n\nin which e S 0 as ∆x S 0.",
+      "image": "assets/statements/s-3-9-187-47.webp",
+      "width": 1094,
+      "height": 283,
+      "bounds": [
+        260.75,
+        658.25,
+        621.25,
+        748.75
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-1-201-48",
+      "sid": "4.1",
+      "page": 201,
+      "kind": "Definition",
+      "title": "Absolute Maximum and Absolute Minimum",
+      "label": "Definition",
+      "text": "DEFINITIONS Let ƒ be a function with domain D. Then ƒ has an absolute \n\nmaximum value on D at a point c if\n\nƒ(x) … ƒ(c) for all x in D\n\nand an absolute minimum value on D at c if\n\nƒ(x) Ú ƒ(c) for all x in D.",
+      "image": "assets/statements/s-4-1-201-48.webp",
+      "width": 1094,
+      "height": 302,
+      "bounds": [
+        260.75,
+        184.06700134277344,
+        621.25,
+        280.5670166015625
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-1-202-49",
+      "sid": "4.1",
+      "page": 202,
+      "kind": "Theorem",
+      "title": "The Extreme Value Theorem",
+      "label": "THEOREM 1",
+      "text": "THEOREM 1—The Extreme Value Theorem\n\nIf ƒ is continuous on a closed interval 3a, b4 , then ƒ attains both an absolute \n\nmaximum value M and an absolute minimum value m in 3a, b4 . That is, there are \n\nnumbers x1 and x2 in 3a, b4 with ƒ(x1) = m, ƒ(x2) = M, and m … ƒ(x) … M\n\nfor every other x in 3a, b4 .",
+      "image": "assets/statements/s-4-1-202-49.webp",
+      "width": 1094,
+      "height": 247,
+      "bounds": [
+        236.75,
+        203.54600524902344,
+        597.25,
+        282.0460205078125
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-1-203-50",
+      "sid": "4.1",
+      "page": 203,
+      "kind": "Definition",
+      "title": "Local Maximum and Local Minimum",
+      "label": "Definition",
+      "text": "DEFINITIONS A function ƒ has a local maximum value at a point c within its \n\ndomain D if ƒ(x) … ƒ(c) for all x∊D lying in some open interval containing c.\n\nA function ƒ has a local minimum value at a point c within its domain D if \n\nƒ(x) Ú ƒ(c) for all x∊D lying in some open interval containing c.",
+      "image": "assets/statements/s-4-1-203-50.webp",
+      "width": 1094,
+      "height": 247,
+      "bounds": [
+        260.75,
+        237.56700134277344,
+        621.25,
+        316.0670166015625
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-1-204-51",
+      "sid": "4.1",
+      "page": 204,
+      "kind": "Theorem",
+      "title": "The First Derivative Theorem for Local Extreme Values",
+      "label": "THEOREM 2",
+      "text": "THEOREM 2—The First Derivative Theorem for Local Extreme Values\n\nIf ƒ has a local maximum or minimum value at an interior point c of its domain, \n\nand if ƒ′ is defined at c, then\n\nƒ′(c) = 0.",
+      "image": "assets/statements/s-4-1-204-51.webp",
+      "width": 1094,
+      "height": 229,
+      "bounds": [
+        236.75,
+        385.93701171875,
+        597.25,
+        458.43701171875
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-1-205-52",
+      "sid": "4.1",
+      "page": 205,
+      "kind": "Definition",
+      "title": "Critical Point",
+      "label": "Definition",
+      "text": "DEFINITION An interior point of the domain of a function ƒ where ƒ′ is zero \n\nor undefined is a critical point of ƒ.",
+      "image": "assets/statements/s-4-1-205-52.webp",
+      "width": 1094,
+      "height": 139,
+      "bounds": [
+        260.75,
+        580.8619995117188,
+        621.25,
+        623.3619995117188
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-1-205-53",
+      "sid": "4.1",
+      "page": 205,
+      "kind": "Rule",
+      "title": "Finding Absolute Extrema on a Closed Interval",
+      "label": "Rule",
+      "text": "Finding the Absolute Extrema of a Continuous Function ƒ on a Finite \n\nClosed Interval\n\n1. Find all critical points of ƒ on the interval.\n\n2. Evaluate ƒ at all critical points and endpoints.\n\n3. Take the largest and smallest of these values.",
+      "image": "assets/statements/s-4-1-205-53.webp",
+      "width": 1093,
+      "height": 283,
+      "bounds": [
+        260.25,
+        294.9159851074219,
+        620.75,
+        385.4159851074219
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-2-209-54",
+      "sid": "4.2",
+      "page": 209,
+      "kind": "Theorem",
+      "title": "Rolle’s Theorem",
+      "label": "THEOREM 3",
+      "text": "THEOREM 3—Rolle’s Theorem\n\nSuppose that y = ƒ(x) is continuous over the closed interval 3a, b4 and differen\u0002tiable at every point of its interior (a, b). If ƒ(a) = ƒ(b), then there is at least one \n\nnumber c in (a, b) at which ƒ′(c) = 0.",
+      "image": "assets/statements/s-4-2-209-54.webp",
+      "width": 1094,
+      "height": 212,
+      "bounds": [
+        260.75,
+        512.4539794921875,
+        621.25,
+        578.9539794921875
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-2-210-55",
+      "sid": "4.2",
+      "page": 210,
+      "kind": "Theorem",
+      "title": "The Mean Value Theorem",
+      "label": "THEOREM 4",
+      "text": "THEOREM 4—The Mean Value Theorem\n\nSuppose y = ƒ(x) is continuous over a closed interval 3a, b4 and differentiable \n\non the interval’s interior (a, b). Then there is at least one point c in (a, b) at which\n\nƒ(b) - ƒ(a)\n\nb - a = ƒ′(c). (1)",
+      "image": "assets/statements/s-4-2-210-55.webp",
+      "width": 1094,
+      "height": 279,
+      "bounds": [
+        236.75,
+        318.6080017089844,
+        597.25,
+        407.6080017089844
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-2-211-56",
+      "sid": "4.2",
+      "page": 211,
+      "kind": "Corollary",
+      "title": "Zero Derivative Implies a Constant Function",
+      "label": "COROLLARY 1",
+      "text": "COROLLARY 1 If ƒ′(x) = 0 at each point x of an open interval (a, b), then \n\nƒ(x) = C for all x∊(a, b), where C is a constant.",
+      "image": "assets/statements/s-4-2-211-56.webp",
+      "width": 1094,
+      "height": 140,
+      "bounds": [
+        260.75,
+        186.0290069580078,
+        621.25,
+        228.5290069580078
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-2-212-57",
+      "sid": "4.2",
+      "page": 212,
+      "kind": "Corollary",
+      "title": "Equal Derivatives Imply a Constant Difference",
+      "label": "COROLLARY 2",
+      "text": "COROLLARY 2 If ƒ′(x) = g′(x) at each point x in an open interval (a, b), then \n\nthere exists a constant C such that ƒ(x) = g(x) + C for all x∊(a, b). That is, \n\nƒ - g is a constant function on (a, b).",
+      "image": "assets/statements/s-4-2-212-57.webp",
+      "width": 1093,
+      "height": 176,
+      "bounds": [
+        236.25,
+        582.14599609375,
+        596.75,
+        636.64599609375
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-3-215-58",
+      "sid": "4.3",
+      "page": 215,
+      "kind": "Corollary",
+      "title": "Derivative Test for Increasing and Decreasing Functions",
+      "label": "COROLLARY 3",
+      "text": "COROLLARY 3 Suppose that ƒ is continuous on 3a, b4 and differentiable on \n\n(a, b).\n\nIf ƒ′(x) 7 0 at each point x∊(a, b), then ƒ is increasing on 3a, b4 .\n\nIf ƒ′(x) 6 0 at each point x∊(a, b), then ƒ is decreasing on 3a, b4 .",
+      "image": "assets/statements/s-4-3-215-58.webp",
+      "width": 1094,
+      "height": 239,
+      "bounds": [
+        260.75,
+        279.8030090332031,
+        621.25,
+        355.3030090332031
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-3-217-59",
+      "sid": "4.3",
+      "page": 217,
+      "kind": "Rule",
+      "title": "First Derivative Test for Local Extrema",
+      "label": "Rule",
+      "text": "First Derivative Test for Local Extrema\n\nSuppose that c is a critical point of a continuous function ƒ, and that ƒ is differ\u0002entiable at every point in some interval containing c except possibly at c itself. \n\nMoving across this interval from left to right,\n\n1. if ƒ′ changes from negative to positive at c, then ƒ has a local minimum at c;\n\n2. if ƒ′ changes from positive to negative at c, then ƒ has a local maximum at c;\n\n3. if ƒ′ does not change sign at c (that is, ƒ′ is positive on both sides of c or nega\u0002tive on both sides), then ƒ has no local extremum at c.",
+      "image": "assets/statements/s-4-3-217-59.webp",
+      "width": 1094,
+      "height": 392,
+      "bounds": [
+        260.75,
+        416.1080017089844,
+        621.25,
+        542.6080322265625
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-4-221-60",
+      "sid": "4.4",
+      "page": 221,
+      "kind": "Definition",
+      "title": "Concavity",
+      "label": "Definition",
+      "text": "DEFINITION The graph of a differentiable function y = ƒ(x) is\n\n(a) concave up on an open interval I if ƒ′ is increasing on I;\n\n(b) concave down on an open interval I if ƒ′ is decreasing on I.",
+      "image": "assets/statements/s-4-4-221-60.webp",
+      "width": 1094,
+      "height": 202,
+      "bounds": [
+        260.75,
+        685.25,
+        621.25,
+        748.75
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-4-221-61",
+      "sid": "4.4",
+      "page": 221,
+      "kind": "Rule",
+      "title": "The Second Derivative Test for Concavity",
+      "label": "Rule",
+      "text": "The Second Derivative Test for Concavity\n\nLet y = ƒ(x) be twice-differentiable on an interval I.\n\n1. If ƒ″ 7 0 on I, the graph of ƒ over I is concave up.\n\n2. If ƒ″ 6 0 on I, the graph of ƒ over I is concave down.",
+      "image": "assets/statements/s-4-4-221-61.webp",
+      "width": 1094,
+      "height": 239,
+      "bounds": [
+        260.75,
+        528.7360229492188,
+        621.25,
+        604.2360229492188
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-4-221-62",
+      "sid": "4.4",
+      "page": 221,
+      "kind": "Definition",
+      "title": "Inflection Point",
+      "label": "Definition",
+      "text": "DEFINITION A point (c, ƒ(c)) where the graph of a function has a tangent line \n\nand where the concavity changes is a point of inflection.",
+      "image": "assets/statements/s-4-4-221-62.webp",
+      "width": 1094,
+      "height": 140,
+      "bounds": [
+        260.75,
+        179.44000244140625,
+        621.25,
+        221.94000244140625
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-4-222-63",
+      "sid": "4.4",
+      "page": 222,
+      "kind": "Rule",
+      "title": "Necessary Condition for an Inflection Point",
+      "label": "Rule",
+      "text": "At a point of inflection (c, ƒ(c)), either ƒ″(c) = 0 or ƒ″(c) fails to exist.",
+      "image": "assets/statements/s-4-4-222-63.webp",
+      "width": 1094,
+      "height": 104,
+      "bounds": [
+        236.75,
+        650.6840209960938,
+        597.25,
+        681.1840209960938
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-4-224-64",
+      "sid": "4.4",
+      "page": 224,
+      "kind": "Theorem",
+      "title": "Second Derivative Test for Local Extrema",
+      "label": "THEOREM 5",
+      "text": "THEOREM 5—Second Derivative Test for Local Extrema\n\nSuppose ƒ″ is continuous on an open interval that contains x = c.\n\n1. If ƒ′(c) = 0 and ƒ″(c) 6 0, then ƒ has a local maximum at x = c.\n\n2. If ƒ′(c) = 0 and ƒ″(c) 7 0, then ƒ has a local minimum at x = c.\n\n3. If ƒ′(c) = 0 and ƒ″(c) = 0, then the test fails. The function ƒ may have a local \n\nmaximum, a local minimum, or neither.",
+      "image": "assets/statements/s-4-4-224-64.webp",
+      "width": 1094,
+      "height": 319,
+      "bounds": [
+        236.75,
+        646.25,
+        597.25,
+        748.75
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-4-225-65",
+      "sid": "4.4",
+      "page": 225,
+      "kind": "Rule",
+      "title": "Procedure for Graphing a Function",
+      "label": "Rule",
+      "text": "Procedure for Graphing y = ƒ(x)\n\n1. Identify the domain of ƒ and any symmetries the curve may have.\n\n2. Find the derivatives y′ and y″.\n\n3. Find the critical points of ƒ, if any, and identify the function’s behavior at \n\neach one.\n\n4. Find where the curve is increasing and where it is decreasing.\n\n5. Find the points of inflection, if any occur, and determine the concavity of the \n\ncurve.\n\n6. Identify any asymptotes that may exist.\n\n7. Plot key points, such as the intercepts and the points found in Steps 3–5, and \n\nsketch the curve together with any asymptotes that exist.",
+      "image": "assets/statements/s-4-4-225-65.webp",
+      "width": 1094,
+      "height": 536,
+      "bounds": [
+        260.75,
+        80.74990844726562,
+        621.25,
+        255.24990844726562
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-5-232-66",
+      "sid": "4.5",
+      "page": 232,
+      "kind": "Rule",
+      "title": "Solving Applied Optimization Problems",
+      "label": "Rule",
+      "text": "Solving Applied Optimization Problems\n\n1. Read the problem. Read the problem until you understand it. What is given? \n\nWhat is the unknown quantity to be optimized?\n\n2. Draw a picture. Label any part that may be important to the problem.\n\n3. Introduce variables. List every relation in the picture and in the problem as \n\nan equation or algebraic expression, and identify the unknown variable.\n\n4. Write an equation for the unknown quantity. If you can, express the unknown \n\nas a function of a single variable or in two equations in two unknowns. This \n\nmay require considerable manipulation.\n\n5. Test the critical points and endpoints in the domain of the unknown. Use \n\nwhat you know about the shape of the function’s graph. Use the first and \n\nsecond derivatives to identify and classify the function’s critical points.",
+      "image": "assets/statements/s-4-5-232-66.webp",
+      "width": 1094,
+      "height": 553,
+      "bounds": [
+        236.75,
+        195.94500732421875,
+        597.25,
+        376.44500732421875
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-5-236-67",
+      "sid": "4.5",
+      "page": 236,
+      "kind": "Rule",
+      "title": "Maximum Profit and Marginal Revenue",
+      "label": "Rule",
+      "text": "At a production level yielding maximum profit, marginal revenue equals marginal \n\ncost (Figure 4.43).",
+      "image": "assets/statements/s-4-5-236-67.webp",
+      "width": 1094,
+      "height": 139,
+      "bounds": [
+        236.75,
+        357.3030090332031,
+        597.25,
+        399.8030090332031
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-6-245-68",
+      "sid": "4.6",
+      "page": 245,
+      "kind": "Rule",
+      "title": "Newton’s Method",
+      "label": "Rule",
+      "text": "Newton’s Method\n\n1. Guess a first approximation to a solution of the equation ƒ(x) = 0. A graph \n\nof y = ƒ(x) may help.\n\n2. Use the first approximation to get a second, the second to get a third, and so \n\non, using the formula\n\nxn+1 = xn - ƒ(xn)\n\nƒ′(xn)\n\n, if ƒ′(xn) ≠ 0. (1)",
+      "image": "assets/statements/s-4-6-245-68.webp",
+      "width": 1094,
+      "height": 364,
+      "bounds": [
+        260.75,
+        246.593994140625,
+        621.25,
+        364.093994140625
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-7-249-69",
+      "sid": "4.7",
+      "page": 249,
+      "kind": "Definition",
+      "title": "Antiderivative",
+      "label": "Definition",
+      "text": "DEFINITION A function F is an antiderivative of ƒ on an interval I if \n\nƒ′(x) = ƒ(x) for all x in I.",
+      "image": "assets/statements/s-4-7-249-69.webp",
+      "width": 1094,
+      "height": 140,
+      "bounds": [
+        260.75,
+        202.6750030517578,
+        621.25,
+        245.1750030517578
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-7-250-70",
+      "sid": "4.7",
+      "page": 250,
+      "kind": "Theorem",
+      "title": "The Family of Antiderivatives",
+      "label": "THEOREM 8",
+      "text": "THEOREM 8 If F is an antiderivative of ƒ on an interval I, then the most general \n\nantiderivative of ƒ on I is\n\nF(x) + C\n\nwhere C is an arbitrary constant.",
+      "image": "assets/statements/s-4-7-250-70.webp",
+      "width": 1094,
+      "height": 247,
+      "bounds": [
+        236.75,
+        490.25,
+        597.25,
+        568.75
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-4-7-254-71",
+      "sid": "4.7",
+      "page": 254,
+      "kind": "Definition",
+      "title": "Indefinite Integral",
+      "label": "Definition",
+      "text": "DEFINITION The collection of all antiderivatives of ƒ is called the indefinite \n\nintegral of ƒ with respect to x, and is denoted by\n\nLƒ(x) dx.\n\nThe symbol 1 is an integral sign. The function ƒ is the integrand of the inte\u0002gral, and x is the variable of integration.",
+      "image": "assets/statements/s-4-7-254-71.webp",
+      "width": 1094,
+      "height": 322,
+      "bounds": [
+        236.75,
+        604.322998046875,
+        597.25,
+        707.822998046875
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-5-2-278-72",
+      "sid": "5.2",
+      "page": 278,
+      "kind": "Rule",
+      "title": "Algebra Rules for Finite Sums",
+      "label": "Rule",
+      "text": "Algebra Rules for Finite Sums\n\n1. Sum Rule: a\n\nn\n\nk=1\n\n(ak + bk) = a\n\nn\n\nk=1\n\nak + a\n\nn\n\nk=1\n\nbk\n\n2. Difference Rule: a\n\nn\n\nk=1\n\n(ak - bk) = a\n\nn\n\nk=1\n\nak - a\n\nn\n\nk=1\n\nbk\n\n3. Constant Multiple Rule: a\n\nn\n\nk=1\n\ncak = c #\n\na\n\nn\n\nk=1\n\nak(Any number c)\n\n4. Constant Value Rule: a\n\nn\n\nk=1\n\nc = n # c(Any number c)",
+      "image": "assets/statements/s-5-2-278-72.webp",
+      "width": 1094,
+      "height": 489,
+      "bounds": [
+        236.75,
+        339.0799865722656,
+        597.25,
+        498.1300048828125
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-5-2-279-73",
+      "sid": "5.2",
+      "page": 279,
+      "kind": "Rule",
+      "title": "Sums of Squares and Cubes",
+      "label": "Rule",
+      "text": "The first n squares: a\n\nn\n\nk=1\n\nk2 = n (n + 1)(2n + 1)\n\n6\n\nThe first n cubes: a\n\nn\n\nk=1\n\nk3 = a\n\nn (n + 1)\n\n2 b\n\n2",
+      "image": "assets/statements/s-5-2-279-73.webp",
+      "width": 1094,
+      "height": 245,
+      "bounds": [
+        260.75,
+        387.04998779296875,
+        621.25,
+        464.54998779296875
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-5-3-284-74",
+      "sid": "5.3",
+      "page": 284,
+      "kind": "Definition",
+      "title": "Definite Integral and Integrability",
+      "label": "Definition",
+      "text": "DEFINITION Let ƒ(x) be a function defined on a closed interval 3a, b4 . We \n\nsay that a number J is the definite integral of ƒ over 3a, b4 and that J is the limit \n\nof the Riemann sums gn\n\nk=1 ƒ(ck) ∆xk if the following condition is satisfied:\n\nGiven any number e 7 0 there is a corresponding number d 7 0 such \n\nthat for every partition P = 5x0, x1, c , xn6 of 3a, b4 with }P} 6 d and any \n\nchoice of ck in 3xk-1, xk 4 , we have\n\n2\n\na\n\nn\n\nk=1\n\nƒ(ck) ∆xk - J 2 6 e.",
+      "image": "assets/statements/s-5-3-284-74.webp",
+      "width": 1094,
+      "height": 387,
+      "bounds": [
+        236.75,
+        555.0499877929688,
+        597.25,
+        680.0499877929688
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-5-3-285-75",
+      "sid": "5.3",
+      "page": 285,
+      "kind": "Rule",
+      "title": "A Formula for the Riemann Sum with Equal-Width Subintervals",
+      "label": "Rule",
+      "text": "A Formula for the Riemann Sum with Equal-Width Subintervals\n\nL\n\nb\n\na\n\nƒ(x) dx = limnSq a\n\nn\n\nk=1\n\nƒaa + k b - a n b a\n\nb - a n b (1)",
+      "image": "assets/statements/s-5-3-285-75.webp",
+      "width": 1094,
+      "height": 204,
+      "bounds": [
+        260.75,
+        495.53900146484375,
+        621.25,
+        559.6389770507812
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-5-3-285-76",
+      "sid": "5.3",
+      "page": 285,
+      "kind": "Theorem",
+      "title": "Integrability of Continuous Functions",
+      "label": "THEOREM 1",
+      "text": "THEOREM 1—Integrability of Continuous Functions\n\nIf a function ƒ is continuous over the interval 3a, b4 , or if ƒ has at most finitely \n\nmany jump discontinuities there, then the definite integral 1\n\nb\n\na ƒ(x) dx exists and ƒ \n\nis integrable over 3a, b4 .",
+      "image": "assets/statements/s-5-3-285-76.webp",
+      "width": 1094,
+      "height": 212,
+      "bounds": [
+        260.75,
+        91.75,
+        621.25,
+        158.25
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-5-3-287-77",
+      "sid": "5.3",
+      "page": 287,
+      "kind": "Theorem",
+      "title": "Properties of Definite Integrals",
+      "label": "THEOREM 2",
+      "text": "THEOREM 2 When ƒ and g are integrable over the interval 3a, b4 , the definite \n\nintegral satisfies the rules listed in Table 5.6.",
+      "image": "assets/statements/s-5-3-287-77.webp",
+      "width": 1094,
+      "height": 139,
+      "bounds": [
+        260.75,
+        461.25,
+        621.25,
+        503.75
+      ],
+      "supplement": false,
+      "context": {
+        "image": "assets/statements/table-5-6.webp",
+        "width": 1083,
+        "height": 960,
+        "title": "Table 5.6 — Rules Satisfied by Definite Integrals"
+      }
+    },
+    {
+      "id": "s-5-3-289-78",
+      "sid": "5.3",
+      "page": 289,
+      "kind": "Definition",
+      "title": "Area under a Nonnegative Curve",
+      "label": "Definition",
+      "text": "DEFINITION If y = ƒ(x) is nonnegative and integrable over a closed interval \n\n3a, b4 , then the area under the curve y = ƒ(x) over 3a, b4 is the integral of \n\nƒ from a to b,\n\nA =\n\nL\n\nb\n\na\n\nƒ(x) dx.",
+      "image": "assets/statements/s-5-3-289-78.webp",
+      "width": 1094,
+      "height": 282,
+      "bounds": [
+        260.75,
+        190.27999877929688,
+        621.25,
+        280.17999267578125
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-5-3-290-79",
+      "sid": "5.3",
+      "page": 290,
+      "kind": "Rule",
+      "title": "Integral of x over [a, b]",
+      "label": "Rule",
+      "text": "L\n\nb\n\na\n\nx dx = b2\n\n2 - a22 , a 6 b (2)",
+      "image": "assets/statements/s-5-3-290-79.webp",
+      "width": 1094,
+      "height": 164,
+      "bounds": [
+        236.75,
+        92.75,
+        597.25,
+        143.35000610351562
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-5-3-291-80",
+      "sid": "5.3",
+      "page": 291,
+      "kind": "Rule",
+      "title": "Integrals of a Constant and x²",
+      "label": "Rule",
+      "text": "L\n\nb\n\na\n\nc dx = c(b - a), c any constant (3)\n\nL\n\nb\n\na\n\nx2 dx = b3\n\n3 - a33 , a 6 b (4)",
+      "image": "assets/statements/s-5-3-291-80.webp",
+      "width": 1094,
+      "height": 276,
+      "bounds": [
+        260.75,
+        538.25,
+        621.25,
+        626.3499755859375
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-5-3-291-81",
+      "sid": "5.3",
+      "page": 291,
+      "kind": "Definition",
+      "title": "Average Value of a Function",
+      "label": "Definition",
+      "text": "DEFINITION If ƒ is integrable on 3a, b4 , then its average value on 3a, b4 , \n\nwhich is also called its mean, is\n\nav(ƒ) = 1\n\nb - aL\n\nb\n\na\n\nƒ(x) dx.",
+      "image": "assets/statements/s-5-3-291-81.webp",
+      "width": 1093,
+      "height": 248,
+      "bounds": [
+        261.25,
+        91.75,
+        621.75,
+        170.25
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-5-4-296-82",
+      "sid": "5.4",
+      "page": 296,
+      "kind": "Theorem",
+      "title": "The Mean Value Theorem for Definite Integrals",
+      "label": "THEOREM 3",
+      "text": "THEOREM 3—The Mean Value Theorem for Definite Integrals\n\nIf ƒ is continuous on 3a, b4 , then at some point c in 3a, b4 ,\n\nƒ(c) = 1\n\nb - aL\n\nb\n\na\n\nƒ(x) dx.",
+      "image": "assets/statements/s-5-4-296-82.webp",
+      "width": 1094,
+      "height": 242,
+      "bounds": [
+        236.75,
+        372.74200439453125,
+        597.25,
+        449.24200439453125
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-5-4-298-83",
+      "sid": "5.4",
+      "page": 298,
+      "kind": "Theorem",
+      "title": "The Fundamental Theorem of Calculus, Part 1",
+      "label": "THEOREM 4",
+      "text": "THEOREM 4—The Fundamental Theorem of Calculus, Part 1\n\nIf ƒ is continuous on 3a, b4 , then F(x) = 1\n\nx\n\na ƒ(t) dt is continuous on 3a, b4 and \n\ndifferentiable on (a, b) and its derivative is ƒ(x):\n\nF′(x) = d\n\ndxL\n\nx\n\na\n\nƒ(t) dt = ƒ(x). (2)",
+      "image": "assets/statements/s-5-4-298-83.webp",
+      "width": 1094,
+      "height": 280,
+      "bounds": [
+        236.75,
+        659.4500122070312,
+        597.25,
+        748.75
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-5-4-300-84",
+      "sid": "5.4",
+      "page": 300,
+      "kind": "Theorem",
+      "title": "The Fundamental Theorem of Calculus, Part 2",
+      "label": "THEOREM 4 (Continued)",
+      "text": "THEOREM 4 (Continued)—The Fundamental Theorem of Calculus, Part 2\n\nIf ƒ is continuous over 3a, b4 and F is any antiderivative of ƒ on 3a, b4 , then\n\nL\n\nb\n\na\n\nƒ(x) dx = F(b) - F(a).",
+      "image": "assets/statements/s-5-4-300-84.webp",
+      "width": 1094,
+      "height": 243,
+      "bounds": [
+        236.75,
+        607.6270141601562,
+        597.25,
+        684.6270141601562
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-5-4-301-85",
+      "sid": "5.4",
+      "page": 301,
+      "kind": "Theorem",
+      "title": "The Net Change Theorem",
+      "label": "THEOREM 5",
+      "text": "THEOREM 5—The Net Change Theorem\n\nThe net change in a differentiable function F(x) over an interval a … x … b is the \n\nintegral of its rate of change:\n\nF(b) - F(a) =\n\nL\n\nb\n\na\n\nF′(x) dx. (6)",
+      "image": "assets/statements/s-5-4-301-85.webp",
+      "width": 1094,
+      "height": 280,
+      "bounds": [
+        260.75,
+        311.5469970703125,
+        621.25,
+        400.84698486328125
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-5-4-304-86",
+      "sid": "5.4",
+      "page": 304,
+      "kind": "Rule",
+      "title": "Area between a Curve and the x-Axis",
+      "label": "Rule",
+      "text": "Summary:\n\nTo find the area between the graph of y = ƒ(x) and the x-axis over the interval 3a, b4 :\n\n1. Subdivide 3a, b4 at the zeros of ƒ.\n\n2. Integrate ƒ over each subinterval.\n\n3. Add the absolute values of the integrals.",
+      "image": "assets/statements/s-5-4-304-86.webp",
+      "width": 1094,
+      "height": 283,
+      "bounds": [
+        236.75,
+        359.6300048828125,
+        597.25,
+        450.1300048828125
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-5-5-309-87",
+      "sid": "5.5",
+      "page": 309,
+      "kind": "Theorem",
+      "title": "The Substitution Rule",
+      "label": "THEOREM 6",
+      "text": "THEOREM 6—The Substitution Rule\n\nIf u = g(x) is a differentiable function whose range is an interval I, and ƒ is con\u0002tinuous on I, then\n\nLƒ(g(x)) # g′(x) dx =Lƒ(u) du.",
+      "image": "assets/statements/s-5-5-309-87.webp",
+      "width": 1094,
+      "height": 277,
+      "bounds": [
+        260.75,
+        326.74200439453125,
+        621.25,
+        414.8420104980469
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-5-5-310-88",
+      "sid": "5.5",
+      "page": 310,
+      "kind": "Rule",
+      "title": "The Substitution Method",
+      "label": "Rule",
+      "text": "The Substitution Method to evaluate 1ƒ(g (x))g′(x) dx\n\n1. Substitute u = g(x) and du = (du>dx) dx = g′(x) dx to obtain 1ƒ(u) du.\n\n2. Integrate with respect to u.\n\n3. Replace u by g(x).",
+      "image": "assets/statements/s-5-5-310-88.webp",
+      "width": 1094,
+      "height": 248,
+      "bounds": [
+        236.75,
+        595.4710083007812,
+        597.25,
+        673.9710083007812
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-5-6-314-89",
+      "sid": "5.6",
+      "page": 314,
+      "kind": "Theorem",
+      "title": "Substitution in Definite Integrals",
+      "label": "THEOREM 7",
+      "text": "THEOREM 7—Substitution in Definite Integrals\n\nIf g′ is continuous on the interval 3a, b4 and ƒ is continuous on the range of \n\ng(x) = u, then\n\nL\n\nb\n\na\n\nƒ(g(x)) # g′(x) dx =\n\nL\n\ng(b)\n\ng(a)\n\nƒ(u) du.",
+      "image": "assets/statements/s-5-6-314-89.webp",
+      "width": 1094,
+      "height": 289,
+      "bounds": [
+        236.75,
+        302.5050048828125,
+        597.25,
+        395.0050048828125
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-5-6-316-90",
+      "sid": "5.6",
+      "page": 316,
+      "kind": "Theorem",
+      "title": "Integrals of Even and Odd Functions",
+      "label": "THEOREM 8",
+      "text": "THEOREM 8 Let ƒ be continuous on the symmetric interval 3-a, a4 .\n\n(a) If ƒ is even, then L\n\na\n\n-a\n\nƒ(x) dx = 2\n\nL\n\na\n\n0\n\nƒ(x) dx.\n\n(b) If ƒ is odd, then L\n\na\n\n-a\n\nƒ(x) dx = 0.\n\nx\n\n0\n\n−a a\n\n(b)",
+      "image": "assets/statements/s-5-6-316-90.webp",
+      "width": 1094,
+      "height": 298,
+      "bounds": [
+        236.75,
+        341.18701171875,
+        597.25,
+        436.68701171875
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-5-6-317-91",
+      "sid": "5.6",
+      "page": 317,
+      "kind": "Definition",
+      "title": "Area between Curves",
+      "label": "Definition",
+      "text": "DEFINITION If ƒ and g are continuous with ƒ(x) Ú g(x) throughout 3a, b4 , \n\nthen the area of the region between the curves y = f(x) and y = g(x) from\n\na to b is the integral of (ƒ - g) from a to b:\n\nA =\n\nL\n\nb\n\na\n\n3ƒ(x) - g(x) 4 dx.",
+      "image": "assets/statements/s-5-6-317-91.webp",
+      "width": 1094,
+      "height": 286,
+      "bounds": [
+        260.75,
+        176.30099487304688,
+        621.25,
+        267.8009948730469
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-6-1-333-92",
+      "sid": "6.1",
+      "page": 333,
+      "kind": "Definition",
+      "title": "Volume by Integrable Cross Sections",
+      "label": "Definition",
+      "text": "DEFINITION The volume of a solid of integrable cross-sectional area A(x) \n\nfrom x = a to x = b is the integral of A from a to b,\n\nV =\n\nL\n\nb\n\na\n\nA(x) dx.",
+      "image": "assets/statements/s-6-1-333-92.webp",
+      "width": 1094,
+      "height": 241,
+      "bounds": [
+        260.75,
+        290.9949645996094,
+        621.25,
+        367.4949645996094
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-6-1-333-93",
+      "sid": "6.1",
+      "page": 333,
+      "kind": "Rule",
+      "title": "Calculating the Volume of a Solid",
+      "label": "Rule",
+      "text": "Calculating the Volume of a Solid\n\n1. Sketch the solid and a typical cross-section.\n\n2. Find a formula for A(x), the area of a typical cross-section.\n\n3. Find the limits of integration.\n\n4. Integrate A(x) to find the volume.",
+      "image": "assets/statements/s-6-1-333-93.webp",
+      "width": 1093,
+      "height": 292,
+      "bounds": [
+        261.25,
+        138.31497192382812,
+        621.75,
+        231.81497192382812
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-6-1-335-94",
+      "sid": "6.1",
+      "page": 335,
+      "kind": "Rule",
+      "title": "Volume by Disks for Rotation About the x-Axis",
+      "label": "Rule",
+      "text": "Volume by Disks for Rotation About the x-Axis\n\nV =\n\nL\n\nb\n\na\n\nA(x) dx =\n\nL\n\nb\n\na\n\np3R(x) 4 2 dx.",
+      "image": "assets/statements/s-6-1-335-94.webp",
+      "width": 1094,
+      "height": 205,
+      "bounds": [
+        260.75,
+        684.25,
+        621.25,
+        748.75
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-6-1-336-95",
+      "sid": "6.1",
+      "page": 336,
+      "kind": "Rule",
+      "title": "Volume by Disks about the y-Axis",
+      "label": "Rule",
+      "text": "(b)\n\nx\n\nx\n\n4\n\nVolume by Disks for Rotation About the y-Axis\n\nV =\n\nL\n\nd\n\nc\n\nA(y) dy =\n\nL\n\nd\n\nc\n\np3R(y) 4 2 dy.",
+      "image": "assets/statements/s-6-1-336-95.webp",
+      "width": 1094,
+      "height": 206,
+      "bounds": [
+        236.75,
+        119.7979965209961,
+        597.25,
+        184.29800415039062
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-6-1-338-96",
+      "sid": "6.1",
+      "page": 338,
+      "kind": "Rule",
+      "title": "Volume by Washers for Rotation About the x-Axis",
+      "label": "Rule",
+      "text": "Volume by Washers for Rotation About the x-Axis\n\nV =\n\nL\n\nb\n\na\n\nA(x) dx =\n\nL\n\nb\n\na\n\np1 3R(x) 4 2 - 3 r(x) 4 22 dx.",
+      "image": "assets/statements/s-6-1-338-96.webp",
+      "width": 1094,
+      "height": 206,
+      "bounds": [
+        236.75,
+        435.1499938964844,
+        597.25,
+        499.6499938964844
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-6-3-352-97",
+      "sid": "6.3",
+      "page": 352,
+      "kind": "Definition",
+      "title": "Arc Length of y = f(x)",
+      "label": "Definition",
+      "text": "DEFINITION If ƒ′ is continuous on 3a, b4 , then the length (arc length) of \n\nthe curve y = ƒ(x) from the point A = (a, ƒ(a)) to the point B = (b, ƒ(b)) is \n\nthe value of the integral\n\nL =\n\nL\n\nb\n\na\n\n21 + 3ƒ′(x) 4 2 dx =\n\nL\n\nb\n\na B1 + a\n\ndy\n\ndx\n\nb\n\n2\n\ndx. (3)",
+      "image": "assets/statements/s-6-3-352-97.webp",
+      "width": 1045,
+      "height": 277,
+      "bounds": [
+        236.75,
+        512.5499877929688,
+        580.885986328125,
+        601.0499877929688
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-6-3-353-98",
+      "sid": "6.3",
+      "page": 353,
+      "kind": "Rule",
+      "title": "Arc Length of x = g(y)",
+      "label": "Rule",
+      "text": "Formula for the Length of x = g( y), c \" y \" d\n\nIf g′ is continuous on 3c, d4 , the length of the curve x = g(y) from A = (g(c), c)\n\nto B = (g(d), d) is\n\nL =\n\nL\n\nd\n\nc B1 + a\n\ndx\n\ndy\n\nb\n\n2\n\ndy =\n\nL\n\nd\n\nc\n\n21 + 3g′(y)]\n\n2 dy. (4)",
+      "image": "assets/statements/s-6-3-353-98.webp",
+      "width": 1094,
+      "height": 278,
+      "bounds": [
+        260.75,
+        376.01800537109375,
+        621.25,
+        464.51800537109375
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-6-4-358-99",
+      "sid": "6.4",
+      "page": 358,
+      "kind": "Definition",
+      "title": "Surface Area of Revolution about the x-Axis",
+      "label": "Definition",
+      "text": "DEFINITION If the function ƒ(x) Ú 0 is continuously differentiable on 3a, b4 ,\n\nthe area of the surface generated by revolving the graph of y = ƒ(x) about the \n\nx-axis is\n\nS =\n\nL\n\nb\n\na\n\n2py\n\nB1 + a\n\ndy\n\ndx\n\nb\n\n2\n\ndx =\n\nL\n\nb\n\na\n\n2pƒ(x)21 + (ƒ′(x))2 dx. (3)",
+      "image": "assets/statements/s-6-4-358-99.webp",
+      "width": 1094,
+      "height": 277,
+      "bounds": [
+        236.75,
+        272.989990234375,
+        597.25,
+        361.489990234375
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-6-4-359-100",
+      "sid": "6.4",
+      "page": 359,
+      "kind": "Rule",
+      "title": "Surface Area of Revolution about the y-Axis",
+      "label": "Rule",
+      "text": "Surface Area for Revolution About the y-Axis\n\nIf x = g(y) Ú 0 is continuously differentiable on 3c, d4 , the area of the surface \n\ngenerated by revolving the graph of x = g(y) about the y-axis is\n\nS =\n\nL\n\nd\n\nc\n\n2px\n\nB1 + a\n\ndx\n\ndy\n\nb\n\n2\n\ndy =\n\nL\n\nd\n\nc\n\n2pg(y)21 + (g′(y))\n\n2 dy. (4)",
+      "image": "assets/statements/s-6-4-359-100.webp",
+      "width": 1094,
+      "height": 278,
+      "bounds": [
+        260.75,
+        407.7489929199219,
+        621.25,
+        496.2489929199219
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-6-5-363-101",
+      "sid": "6.5",
+      "page": 363,
+      "kind": "Definition",
+      "title": "Work Done by a Variable Force",
+      "label": "Definition",
+      "text": "DEFINITION The work done by a variable force F(x) in moving an object \n\nalong the x-axis from x = a to x = b is\n\nW =\n\nL\n\nb\n\na\n\nF(x) dx. (2)",
+      "image": "assets/statements/s-6-5-363-101.webp",
+      "width": 1094,
+      "height": 241,
+      "bounds": [
+        260.75,
+        672.25,
+        621.25,
+        748.75
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-6-5-365-102",
+      "sid": "6.5",
+      "page": 365,
+      "kind": "Rule",
+      "title": "The Pressure-Depth Equation",
+      "label": "Rule",
+      "text": "The Pressure-Depth Equation\n\nIn a fluid that is standing still, the pressure p at depth h is the fluid’s weight\u0002density w times h:\n\np = wh. (4)",
+      "image": "assets/statements/s-6-5-365-102.webp",
+      "width": 1094,
+      "height": 229,
+      "bounds": [
+        260.75,
+        194.5489959716797,
+        621.25,
+        267.04901123046875
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-6-5-366-103",
+      "sid": "6.5",
+      "page": 366,
+      "kind": "Rule",
+      "title": "Fluid Force on a Constant-Depth Surface",
+      "label": "Rule",
+      "text": "Fluid Force on a Constant-Depth Surface\n\nF = pA = whA (5)",
+      "image": "assets/statements/s-6-5-366-103.webp",
+      "width": 1094,
+      "height": 157,
+      "bounds": [
+        236.75,
+        700.25,
+        597.25,
+        748.75
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-6-5-366-104",
+      "sid": "6.5",
+      "page": 366,
+      "kind": "Rule",
+      "title": "The Integral for Fluid Force Against a Vertical Flat Plate",
+      "label": "Rule",
+      "text": "The Integral for Fluid Force Against a Vertical Flat Plate\n\nSuppose that a plate submerged vertically in fluid of weight-density w runs from \n\ny = a to y = b on the y-axis. Let L(y) be the length of the horizontal strip mea\u0002sured from left to right along the surface of the plate at level y. Then the force \n\nexerted by the fluid against one side of the plate is\n\nF =\n\nL\n\nb\n\na\n\nw # (strip depth) # L(y) dy. (7)",
+      "image": "assets/statements/s-6-5-366-104.webp",
+      "width": 1094,
+      "height": 350,
+      "bounds": [
+        236.75,
+        144.70399475097656,
+        597.25,
+        257.2039794921875
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-1-388-105",
+      "sid": "7.1",
+      "page": 388,
+      "kind": "Definition",
+      "title": "One-to-One Function",
+      "label": "Definition",
+      "text": "DEFINITION A function ƒ(x) is one-to-one on a domain D if ƒ(x1) ≠ ƒ(x2)\n\nwhenever x1 ≠ x2 in D.",
+      "image": "assets/statements/s-7-1-388-105.webp",
+      "width": 1094,
+      "height": 140,
+      "bounds": [
+        236.75,
+        105.05000305175781,
+        597.25,
+        147.5500030517578
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-1-389-106",
+      "sid": "7.1",
+      "page": 389,
+      "kind": "Rule",
+      "title": "The Horizontal Line Test for One-to-One Functions",
+      "label": "Rule",
+      "text": "The Horizontal Line Test for One-to-One Functions\n\nA function y = ƒ(x) is one-to-one if and only if its graph intersects each hori\u0002zontal line at most once.",
+      "image": "assets/statements/s-7-1-389-106.webp",
+      "width": 1094,
+      "height": 176,
+      "bounds": [
+        260.75,
+        480.1099853515625,
+        621.25,
+        534.6099853515625
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-1-389-107",
+      "sid": "7.1",
+      "page": 389,
+      "kind": "Definition",
+      "title": "Inverse Function",
+      "label": "Definition",
+      "text": "DEFINITION Suppose that ƒ is a one-to-one function on a domain D with range R. \n\nThe inverse function ƒ -1 is defined by\n\nƒ -1(b) = a if ƒ(a) = b.\n\nThe domain of ƒ -1 is R and the range of ƒ -1 is D.",
+      "image": "assets/statements/s-7-1-389-107.webp",
+      "width": 1094,
+      "height": 247,
+      "bounds": [
+        260.75,
+        316.2560119628906,
+        621.25,
+        394.7560119628906
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-1-392-108",
+      "sid": "7.1",
+      "page": 392,
+      "kind": "Theorem",
+      "title": "The Derivative Rule for Inverses",
+      "label": "THEOREM 1",
+      "text": "THEOREM 1—The Derivative Rule for Inverses\n\nIf ƒ has an interval I as domain and ƒ′(x) exists and is never zero on I, then ƒ -1 is dif\u0002ferentiable at every point in its domain (the range of ƒ). The value of (ƒ -1\n\n)′ at a point \n\nb in the domain of ƒ -1 is the reciprocal of the value of ƒ′ at the point a = ƒ -1(b):\n\n(ƒ -1)′(b) = 1\n\nƒ′(ƒ -1(b)) (1)\n\nor\n\ndƒ -1\n\ndx 2\n\nx=b\n\n= 1\n\ndƒ\n\ndx\n\n2\n\n.\n\nx=ƒ -1(b)",
+      "image": "assets/statements/s-7-1-392-108.webp",
+      "width": 1094,
+      "height": 512,
+      "bounds": [
+        236.75,
+        80.75900268554688,
+        597.25,
+        247.41900634765625
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-2-397-109",
+      "sid": "7.2",
+      "page": 397,
+      "kind": "Definition",
+      "title": "Natural Logarithm",
+      "label": "Definition",
+      "text": "DEFINITION The natural logarithm is the function given by\n\nln x =\n\nL\n\nx\n\n1\n\n1\n\nt dt, x 7 0.",
+      "image": "assets/statements/s-7-2-397-109.webp",
+      "width": 1094,
+      "height": 222,
+      "bounds": [
+        260.75,
+        678.75,
+        621.25,
+        748.75
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-2-397-110",
+      "sid": "7.2",
+      "page": 397,
+      "kind": "Definition",
+      "title": "The Number e",
+      "label": "Definition",
+      "text": "DEFINITION The number e is the number in the domain of the natural loga\u0002rithm that satisfies\n\nln (e) =\n\nL\n\ne\n\n1\n\n1\n\nt dt = 1.",
+      "image": "assets/statements/s-7-2-397-110.webp",
+      "width": 1094,
+      "height": 245,
+      "bounds": [
+        260.75,
+        80.95001220703125,
+        621.25,
+        158.75001525878906
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-2-398-111",
+      "sid": "7.2",
+      "page": 398,
+      "kind": "Rule",
+      "title": "Derivative of the Natural Logarithm",
+      "label": "Rule",
+      "text": "d\n\ndx\n\nln u = 1\n\nu\n\ndu\n\nd x\n\n, u 7 0. (2)",
+      "image": "assets/statements/s-7-2-398-111.webp",
+      "width": 1094,
+      "height": 120,
+      "bounds": [
+        236.75,
+        454.1700134277344,
+        597.25,
+        490.4200134277344
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-2-399-112",
+      "sid": "7.2",
+      "page": 399,
+      "kind": "Theorem",
+      "title": "Algebraic Properties of the Natural Logarithm",
+      "label": "THEOREM 2",
+      "text": "THEOREM 2—Algebraic Properties of the Natural Logarithm\n\nFor any numbers b 7 0 and x 7 0, the natural logarithm satisfies the following \n\nrules:\n\n1. Product Rule: ln bx = ln b + ln x\n\n2. Quotient Rule: ln\n\nb\n\nx = ln b - ln x\n\n3. Reciprocal Rule: ln\n\n1\n\nx = -ln x Rule 2 with b = 1\n\n4. Power Rule: ln xr = r ln x For r rational",
+      "image": "assets/statements/s-7-2-399-112.webp",
+      "width": 1094,
+      "height": 444,
+      "bounds": [
+        260.75,
+        518.4959716796875,
+        621.25,
+        662.39599609375
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-2-400-113",
+      "sid": "7.2",
+      "page": 400,
+      "kind": "Rule",
+      "title": "Antiderivative of 1/u",
+      "label": "Rule",
+      "text": "If u is a differentiable function that is never zero, then\n\nL\n\n1\n\nu du = ln \u0016 u \u0016 + C. (3)",
+      "image": "assets/statements/s-7-2-400-113.webp",
+      "width": 1094,
+      "height": 209,
+      "bounds": [
+        236.75,
+        92.75,
+        597.25,
+        158.25
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-2-402-114",
+      "sid": "7.2",
+      "page": 402,
+      "kind": "Rule",
+      "title": "Integrals of the tangent, cotangent, secant, and cosecant functions",
+      "label": "Rule",
+      "text": "Integrals of the tangent, cotangent, secant, and cosecant functions\n\nL tan u du = ln 0sec u 0 + C L sec u du = ln 0sec u + tan u 0 + C\n\nL cot u du = ln 0sin u 0 + C L csc u du = -ln 0 csc u + cot u 0 + C",
+      "image": "assets/statements/s-7-2-402-114.webp",
+      "width": 1094,
+      "height": 331,
+      "bounds": [
+        236.75,
+        614.7130126953125,
+        597.25,
+        720.9630126953125
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-3-405-115",
+      "sid": "7.3",
+      "page": 405,
+      "kind": "Definition",
+      "title": "Natural Exponential Function",
+      "label": "Definition",
+      "text": "DEFINITION For every real number x, we define the natural exponential \n\nfunction to be ex = exp x.",
+      "image": "assets/statements/s-7-3-405-115.webp",
+      "width": 1094,
+      "height": 139,
+      "bounds": [
+        260.75,
+        496.5320129394531,
+        621.25,
+        539.031982421875
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-3-405-116",
+      "sid": "7.3",
+      "page": 405,
+      "kind": "Rule",
+      "title": "Inverse Equations for eˣ and ln x",
+      "label": "Rule",
+      "text": "Inverse Equations for ex and ln x\n\neln x = x (all x 7 0)\n\nln (ex) = x (all x)",
+      "image": "assets/statements/s-7-3-405-116.webp",
+      "width": 1093,
+      "height": 202,
+      "bounds": [
+        261.25,
+        359.9620056152344,
+        621.75,
+        423.4620056152344
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-3-406-117",
+      "sid": "7.3",
+      "page": 406,
+      "kind": "Rule",
+      "title": "Derivative of an Exponential Composite",
+      "label": "Rule",
+      "text": "If u is any differentiable function of x, then\n\nd\n\ndx\n\neu = eu du\n\ndx . (2)",
+      "image": "assets/statements/s-7-3-406-117.webp",
+      "width": 1094,
+      "height": 193,
+      "bounds": [
+        236.75,
+        343.34100341796875,
+        597.25,
+        403.6910095214844
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-3-406-118",
+      "sid": "7.3",
+      "page": 406,
+      "kind": "Rule",
+      "title": "Antiderivative of the Natural Exponential",
+      "label": "Rule",
+      "text": "The general antiderivative of the exponential function\n\nL eu du = eu + C",
+      "image": "assets/statements/s-7-3-406-118.webp",
+      "width": 1093,
+      "height": 201,
+      "bounds": [
+        237.25,
+        80.5510025024414,
+        597.75,
+        143.6009979248047
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-3-407-119",
+      "sid": "7.3",
+      "page": 407,
+      "kind": "Theorem",
+      "title": "Algebraic Properties of the Natural Exponential",
+      "label": "THEOREM 3",
+      "text": "THEOREM 3 For all numbers x, x1, and x2, the natural exponential ex obeys \n\nthe following laws:\n\n1. ex1 ex2 = ex1+x2 2. e-x = 1\n\nex\n\n3. ex1\n\nex2 = ex1-x2 4. (ex1)\n\nr = erx1, if r is rational",
+      "image": "assets/statements/s-7-3-407-119.webp",
+      "width": 1094,
+      "height": 304,
+      "bounds": [
+        260.75,
+        260.510009765625,
+        621.25,
+        358.010009765625
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-3-408-120",
+      "sid": "7.3",
+      "page": 408,
+      "kind": "Definition",
+      "title": "Exponential Function with Base a",
+      "label": "Definition",
+      "text": "DEFINITION For any numbers a 7 0 and x, the exponential function with \n\nbase a is\n\nax = ex ln a.",
+      "image": "assets/statements/s-7-3-408-120.webp",
+      "width": 1094,
+      "height": 194,
+      "bounds": [
+        236.75,
+        547.4199829101562,
+        597.25,
+        607.9199829101562
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-3-408-121",
+      "sid": "7.3",
+      "page": 408,
+      "kind": "Definition",
+      "title": "Real Powers of Positive Numbers",
+      "label": "Definition",
+      "text": "DEFINITION For any x 7 0 and for any real number n,\n\nxn = en ln x.",
+      "image": "assets/statements/s-7-3-408-121.webp",
+      "width": 1094,
+      "height": 158,
+      "bounds": [
+        236.75,
+        295.74798583984375,
+        597.25,
+        344.24798583984375
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-3-408-122",
+      "sid": "7.3",
+      "page": 408,
+      "kind": "Rule",
+      "title": "General Power Rule for Derivatives",
+      "label": "Rule",
+      "text": "General Power Rule for Derivatives\n\nFor x 7 0 and any real number n,\n\nd\n\ndx\n\nxn = nxn-1.\n\nIf x … 0, then the formula holds whenever the derivative, xn, and xn-1 all exist.",
+      "image": "assets/statements/s-7-3-408-122.webp",
+      "width": 1094,
+      "height": 287,
+      "bounds": [
+        236.75,
+        80.75,
+        597.25,
+        172.25
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-3-409-123",
+      "sid": "7.3",
+      "page": 409,
+      "kind": "Theorem",
+      "title": "The Number e as a Limit",
+      "label": "THEOREM 4",
+      "text": "THEOREM 4—The Number e as a Limit\n\nThe number e can be calculated as the limit\n\ne = lim\n\nxS0\n\n(1 + x)\n\n1>x\n\n.",
+      "image": "assets/statements/s-7-3-409-123.webp",
+      "width": 1094,
+      "height": 214,
+      "bounds": [
+        260.75,
+        80.75,
+        621.25,
+        147.85000610351562
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-3-410-124",
+      "sid": "7.3",
+      "page": 410,
+      "kind": "Rule",
+      "title": "Derivative of aᵘ",
+      "label": "Rule",
+      "text": "If a 7 0 and u is a differentiable function of x, then au is a differentiable func\u0002tion of x and\n\nd\n\ndx\n\nau = au ln a\n\ndu\n\ndx\n\n. (3)",
+      "image": "assets/statements/s-7-3-410-124.webp",
+      "width": 1094,
+      "height": 229,
+      "bounds": [
+        236.75,
+        277.3299865722656,
+        597.25,
+        349.697998046875
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-3-410-125",
+      "sid": "7.3",
+      "page": 410,
+      "kind": "Rule",
+      "title": "Antiderivative of aᵘ",
+      "label": "Rule",
+      "text": "L au du = au\n\nln a\n\n+ C. (4)",
+      "image": "assets/statements/s-7-3-410-125.webp",
+      "width": 1094,
+      "height": 155,
+      "bounds": [
+        236.75,
+        199.39999389648438,
+        597.25,
+        247.0
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-3-411-126",
+      "sid": "7.3",
+      "page": 411,
+      "kind": "Definition",
+      "title": "Logarithm with Base a",
+      "label": "Definition",
+      "text": "DEFINITION For any positive number a ≠ 1,\n\nloga x is the inverse function of ax.",
+      "image": "assets/statements/s-7-3-411-126.webp",
+      "width": 1094,
+      "height": 158,
+      "bounds": [
+        260.75,
+        438.1099853515625,
+        621.25,
+        486.6099853515625
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-3-411-127",
+      "sid": "7.3",
+      "page": 411,
+      "kind": "Rule",
+      "title": "Inverse Equations for aˣ and logₐ x",
+      "label": "Rule",
+      "text": "Inverse Equations for ax and loga x\n\naloga x = x (x 7 0)\n\nloga(ax) = x (all x)",
+      "image": "assets/statements/s-7-3-411-127.webp",
+      "width": 1094,
+      "height": 203,
+      "bounds": [
+        260.75,
+        289.7619934082031,
+        621.25,
+        353.2619934082031
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-3-411-128",
+      "sid": "7.3",
+      "page": 411,
+      "kind": "Rule",
+      "title": "Change-of-Base Formula",
+      "label": "Rule",
+      "text": "loga x = ln x\n\nln a. (5)",
+      "image": "assets/statements/s-7-3-411-128.webp",
+      "width": 1094,
+      "height": 139,
+      "bounds": [
+        260.75,
+        186.73800659179688,
+        621.25,
+        228.91400146484375
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-3-412-129",
+      "sid": "7.3",
+      "page": 412,
+      "kind": "Rule",
+      "title": "Derivative of logₐ x",
+      "label": "Rule",
+      "text": "d\n\ndx (loga u) = 1ln a\n\n#\n\n1\n\nu\n\ndu\n\ndx",
+      "image": "assets/statements/s-7-3-412-129.webp",
+      "width": 1094,
+      "height": 140,
+      "bounds": [
+        236.75,
+        613.0499877929688,
+        597.25,
+        655.5499877929688
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-4-416-130",
+      "sid": "7.4",
+      "page": 416,
+      "kind": "Rule",
+      "title": "Law of Exponential Change",
+      "label": "Rule",
+      "text": "The solution of the initial value problem\n\ndy\n\ndt = ky, y(0) = y0\n\nis\n\ny = y0ekt. (2)",
+      "image": "assets/statements/s-7-4-416-130.webp",
+      "width": 1094,
+      "height": 304,
+      "bounds": [
+        236.75,
+        393.22698974609375,
+        597.25,
+        490.72698974609375
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-4-420-131",
+      "sid": "7.4",
+      "page": 420,
+      "kind": "Rule",
+      "title": "Half-Life",
+      "label": "Rule",
+      "text": "Half@life = ln 2\n\nk (7)",
+      "image": "assets/statements/s-7-4-420-131.webp",
+      "width": 1094,
+      "height": 140,
+      "bounds": [
+        236.75,
+        92.75,
+        597.25,
+        135.25
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-5-426-132",
+      "sid": "7.5",
+      "page": 426,
+      "kind": "Theorem",
+      "title": "L’Hôpital’s Rule",
+      "label": "THEOREM 5",
+      "text": "THEOREM 5—L’Hôpital’s Rule\n\nSuppose that ƒ(a) = g(a) = 0, that ƒ and g are differentiable on an open interval \n\nI containing a, and that g′(x) ≠ 0 on I if x ≠ a. Then\n\nlim\n\nxSa\n\nƒ(x)\n\ng(x) = lim\n\nxSa\n\nƒ′(x)\n\ng′(x)\n\n,\n\nassuming that the limit on the right side of this equation exists.",
+      "image": "assets/statements/s-7-5-426-132.webp",
+      "width": 1094,
+      "height": 322,
+      "bounds": [
+        236.75,
+        352.6419982910156,
+        597.25,
+        456.1419982910156
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-5-427-133",
+      "sid": "7.5",
+      "page": 427,
+      "kind": "Rule",
+      "title": "Using L’Hôpital’s Rule",
+      "label": "Rule",
+      "text": "Using L’Hôpital’s Rule\n\nTo find\n\nlim\n\nxSa\n\nƒ(x)\n\ng(x)\n\nby l’Hôpital’s Rule, we continue to differentiate ƒ and g, so long as we still get \n\nthe form 0>0 at x = a. But as soon as one or the other of these derivatives is \n\ndifferent from zero at x = a we stop differentiating. L’Hôpital’s Rule does not \n\napply when either the numerator or denominator has a finite nonzero limit.",
+      "image": "assets/statements/s-7-5-427-133.webp",
+      "width": 1094,
+      "height": 395,
+      "bounds": [
+        260.75,
+        482.6730041503906,
+        621.25,
+        610.1729736328125
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-5-429-134",
+      "sid": "7.5",
+      "page": 429,
+      "kind": "Rule",
+      "title": "Limits of Variable Powers via Logarithms",
+      "label": "Rule",
+      "text": "If limxSa ln ƒ(x) = L, then\n\nlim\n\nxSa\n\nƒ(x) = lim\n\nxSa\n\neln ƒ(x) = eL.\n\nHere a may be either finite or infinite.",
+      "image": "assets/statements/s-7-5-429-134.webp",
+      "width": 1094,
+      "height": 211,
+      "bounds": [
+        260.75,
+        322.32598876953125,
+        621.25,
+        388.82598876953125
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-5-430-135",
+      "sid": "7.5",
+      "page": 430,
+      "kind": "Theorem",
+      "title": "Cauchy’s Mean Value Theorem",
+      "label": "THEOREM 6",
+      "text": "THEOREM 6—Cauchy’s Mean Value Theorem\n\nSuppose functions ƒ and g are continuous on 3a, b4 and differentiable throughout \n\n(a, b) and also suppose g′(x) ≠ 0 throughout (a, b). Then there exists a number \n\nc in (a, b) at which\n\nƒ′(c)\n\ng′(c) = ƒ(b) - ƒ(a)\n\ng(b) - g(a)\n\n.",
+      "image": "assets/statements/s-7-5-430-135.webp",
+      "width": 1094,
+      "height": 305,
+      "bounds": [
+        236.75,
+        92.75,
+        597.25,
+        190.25
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-6-435-136",
+      "sid": "7.6",
+      "page": 435,
+      "kind": "Definition",
+      "title": "Inverse Sine and Inverse Cosine",
+      "label": "Definition",
+      "text": "DEFINITION\n\ny = arcsin x is the number in 3-p>2, p>24 for which sin y = x.\n\ny = arccos x is the number in 30, p4 for which cos y = x.",
+      "image": "assets/statements/s-7-6-435-136.webp",
+      "width": 1094,
+      "height": 203,
+      "bounds": [
+        260.7499694824219,
+        273.75494384765625,
+        621.25,
+        337.25494384765625
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-6-437-137",
+      "sid": "7.6",
+      "page": 437,
+      "kind": "Definition",
+      "title": "Inverse Tangent, Cotangent, Secant and Cosecant",
+      "label": "Definition",
+      "text": "DEFINITIONS\n\ny = arctan x is the number in (-p>2, p>2) for which tan y = x.\n\ny = arccot x is the number in (0, p) for which cot y = x.\n\ny = arcsec x is the number in 30, p>2) ∪ (p>2, p4 for which sec y = x.\n\ny = arccsc x is the number in 3-p>2, 0) ∪ (0, p>24 for which csc y = x.",
+      "image": "assets/statements/s-7-6-437-137.webp",
+      "width": 1094,
+      "height": 293,
+      "bounds": [
+        260.75,
+        436.67498779296875,
+        621.25,
+        530.1749877929688
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-6-438-138",
+      "sid": "7.6",
+      "page": 438,
+      "kind": "Rule",
+      "title": "Derivative of Inverse Sine",
+      "label": "Rule",
+      "text": "d\n\ndx\n\n (arcsin u) = 1\n\n21 - u2\n\ndu\n\ndx , 0 u 0 6 1.",
+      "image": "assets/statements/s-7-6-438-138.webp",
+      "width": 1094,
+      "height": 139,
+      "bounds": [
+        236.75,
+        93.16999816894531,
+        597.25,
+        135.6699981689453
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-6-439-139",
+      "sid": "7.6",
+      "page": 439,
+      "kind": "Rule",
+      "title": "Derivative of Inverse Tangent",
+      "label": "Rule",
+      "text": "d\n\ndx (arctan u) = 1\n\n1 + u2\n\ndu\n\ndx .",
+      "image": "assets/statements/s-7-6-439-139.webp",
+      "width": 1094,
+      "height": 139,
+      "bounds": [
+        260.75,
+        400.5060119628906,
+        621.25,
+        443.0060119628906
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-6-440-140",
+      "sid": "7.6",
+      "page": 440,
+      "kind": "Rule",
+      "title": "Inverse Function–Inverse Cofunction Identities",
+      "label": "Rule",
+      "text": "Inverse Function–Inverse Cofunction Identities\n\n arccos x = p>2 - arcsin x\n\n arccot x = p>2 - arctan x\n\n arccsc x = p>2 - arcsec x",
+      "image": "assets/statements/s-7-6-440-140.webp",
+      "width": 1094,
+      "height": 247,
+      "bounds": [
+        236.74996948242188,
+        248.2339324951172,
+        597.25,
+        326.73394775390625
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-8-455-141",
+      "sid": "7.8",
+      "page": 455,
+      "kind": "Definition",
+      "title": "Faster Growth, Slower Growth and the Same Rate of Growth",
+      "label": "Definition",
+      "text": "DEFINITION Let ƒ(x) and g(x) be positive for x sufficiently large.\n\n1. ƒ grows faster than g as x S q if\n\nlimxSq\n\nƒ(x)\n\ng(x) = q\n\nor, equivalently, if\n\nlimxSq\n\ng(x)\n\nƒ(x) = 0.\n\nWe also say that g grows slower than ƒ as x S q.\n\n2. ƒ and g grow at the same rate as x S q if\n\nlimxSq\n\nƒ(x)\n\ng(x) = L\n\nwhere L is finite and positive.",
+      "image": "assets/statements/s-7-8-455-141.webp",
+      "width": 1094,
+      "height": 662,
+      "bounds": [
+        260.75,
+        399.4020080566406,
+        621.25,
+        615.9019775390625
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-8-456-142",
+      "sid": "7.8",
+      "page": 456,
+      "kind": "Definition",
+      "title": "Little-o Notation",
+      "label": "Definition",
+      "text": "DEFINITION A function ƒ is of smaller order than g as x S q if\n\nlimxSq\n\nƒ(x)\n\ng(x) = 0. We indicate this by writing ƒ = o(g) (“ƒ is little-oh of g”).",
+      "image": "assets/statements/s-7-8-456-142.webp",
+      "width": 1094,
+      "height": 180,
+      "bounds": [
+        236.75,
+        92.75,
+        597.25,
+        148.75
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-7-8-457-143",
+      "sid": "7.8",
+      "page": 457,
+      "kind": "Definition",
+      "title": "Big-O Notation",
+      "label": "Definition",
+      "text": "DEFINITION Let ƒ(x) and g(x) be positive for x sufficiently large. Then ƒ is of \n\nat most the order of g as x S q if there is a positive integer M for which\n\nƒ(x)\n\ng(x) … M,\n\nfor x sufficiently large. We indicate this by writing ƒ = O(g) (“ƒ is big-oh of g”).",
+      "image": "assets/statements/s-7-8-457-143.webp",
+      "width": 1094,
+      "height": 286,
+      "bounds": [
+        260.75,
+        554.9810180664062,
+        621.25,
+        646.4810180664062
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-8-2-471-144",
+      "sid": "8.2",
+      "page": 471,
+      "kind": "Rule",
+      "title": "Integration by Parts Formula",
+      "label": "Rule",
+      "text": "Integration by Parts Formula\n\nLu(x)y′(x) dx = u(x)y(x) -Ly(x) u′(x) dx (1)",
+      "image": "assets/statements/s-8-2-471-144.webp",
+      "width": 1094,
+      "height": 205,
+      "bounds": [
+        260.75,
+        510.6319885253906,
+        621.25,
+        575.1319580078125
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-8-2-471-145",
+      "sid": "8.2",
+      "page": 471,
+      "kind": "Rule",
+      "title": "Integration by Parts Formula—Differential Version",
+      "label": "Rule",
+      "text": "Integration by Parts Formula—Differential Version\n\nL u dy = uy -L ydu (2)",
+      "image": "assets/statements/s-8-2-471-145.webp",
+      "width": 1094,
+      "height": 205,
+      "bounds": [
+        260.75,
+        328.2250061035156,
+        621.25,
+        392.7250061035156
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-8-2-475-146",
+      "sid": "8.2",
+      "page": 475,
+      "kind": "Rule",
+      "title": "Integration by Parts Formula for Definite Integrals",
+      "label": "Rule",
+      "text": "Integration by Parts Formula for Definite Integrals\n\nL\n\nb\n\na\n\nu(x)y′(x) dx = u(x)y(x)d\n\na\n\nb\n\n-\n\nL\n\nb\n\na\n\ny(x) u′(x) dx (3)",
+      "image": "assets/statements/s-8-2-475-146.webp",
+      "width": 1094,
+      "height": 209,
+      "bounds": [
+        260.75,
+        516.75,
+        621.25,
+        582.25
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-8-3-479-147",
+      "sid": "8.3",
+      "page": 479,
+      "kind": "Rule",
+      "title": "Cases for Integrals of Powers of Sine and Cosine",
+      "label": "Rule",
+      "text": "Case 1 If m is odd, we write m as 2k + 1 and use the identity sin2 x =\n\n1 - cos2 x to obtain\n\nsinm x = sin2k+1 x = (sin2 x)k sin x = (1 - cos2 x)k sin x. (1)\n\nThen we combine the single sin x with dx in the integral and set sin x dx equal to \n\n-d(cos x).\n\nCase 2 If n is odd in 1sinm x cosn x dx, we write n as 2k + 1 and use the \n\nidentity cos2 x = 1 - sin2 x to obtain\n\ncosn x = cos2k+1 x = (cos2 x)k cos x = (1 - sin2 x)k cos x.\n\nWe then combine the single cos x with dx and set cos x dx equal to d(sin x).\n\nCase 3 If both m and n are even in 1sinm x cosn x dx, we substitute\n\nsin2 x = 1 - cos 2x\n\n2 , cos2 x = 1 + cos 2x2 (2)\n\nto reduce the integrand to one in lower powers of cos 2x.",
+      "image": "assets/statements/s-8-3-479-147.webp",
+      "width": 1094,
+      "height": 640,
+      "bounds": [
+        260.75,
+        539.25,
+        621.25,
+        748.75
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-8-4-485-148",
+      "sid": "8.4",
+      "page": 485,
+      "kind": "Rule",
+      "title": "Procedure for a Trigonometric Substitution",
+      "label": "Rule",
+      "text": "Procedure for a Trigonometric Substitution\n\n1. Write down the substitution for x, calculate the differential dx, and specify the \n\nselected values of u for the substitution.\n\n2. Substitute the trigonometric expression and the calculated differential into the \n\nintegrand, and then simplify the results algebraically.\n\n3. Integrate the trigonometric integral, keeping in mind the restrictions on the \n\nangle u for reversibility.\n\n4. Draw an appropriate reference triangle to reverse the substitution in the inte\u0002gration result and convert it back to the original variable x.",
+      "image": "assets/statements/s-8-4-485-148.webp",
+      "width": 1094,
+      "height": 436,
+      "bounds": [
+        260.75,
+        222.99200439453125,
+        621.25,
+        364.49200439453125
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-8-4-486-149",
+      "sid": "8.4",
+      "page": 486,
+      "kind": "Rule",
+      "title": "Logarithmic Form of an Inverse Hyperbolic Sine",
+      "label": "Rule",
+      "text": "sinh-1 x\n\na = ln a2a2 + x2a + xab",
+      "image": "assets/statements/s-8-4-486-149.webp",
+      "width": 1094,
+      "height": 151,
+      "bounds": [
+        236.75,
+        271.0,
+        597.25,
+        317.5
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-8-5-490-150",
+      "sid": "8.5",
+      "page": 490,
+      "kind": "Rule",
+      "title": "Method of Partial Fractions When ƒ(x), g(x) Is Proper",
+      "label": "Rule",
+      "text": "Method of Partial Fractions When ƒ(x), g(x) Is Proper\n\n1. Let x - r be a linear factor of g(x). Suppose that (x - r)\n\nm is the highest pow\u0002er of x - r that divides g(x). Then, to this factor, assign the sum of the m\n\npartial fractions:\n\nA1\n\n(x - r)\n\n+\n\nA2\n\n(x - r)\n\n2 + g+\n\nAm\n\n(x - r)\n\nm .\n\nDo this for each distinct linear factor of g(x).\n\n2. Let x2 + px + q be an irreducible quadratic factor of g(x) so that x2 + px + q\n\nhas no real roots. Suppose that (x2 + px + q)\n\nn is the highest power of this fac\u0002tor that divides g(x). Then, to this factor, assign the sum of the n partial frac\u0002tions:\n\nB1x + C1\n\n(x2 + px + q)\n\n+\n\nB2x + C2\n\n(x2 + px + q)\n\n2 + g+\n\nBnx + Cn\n\n(x2 + px + q)\n\nn .\n\nDo this for each distinct quadratic factor of g(x).\n\n3. Set the original fraction ƒ(x)>g(x) equal to the sum of all these partial frac\u0002tions. Clear the resulting equation of fractions and arrange the terms in de\u0002creasing powers of x.\n\n4. Equate the coefficients of corresponding powers of x and solve the resulting \n\nequations for the undetermined coefficients.",
+      "image": "assets/statements/s-8-5-490-150.webp",
+      "width": 1094,
+      "height": 866,
+      "bounds": [
+        236.75,
+        150.0850067138672,
+        597.25,
+        434.58502197265625
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-8-7-504-151",
+      "sid": "8.7",
+      "page": 504,
+      "kind": "Rule",
+      "title": "The Trapezoidal Rule",
+      "label": "Rule",
+      "text": "The Trapezoidal Rule\n\nTo approximate 1\n\nb\n\na ƒ(x) dx, use\n\nT = ∆x\n\n2 ay0 + 2y1 + 2y2 + g+ 2yn-1 + ynb.\n\nThe y’s are the values of ƒ at the partition points\n\nx0 = a, x1 = a + ∆x, x2 = a + 2∆x, . . . , xn-1 = a + (n - 1)∆x, xn = b,\n\nwhere ∆x = (b - a)>n.",
+      "image": "assets/statements/s-8-7-504-151.webp",
+      "width": 1094,
+      "height": 406,
+      "bounds": [
+        236.75,
+        170.2530059814453,
+        597.25,
+        301.75299072265625
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-8-7-506-152",
+      "sid": "8.7",
+      "page": 506,
+      "kind": "Rule",
+      "title": "Simpson’s Rule",
+      "label": "Rule",
+      "text": "Simpson’s Rule\n\nTo approximate 1\n\nb\n\na ƒ(x) dx, use\n\nS = ∆x\n\n3 (y0 + 4y1 + 2y2 + 4y3 + g + 2yn-2 + 4yn-1 + yn).\n\nThe y’s are the values of ƒ at the partition points\n\nx0 = a, x1 = a + ∆x, x2 = a + 2∆x, . . . , xn-1 = a + (n - 1)∆x, xn = b.\n\nThe number n is even, and ∆x = (b - a)>n.",
+      "image": "assets/statements/s-8-7-506-152.webp",
+      "width": 1094,
+      "height": 395,
+      "bounds": [
+        236.75,
+        291.0320129394531,
+        597.25,
+        418.5320129394531
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-8-7-507-153",
+      "sid": "8.7",
+      "page": 507,
+      "kind": "Theorem",
+      "title": "Error Estimates in the Trapezoidal and Simpson’s Rules",
+      "label": "THEOREM 1",
+      "text": "THEOREM 1—Error Estimates in the Trapezoidal and Simpson’s Rules\n\nIf ƒ″ is continuous and M is any upper bound for the values of 0 ƒ″0 on 3a, b4 , \n\nthen the error ET in the trapezoidal approximation of the integral of ƒ from a to b\n\nfor n steps satisfies the inequality\n\n0 ET 0 …\n\nM(b - a)\n\n3\n\n12n2 .\n\nTrapezoidal Rule\n\nIf ƒ(4) is continuous and M is any upper bound for the values of 0 ƒ(4) 0 on 3a, b4 , \n\nthen the error ES in the Simpson’s Rule approximation of the integral of ƒ from a\n\nto b for n steps satisfies the inequality\n\n0 ES 0 …\n\nM(b - a)\n\n5\n\n180n4 .\n\nSimpson’s Rule",
+      "image": "assets/statements/s-8-7-507-153.webp",
+      "width": 1094,
+      "height": 506,
+      "bounds": [
+        260.75,
+        486.70001220703125,
+        621.25,
+        651.2000122070312
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-8-8-513-154",
+      "sid": "8.8",
+      "page": 513,
+      "kind": "Definition",
+      "title": "Improper Integrals of Type I",
+      "label": "Definition",
+      "text": "DEFINITION Integrals with infinite limits of integration are improper inte\u0002grals of Type I.\n\n1. If ƒ(x) is continuous on [a, q), then\n\nL\n\nq\n\na\n\nƒ(x) dx = lim\n\nbS qL\n\nb\n\na\n\nƒ(x) dx.\n\n2. If ƒ(x) is continuous on (-q, b4 , then\n\nL\n\nb\n\n-q\n\nƒ(x) dx = lim aS- qL\n\nb\n\na\n\nƒ(x) dx.\n\n3. If ƒ(x) is continuous on (-q, q), then\n\nL\n\nq\n\n-q\n\nƒ(x) dx =\n\nL\n\nc\n\n-q\n\nƒ(x) dx +\n\nL\n\nq\n\nc\n\nƒ(x) dx,\n\nwhere c is any real number.\n\nIn each case, if the limit exists and is finite, we say that the improper integral \n\nconverges and that the limit is the value of the improper integral. If the limit fails \n\nto exist, the improper integral diverges.",
+      "image": "assets/statements/s-8-8-513-154.webp",
+      "width": 1094,
+      "height": 779,
+      "bounds": [
+        260.75,
+        92.75,
+        621.25,
+        348.25
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-8-8-516-155",
+      "sid": "8.8",
+      "page": 516,
+      "kind": "Definition",
+      "title": "Improper Integrals of Type II",
+      "label": "Definition",
+      "text": "DEFINITION Integrals of functions that become infinite at a point within the \n\ninterval of integration are improper integrals of Type II.\n\n1. If ƒ(x) is continuous on (a, b4 and discontinuous at a, then\n\nL\n\nb\n\na\n\nƒ(x) dx = limcSa +\n\nL\n\nb\n\nc\n\nƒ(x) dx.\n\n2. If ƒ(x) is continuous on 3a, b) and discontinuous at b, then\n\nL\n\nb\n\na\n\nƒ(x) dx = limcSb\u0002L\n\nc\n\na\n\nƒ(x) dx.\n\n3. If ƒ(x) is discontinuous at c, where a 6 c 6 b, and continuous on \n\n3a, c) ∪ (c, b4 , then\n\nL\n\nb\n\na\n\nƒ(x) dx =\n\nL\n\nc\n\na\n\nƒ(x) dx +\n\nL\n\nb\n\nc\n\nƒ(x) dx.\n\nIn each case, if the limit exists and is finite, we say the improper integral \n\nconverges and that the limit is the value of the improper integral. If the limit \n\ndoes not exist, the integral diverges.",
+      "image": "assets/statements/s-8-8-516-155.webp",
+      "width": 1094,
+      "height": 814,
+      "bounds": [
+        236.75,
+        194.0,
+        597.25,
+        461.5
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-8-8-518-156",
+      "sid": "8.8",
+      "page": 518,
+      "kind": "Theorem",
+      "title": "Direct Comparison Test",
+      "label": "THEOREM 2",
+      "text": "THEOREM 2—Direct Comparison Test\n\nLet ƒ and g be continuous on 3a, q) with 0 … ƒ(x) … g(x) for all x Ú a. Then\n\n1. If\n\nL\n\nq\n\na\n\ng(x) dx converges, then\n\nL\n\nq\n\na\n\nƒ(x) dx also converges.\n\n2. If\n\nL\n\nq\n\na\n\nƒ(x) dx diverges, then\n\nL\n\nq\n\na\n\ng(x) dx also diverges.",
+      "image": "assets/statements/s-8-8-518-156.webp",
+      "width": 1094,
+      "height": 341,
+      "bounds": [
+        236.75,
+        80.75,
+        597.25,
+        190.25
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-8-8-519-157",
+      "sid": "8.8",
+      "page": 519,
+      "kind": "Theorem",
+      "title": "Limit Comparison Test",
+      "label": "THEOREM 3",
+      "text": "THEOREM 3—Limit Comparison Test\n\nIf the positive functions ƒ and g are continuous on 3a, q), and if\n\nlimxSq\n\nƒ(x)\n\ng(x) = L, 0 6 L 6 q,\n\nthen\n\nL\n\nq\n\na\n\nƒ(x) dx and L\n\nq\n\na\n\ng(x) dx\n\neither both converge or both diverge.",
+      "image": "assets/statements/s-8-8-519-157.webp",
+      "width": 1094,
+      "height": 425,
+      "bounds": [
+        260.75,
+        80.75,
+        621.25,
+        218.25
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-16-2-1026-158",
+      "sid": "16.2",
+      "page": 1026,
+      "kind": "Rule",
+      "title": "Integrating Factor Method for Linear Equations",
+      "label": "Rule",
+      "text": "To solve the linear equation y′ + P(x) y = Q(x), multiply both sides by the inte\u0002grating factor y(x) = e1P(x) dx and integrate both sides.",
+      "image": "assets/statements/s-16-2-1026-158.webp",
+      "width": 1094,
+      "height": 140,
+      "bounds": [
+        236.75,
+        573.7319946289062,
+        597.25,
+        616.2319946289062
+      ],
+      "supplement": false
+    },
+    {
+      "id": "s-16-4-1037-159",
+      "sid": "16.4",
+      "page": 1037,
+      "kind": "Definition",
+      "title": "Equilibrium Values and Rest Points",
+      "label": "Definition",
+      "text": "DEFINITION If dy>dx = g(y) is an autonomous differential equation, then the \n\nvalues of y for which dy>dx = 0 are called equilibrium values or rest points.",
+      "image": "assets/statements/s-16-4-1037-159.webp",
+      "width": 1094,
+      "height": 139,
+      "bounds": [
+        260.75,
+        576.5,
+        621.25,
+        619.0
+      ],
+      "supplement": false
+    }
+  ],
+  "pastExams": [
+    {
+      "year": 2022,
+      "date": "20 December 2022",
+      "minutes": 180,
+      "total": 148,
+      "pdf": "assets/exams/2022/Final2022.pdf",
+      "pages": [
+        "assets/exams/2022/page-1.webp",
+        "assets/exams/2022/page-2.webp",
+        "assets/exams/2022/page-3.webp",
+        "assets/exams/2022/page-4.webp",
+        "assets/exams/2022/page-5.webp",
+        "assets/exams/2022/page-6.webp",
+        "assets/exams/2022/page-7.webp"
+      ],
+      "questions": [
+        {
+          "id": "1",
+          "title": "True or False",
+          "points": 12,
+          "pages": [
+            {
+              "page": 3,
+              "image": "assets/exams/2022/q-1-p-3.webp",
+              "width": 928,
+              "height": 587
+            }
+          ],
+          "text": "1. [12] True or False (in general)? No explanation is required.\n\nFor parts (i) to (iv), the functions f(x) and g(x) are assumed to be positive\n\nfor sufficiently large x, and we consider x → ∞.\n\n(i) If f = o(g), then f = O(g).\n\n(ii) If f and g grow at the same rate, then f = O(g) and g = O(f).\n\n(iii) The function log2 grows faster than log10.\n\n(iv) ln(ln(x)) = O(ln(x)).\n\n(v) If f and g are both increasing and differentiable on (−∞, ∞), then\n\nthe composite function f ◦ g is also increasing and differentiable on\n\n(−∞, ∞).\n\n(vi) The function f(x) = x − sin x is increasing on (−∞, ∞).\n\n"
+        },
+        {
+          "id": "2",
+          "title": "Short Questions",
+          "points": 15,
+          "pages": [
+            {
+              "page": 3,
+              "image": "assets/exams/2022/q-2-p-3.webp",
+              "width": 926,
+              "height": 913
+            }
+          ],
+          "text": "2. [15] Short Questions. No explanation is required.\n\n(i) The equation x\n\n3−3y+1 = e\n\ny determines y as a function of x implicitly.\n\nFind dy/dx at x = 0. (Note that (x, y) = (0, 0) satisfies the equation.)\n\n(ii) Fill in the blank: arccot0\n\n(x) = .\n\n(iii) Find dy/dx, where y = x\n\n√\n\nx\n\n.\n\n(iv) Find f\n\n0\n\n(x), where f(x) = Z 1\n\ncos(x)\n\np\n\n1 − t\n\n2 dt.\n\n(v) Decompose the following fraction into partial fractions:\n\n1\n\n(x − 1)2\n\n(x − 2)\n\n.\n\n3"
+        },
+        {
+          "id": "3",
+          "title": "Slope Fields",
+          "points": 4,
+          "pages": [
+            {
+              "page": 4,
+              "image": "assets/exams/2022/q-3-p-4.webp",
+              "width": 927,
+              "height": 822
+            }
+          ],
+          "text": "3. [4] Match the following differential equations (1) to (4) with their slope\n\nfields (I) to (IV). No justification is required\n\n(1) y\n\n0 = sin x sin y (2) y\n\n0 = 2 − y (3) y\n\n0 = x(2 − y) (4) y\n\n0 = x + y − 1\n\n"
+        },
+        {
+          "id": "4",
+          "title": "Linear Approximation",
+          "points": 4,
+          "pages": [
+            {
+              "page": 4,
+              "image": "assets/exams/2022/q-4-p-4.webp",
+              "width": 927,
+              "height": 129
+            }
+          ],
+          "text": "4. [4] Find an approximated value for arctan(1.01) by using standard linear\n\napproximation centred at x = 1. State your final answer in three decimal\n\nplaces (e.g., e ≈ 2.718).\n\n"
+        },
+        {
+          "id": "5",
+          "title": "Trapezoidal and Simpson’s Rules",
+          "points": 9,
+          "pages": [
+            {
+              "page": 4,
+              "image": "assets/exams/2022/q-5-p-4.webp",
+              "width": 927,
+              "height": 640
+            }
+          ],
+          "text": "5. [6+3] Consider the integral\n\nZ 1.2\n\n0\n\ne\n\nx\n\n2\n\ndx\n\nand supposing we use the Trapezoidal Rule and Simpson’s Rule to approx￾imate it with the number of intervals n = 6.\n\n(i) Write down the expressions of the two approximated values (T and S)\n\nin the form of sums. No simplification is required.\n\n(ii) Will the Trapezoidal Rule over-estimate or under-estimate the true\n\nvalue of the integral? Briefly explain why.\n\n4"
+        },
+        {
+          "id": "6",
+          "title": "Inverse Functions",
+          "points": 6,
+          "pages": [
+            {
+              "page": 5,
+              "image": "assets/exams/2022/q-6-p-5.webp",
+              "width": 926,
+              "height": 196
+            }
+          ],
+          "text": "6. [3+3] Consider the function f(x) = 2x\n\n3 −3x\n\n2 + 4 defined on D = [1, ∞).\n\n(i) Prove that f\n\n−1\n\nexists by showing that f is injective (one-to-one).\n\n(ii) Find (f\n\n−1\n\n)\n\n0\n\n(4).\n\n"
+        },
+        {
+          "id": "7",
+          "title": "Area between Curves",
+          "points": 6,
+          "pages": [
+            {
+              "page": 5,
+              "image": "assets/exams/2022/q-7-p-5.webp",
+              "width": 920,
+              "height": 61
+            }
+          ],
+          "text": "7. [6] Find the area enclosed by the curves y = 2x\n\n2 + x − 9 and y = x − 1.\n\n"
+        },
+        {
+          "id": "8",
+          "title": "Limits",
+          "points": 16,
+          "pages": [
+            {
+              "page": 5,
+              "image": "assets/exams/2022/q-8-p-5.webp",
+              "width": 873,
+              "height": 465
+            }
+          ],
+          "text": "8. [16] Evaluate the following limits, or explain why they do not exist.\n\n(i) lim\n\nx→0+\n\n(1 + sin(4x))cot x\n\n(ii) limn→∞ \u0012\n\nn\n\nn2 + 12\n\n+\n\nn\n\nn2 + 22\n\n+ . . . +\n\nn\n\nn2 + (n − 1)2\n\n+\n\nn\n\nn2 + n2\n\n\u0013\n\n(iii) limx→∞ \u0012\n\na\n\nx − 1\n\n(a − 1)x\n\n\u00131\n\nx\n\n, where a ∈ (0, 1) is a constant.\n\n(iv) lim\n\nx→0\n\nx −\n\nZ x\n\n0\n\ne\n\nt\n\n2\n\ndt\n\nx\n\n2 sin(2x)\n\n"
+        },
+        {
+          "id": "9",
+          "title": "Integrals",
+          "points": 24,
+          "pages": [
+            {
+              "page": 5,
+              "image": "assets/exams/2022/q-9-p-5.webp",
+              "width": 656,
+              "height": 865
+            }
+          ],
+          "text": "9. [24] Find the following integrals.\n\n(i) Z\n\ne\n\n1/x\n\nx\n\n2\n\ndx\n\n(ii) Z 1/2\n\n0\n\nx\n\n2\n\n√\n\n1 − x\n\n2\n\ndx\n\n(iii) Z 1\n\n0\n\narccos x dx\n\n(iv) Z 1\n\n−3\n\nx + 8\n\nx\n\n2 + 6x + 13\n\ndx\n\n(v) Z π/4\n\n0\n\ntan5\n\n(x) dx\n\n(vi) Z ∞\n\n0\n\n1 + x\n\n2\n\n1 + x\n\n4\n\ndx \u0010\n\nhint: consider u = x −\n\n1\n\nx\n\n.\n\n\u0011\n\n5"
+        },
+        {
+          "id": "10",
+          "title": "Linear Initial Value Problem",
+          "points": 6,
+          "pages": [
+            {
+              "page": 6,
+              "image": "assets/exams/2022/q-10-p-6.webp",
+              "width": 707,
+              "height": 150
+            }
+          ],
+          "text": "10. [6] Find the solution to the initial value problem\n\nxy0 = y + x\n\n2\n\nsin x, x > 0, y(π) = 0.\n\n"
+        },
+        {
+          "id": "11",
+          "title": "Optimization",
+          "points": 6,
+          "pages": [
+            {
+              "page": 6,
+              "image": "assets/exams/2022/q-11-p-6.webp",
+              "width": 930,
+              "height": 162
+            }
+          ],
+          "text": "11. [6] You have a certain area A of material to make a cylindrical can of\n\nradius r and height h. The material of area A includes the top, the bottom\n\nand the side of the cylinder. Find the values of r and h so that the volume\n\nof the cylinder is maximized.\n\n"
+        },
+        {
+          "id": "12",
+          "title": "Arc Length",
+          "points": 6,
+          "pages": [
+            {
+              "page": 6,
+              "image": "assets/exams/2022/q-12-p-6.webp",
+              "width": 679,
+              "height": 177
+            }
+          ],
+          "text": "12. [6] Find the length of the curve given by\n\ny =\n\nZ x\n\n0\n\np\n\ncos(2t) dt, 0 ≤ x ≤\n\nπ\n\n2\n\n.\n\n"
+        },
+        {
+          "id": "13",
+          "title": "Volume and Related Rates",
+          "points": 15,
+          "pages": [
+            {
+              "page": 6,
+              "image": "assets/exams/2022/q-13-p-6.webp",
+              "width": 927,
+              "height": 626
+            }
+          ],
+          "text": "13. [6+5+4] The curve given by\n\ny = arcsin \u0010x\n\na\n\n\u0011\n\n, 0 ≤ x ≤ a,\n\nis revolved around the y-axis to form an open bowl facing up. Starting from\n\ntime t = 0, water is let in from the top of the bowl at a volume rate of r(t)\n\ngiven by\n\nr(t) = Ae− t\n\nk , t ≥ 0.\n\nHere, A, a, and k are all positive constants.\n\n(i) Find the volume of the bowl.\n\n(ii) For a given pair of values of A and k, find the value of a so that the\n\nbowl will become full (but not overflow) as time t goes to infinity. Use\n\nthis value of a in part (iii) below.\n\n(iii) Find the time point t0 when the water level in the bowl is at y = π/4.\n\n"
+        },
+        {
+          "id": "14",
+          "title": "Hydrostatic Force",
+          "points": 7,
+          "pages": [
+            {
+              "page": 6,
+              "image": "assets/exams/2022/q-14-p-6.webp",
+              "width": 929,
+              "height": 471
+            },
+            {
+              "page": 7,
+              "image": "assets/exams/2022/q-14-p-7.webp",
+              "width": 907,
+              "height": 495
+            }
+          ],
+          "text": "14. [2+5] Consider a plate formed by the region enclosed by the curves\n\ny = ln(bx), b > 0,\n\nthe vertical line x = a, where a > 0, and the horizontal x-axis. It is immersed\n\nin water with a depth of H, i.e., the water surface is at y = H. The weight\n\ndensity of the water is w. Assume that ab = e, where e is Euler’s number.\n\n6\n(i) Find the smallest value L of H so that the plate is totally immersed\n\nin the water.\n\n(ii) Compute the force F exerted against one side of the plate when it is\n\ncompletely immersed in the water with the depth equal to the smallest\n\nvalue L above.\n\n"
+        },
+        {
+          "id": "15",
+          "title": "Improper Integrals",
+          "points": 12,
+          "pages": [
+            {
+              "page": 7,
+              "image": "assets/exams/2022/q-15-p-7.webp",
+              "width": 926,
+              "height": 1344
+            }
+          ],
+          "text": "15. [12] For each of the following improper integrals, determine whether it\n\nconverges or diverges.\n\n(i) Z ∞\n\n2\n\ne\n\n−x\n\nx\n\ndx\n\n(ii) Z 2\n\n1\n\nx\n\nx\n\n3 − 1\n\ndx\n\n(iii) Z π/2\n\n0\n\ntan2\n\n(θ) dθ\n\n7"
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "date": "18 December 2023",
+      "minutes": 180,
+      "total": 162,
+      "pdf": "assets/exams/2023/Final2023.pdf",
+      "pages": [
+        "assets/exams/2023/page-1.webp",
+        "assets/exams/2023/page-2.webp",
+        "assets/exams/2023/page-3.webp",
+        "assets/exams/2023/page-4.webp",
+        "assets/exams/2023/page-5.webp",
+        "assets/exams/2023/page-6.webp"
+      ],
+      "questions": [
+        {
+          "id": "1",
+          "title": "True or False",
+          "points": 12,
+          "pages": [
+            {
+              "page": 3,
+              "image": "assets/exams/2023/q-1-p-3.webp",
+              "width": 927,
+              "height": 674
+            }
+          ],
+          "text": "1. [12] True (T) or False (F)? No justification is required.\n\n(i) The limit lim\n\nx→0\n\nsin x\n\nx\n\n4/3\n\ndoes not exist.\n\n(ii) Supposing the functions f(x) and g(x) are positive for sufficiently large\n\nx, if f and g grow at the same rate as x → ∞, then f = O(g) and\n\ng = O(f) as x → ∞.\n\n(iii) 1\n\nx\n\n−\n\n1\n\nx\n\n2\n\n= o\n\n\u0012\n\n1\n\nx\n\n\u0013\n\nas x → ∞.\n\n(iv) Z ∞\n\n−∞\n\nx dx = 0.\n\n(v) Assume that we use n evenly spaced subintervals of [a, b] to approxi￾mate a definite integral over [a, b]. Then Simpson’s rule with n subin￾tervals always provides a smaller approximation error comparing to\n\nthe trapezoidal rule with n subintervals.\n\n(vi) Every autonomous differential equation has at least one equilibrium\n\nvalue.\n\n"
+        },
+        {
+          "id": "2",
+          "title": "Short Questions",
+          "points": 18,
+          "pages": [
+            {
+              "page": 3,
+              "image": "assets/exams/2023/q-2-p-3.webp",
+              "width": 928,
+              "height": 833
+            },
+            {
+              "page": 4,
+              "image": "assets/exams/2023/q-2-p-4.webp",
+              "width": 913,
+              "height": 415
+            }
+          ],
+          "text": "2. [18] Short questions: no intermediate step is required.\n\n(i) If y =\n\nZ 0\n\ntan x\n\n1\n\n1 + t\n\n2\n\ndt, then dy/dx is ( ).\n\n(ii) Let f(x) = x\n\n3 − 3x\n\n2 − 1, x ≥ 2. Then the value of df −1\n\ndy at the point\n\ny = 15 = f(4) is ( ).\n\n(iii) Let y be a function of x that satisfies yy0 = −x and y(0) = −1. Which\n\nof the following could be the graph of the function?\n\nA. A straight line.\n\nB. A circle.\n\nC. The upper half of a semicircle.\n\nD. The lower half of a semicircle.\n\n(iv) The equation 2xy + y\n\n2 = x + y defines a curve on the xy-plane. The\n\nslope of the tangent line to the curve at (x, y) = (0, 0) is ( ).\n\n3\n(v) The linearization of f(x) = sin(2x) centred at x = 0 is L(x) = ( ).\n\n(vi) Find the partial fraction decomposition for 2\n\nx\n\n3 − x\n\n2 + x − 1\n\n.\n\n"
+        },
+        {
+          "id": "3",
+          "title": "Limits",
+          "points": 15,
+          "pages": [
+            {
+              "page": 4,
+              "image": "assets/exams/2023/q-3-p-4.webp",
+              "width": 468,
+              "height": 362
+            }
+          ],
+          "text": "3. [15] Evaluate the following limits.\n\n(i) lim\n\nx→0\n\n√2\n\n4 + x −\n\n√3\n\n8 + x\n\nx\n\n.\n\n(ii) limx→∞\n\ne\n\n2x arctan(e\n\nx\n\n)\n\ne\n\n2x + x\n\n.\n\n(iii) limn→∞\n\nXn\n\nk=1\n\nln \n\nn\n\nr\n\n1 +\n\nk\n\nn\n\n!\n\n.\n\n"
+        },
+        {
+          "id": "4",
+          "title": "Integrals",
+          "points": 35,
+          "pages": [
+            {
+              "page": 4,
+              "image": "assets/exams/2023/q-4-p-4.webp",
+              "width": 502,
+              "height": 692
+            }
+          ],
+          "text": "4. [35] Evaluate the following integrals.\n\n(i) Z\n\n(x + 10)(x − 10)1/3\n\ndx.\n\n(ii) Z\n\n1\n\n9x\n\n2 + 6x + 5\n\ndx.\n\n(iii) Z\n\nln x\n\nx\n\n2\n\ndx.\n\n(iv) Z\n\ncos(ln x) dx.\n\n(v) Z\n\ntan5\n\nθ sec7\n\nθ dθ.\n\n(vi) Z 3\n\n2\n\n1\n\nx\n\n2\n\n√\n\nx\n\n2 − 1\n\ndx.\n\n(vii) Z 1\n\n0\n\nx\n\n4\n\n(1 − x)\n\n4\n\n1 + x\n\n2\n\ndx.\n\n"
+        },
+        {
+          "id": "5",
+          "title": "Arc Length",
+          "points": 6,
+          "pages": [
+            {
+              "page": 4,
+              "image": "assets/exams/2023/q-5-p-4.webp",
+              "width": 697,
+              "height": 365
+            }
+          ],
+          "text": "5. [6] Find the length of the curve given by\n\nx = (y/4)2 − 2 ln(y/4), 4 ≤ y ≤ 12.\n\n4"
+        },
+        {
+          "id": "6",
+          "title": "Volume of Revolution",
+          "points": 6,
+          "pages": [
+            {
+              "page": 5,
+              "image": "assets/exams/2023/q-6-p-5.webp",
+              "width": 841,
+              "height": 188
+            }
+          ],
+          "text": "6. [6] Find the volume of the solid generated by revolving the curve\n\ny =\n\n1\n\n√\n\n1 + x\n\n2\n\n,\n\n−\n\n√\n\n3\n\n3\n\n≤ x ≤\n\n√\n\n3\n\nabout the x-axis.\n\n"
+        },
+        {
+          "id": "7",
+          "title": "Inverse Derivatives and FTC",
+          "points": 6,
+          "pages": [
+            {
+              "page": 5,
+              "image": "assets/exams/2023/q-7-p-5.webp",
+              "width": 887,
+              "height": 207
+            }
+          ],
+          "text": "7. [6] Suppose that x and y are related by the equation\n\ny =\n\nZ x\n\n0\n\n1\n\n√\n\n1 + t\n\n2\n\ndt.\n\nShow that d\n\n2x\n\ndy2\n\n= Kx for some real number K, and find the value of K.\n\n"
+        },
+        {
+          "id": "8",
+          "title": "Limits and Improper Integrals",
+          "points": 10,
+          "pages": [
+            {
+              "page": 5,
+              "image": "assets/exams/2023/q-8-p-5.webp",
+              "width": 679,
+              "height": 138
+            }
+          ],
+          "text": "8. [10] Find the nonzero real constant a for which\n\nlim\n\nx→0\n\n(cos x)\n\n2a/(x\n\n2\n\n) = 2 Z ∞\n\na\n\nxe−x\n\ndx.\n\n"
+        },
+        {
+          "id": "9",
+          "title": "Separable Initial Value Problem",
+          "points": 7,
+          "pages": [
+            {
+              "page": 5,
+              "image": "assets/exams/2023/q-9-p-5.webp",
+              "width": 774,
+              "height": 132
+            }
+          ],
+          "text": "9. [7] Solve the differential equation with the initial condition:\n\ndy\n\ndx + xy2 − 2y\n\n2 = 2 − x, y(0) = 1.\n\n"
+        },
+        {
+          "id": "10",
+          "title": "Linear Differential Equation",
+          "points": 7,
+          "pages": [
+            {
+              "page": 5,
+              "image": "assets/exams/2023/q-10-p-5.webp",
+              "width": 865,
+              "height": 138
+            }
+          ],
+          "text": "10. [7] Find the general solution to the following differential equation:\n\ny\n\n0 −\n\nsin x\n\n1 + cos x\n\ny =\n\nx\n\n2\n\n1 + cos x\n\n, 1 + cos x 6= 0.\n\n"
+        },
+        {
+          "id": "11",
+          "title": "Motion and Work",
+          "points": 14,
+          "pages": [
+            {
+              "page": 5,
+              "image": "assets/exams/2023/q-11-p-5.webp",
+              "width": 927,
+              "height": 779
+            }
+          ],
+          "text": "11. [4+4+6] A particle moves along the x-axis with a velocity (in m/sec)\n\nof\n\nv(t) = 2t − t\n\n2\n\n, t ≥ 0.\n\nIt starts at the point x = 0 at time t = 0 (sec), and the velocity is positive\n\nin the positive x-direction.\n\n(i) Compute the distance it traveled over the interval 0 ≤ t ≤ 3 sec.\n\n(ii) Compute its x-coordinate at time t = 3 sec.\n\n(iii) Supposing a resistive force of F(t) (in N) acts on the particle where\n\nF(t) = −a v(t), t ≥ 0.\n\nHere, a > 0 is a constant and the negative sign indicates that the\n\nforce F(t) acts in a direction opposite to the velocity v(t). Compute\n\nthe work done by the particle to overcome the force over the interval\n\n0 ≤ t ≤ 3 sec.\n\n5"
+        },
+        {
+          "id": "12",
+          "title": "Volume and Related Rates",
+          "points": 10,
+          "pages": [
+            {
+              "page": 6,
+              "image": "assets/exams/2023/q-12-p-6.webp",
+              "width": 929,
+              "height": 454
+            }
+          ],
+          "text": "12. [6+4] The portion of the curve given by\n\ny = arctan(x), 0 ≤ x ≤ a, a > 0\n\nis rotated around the y-axis to form a bowl facing up. All the lengths are\n\nmeasured in meters. Water is let in from the top at the constant rate of\n\nr (in m3/sec) beginning at time t = 0 sec at which time point the bowl is\n\nempty. Assume that arctan(a) > π/4.\n\n(i) Find the time T sec it takes for the water level to reach the height of\n\ny = π/4 meters.\n\n(ii) At time t = T sec, find the rate at which the water level is rising.\n\n"
+        },
+        {
+          "id": "13",
+          "title": "Improper Integrals",
+          "points": 10,
+          "pages": [
+            {
+              "page": 6,
+              "image": "assets/exams/2023/q-13-p-6.webp",
+              "width": 926,
+              "height": 293
+            }
+          ],
+          "text": "13. [5+5] For each of the following improper integrals, either find its value,\n\nor show that it diverges.\n\n(i) Z ∞\n\n0\n\n3\n\nx\n\n1 + 32x\n\ndx.\n\n(ii) Z 1\n\n0\n\nln2\n\n(x + 1)√3\n\nx\n\n2 + x sin x\n\nx\n\n4\n\ndx.\n\n"
+        },
+        {
+          "id": "14",
+          "title": "Symmetry of an Integral",
+          "points": 6,
+          "pages": [
+            {
+              "page": 6,
+              "image": "assets/exams/2023/q-14-p-6.webp",
+              "width": 652,
+              "height": 844
+            }
+          ],
+          "text": "14. [6] Supposing\n\nZ 4\n\n0\n\ne\n\n(x−2)4\n\ndx = K,\n\nfind the value of\n\nZ 4\n\n0\n\nxe(x−2)4\n\ndx.\n\nIn the notation above, (x − 2)4\n\nis the exponent of e.\n\n6"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "date": "16 December 2024",
+      "minutes": 180,
+      "total": 232,
+      "pdf": "assets/exams/2024/Final2024.pdf",
+      "pages": [
+        "assets/exams/2024/page-1.webp",
+        "assets/exams/2024/page-2.webp",
+        "assets/exams/2024/page-3.webp",
+        "assets/exams/2024/page-4.webp",
+        "assets/exams/2024/page-5.webp",
+        "assets/exams/2024/page-6.webp"
+      ],
+      "questions": [
+        {
+          "id": "1",
+          "title": "Short Questions",
+          "points": 54,
+          "pages": [
+            {
+              "page": 1,
+              "image": "assets/exams/2024/q-1-p-1.webp",
+              "width": 1164,
+              "height": 1007
+            },
+            {
+              "page": 2,
+              "image": "assets/exams/2024/q-1-p-2.webp",
+              "width": 1157,
+              "height": 1842
+            },
+            {
+              "page": 3,
+              "image": "assets/exams/2024/q-1-p-3.webp",
+              "width": 1173,
+              "height": 1298
+            }
+          ],
+          "text": "1. (54 points) Short Questions(for these questions, NO need to show your work, just\n\nwrite down your answers in the Exam Book; NO partial credits for each question)\n\n(i). True or False: If f is differentiable at c, then f is continuous at c.\n\nTrue False\n\n(ii). True or False: The derivative of an even and differentiable function is odd, and\n\nthe derivative of an odd and differentiable function is even.\n\nTrue False\n\n(iii). True or False: Given a function h(x) = |x|\n\nx\n\n, x ∈ (−∞, 0) ∪ (0,∞). By appropri￾ately defining the value of h(0), the extended function h is able to be continuous\n\non (−∞, ∞).\n\nTrue False\n\n(iv). Find the slopes of the devil’s curve y\n\n4 − 4y\n\n2 = x\n\n4 − 9x\n\n2 at the point (−3, 2).\n\n(v). True or False: Let f(x) = x\n\n3 + bx2 + cx + d be a cubic function. If b\n\n2 < 3c, then\n\nf has no local extreme values.\n\nTrue False\n2\n\n(vi). True or False: If the function f is continuous in [a, b], then there is a point\n\na < c < b such that f(c) = f(a) + (f(b) − f(a))/3.\n\nTrue False\n\n(vii). Find the linearization L(x) of x +\n\n1\n\nx\n\nat x = 1.\n\n(viii). Let f(x) = x\n\n3 − 3x\n\n2 − 1, x ≥ 2. Find (f\n\n−1\n\n)\n\n0\n\n(−1).\n\n(ix). For the function f(x) = −2x\n\n3 − x\n\n2 + 6x + 10, let M be a midpoint Riemann sum\n\nof f over the interval [0, 1]. Which of the following statements is true?\n\n(a) f(x) is concave down; M > R 1\n\n0\n\nf(x) dx always holds no matter what partition\n\nof [0, 1] we use.\n\n(b) f(x) is concave down; M < R 1\n\n0\n\nf(x) dx always holds no matter what partition\n\nof [0, 1] we use.\n\n(c) None of the above.\n\n(x). Which of the following functions grows at the fastest rate as x → ∞?\n\n(a) (1314x)\n\nπ+2024\n\n(b) e\n\nx + 48\n\n(c) e\n\n(x\n\n2\n\n)\n\n(d) x\n\nx/3\n\n(xi). For the following statements, consider x → ∞. Choose all that are true.\n\n(a) arctan x = O(1)\n\n(b) ln(ln x) = O(ln x)\n\n(c) x\n\n−2 + x\n\n−4 = O(x\n\n−4\n\n)\n\n(d) x = o(x + ln x)\n\n(xii). Suppose a curve y = f(x), a ≤ x ≤ b, is revolved about the x-axis, the formula\n\nthat should be used for computing the surface area of the revolution is\n\n(a) S = 2π\n\nZ b\n\na\n\n|y|\n\ns\n\n1 + (dx\n\ndy )\n\n2 dy\n\n(b) S = 2π\n\nZ b\n\na\n\n|y|\n\nr\n\n1 + (dy\n\ndx)\n\n2 dx\n\n(c) S = 2π\n\nZ b\n\na\n\n|y|\n\nr\n\n1 +\n\ndy\n\ndx dx\n\n(d) S = 2π\n\nZ b\n\na\n\n|y|\n\ns\n\n1 +\n\ndx\n\ndy dy\n\n(xiii). The volume of the solid generated by rotating about the x-axis the region below\n\nthe curve y =\n\n√\n\nx and above the interval [0, 1] is\n3\n\n(a) π\n\n2\n\n(b) π\n\n3\n\n(c) 2π\n\n(d) π\n\n2\n\n(xiv). True or False: If uv = (x − 1)e\n\nx\n\n2\n\nand R 1\n\n0\n\nudv = −1, then R 1\n\n0\n\nvdu = 0.\n\nTrue False\n\n(xv). To find the integral Z\n\nsec4\n\nθdθ, we use the substitution:\n\n(a) u = sin θ\n\n(b) u = cos θ\n\n(c) u = tan θ\n\n(xvi). Estimate I =\n\nZ 1\n\n0\n\n1\n\n1 + x\n\n2\n\ndx by using Simpson’s Rule with n = 2 steps.\n\n(xvii). Use Euler’s method to approximate y(3), where y(x) is the solution of the following\n\ninitial value problem\n\ny\n\n0 = 1 −\n\ny\n\nx\n\n, y(2) = −1,\n\nwith the increment size dx = ∆x = 0.5.\n\n(xviii). Which of the following statements is NOT correct?\n\n(a) dH/dt = HS −H can be used to model Newton’s Law of Cooling, where H(t)\n\nis the temperature of an object at time t and HS is the constant temperature\n\nof the surrounding medium.\n\n(b) The criticism on the Malthusian Model (Exponential Population Growth\n\nModel) dP/dt = kP (k is a positive constant) is that the exponential growth\n\nof the population predicted by this model cannot be sustained in the real\n\nworld, due to limited number of resources.\n\n(c) dP/dt = P\n\n2 − P is a special case of the logistic model.\n\n"
+        },
+        {
+          "id": "2",
+          "title": "Limits",
+          "points": 24,
+          "pages": [
+            {
+              "page": 3,
+              "image": "assets/exams/2024/q-2-p-3.webp",
+              "width": 1144,
+              "height": 542
+            }
+          ],
+          "text": "2. (24 points) Find each of the following limits or explain why the limit does not exist.\n\n(a) lim x→−∞\n\n√\n\nx\n\n2 + 2024 + x.\n\n(b) limx→0\n\nsin(3x) − 3x + x\n\n2\n\nsin(x) sin(2x)\n\n.\n\n(c) lim\n\nx→0+\n\n[cos(√\n\nx)]1/ sin x\n\n.\n\n(d) limn→∞\n\n1\n\nn\n\nXn\n\nk=1\n\ne\n\nk\n\nn ."
+        },
+        {
+          "id": "3",
+          "title": "Derivatives",
+          "points": 18,
+          "pages": [
+            {
+              "page": 4,
+              "image": "assets/exams/2024/q-3-p-4.webp",
+              "width": 1165,
+              "height": 363
+            }
+          ],
+          "text": "3. (18 points) Find each of the following derivatives or explain why the derivative does\n\nnot exist.\n\n(a) d\n\ndxx\n\nsin x\n\n(b) f\n\n0\n\n(x), where\n\nf(x) = Z x\n\n2\n\nx4\n\nlog10(\n\n√\n\nu)du\n\n(c) f\n\n0\n\n(1), where f(x) = |x\n\n2 − 1|.\n\n"
+        },
+        {
+          "id": "4",
+          "title": "Curve Analysis",
+          "points": 16,
+          "pages": [
+            {
+              "page": 4,
+              "image": "assets/exams/2024/q-4-p-4.webp",
+              "width": 1069,
+              "height": 261
+            }
+          ],
+          "text": "4. (16 points) Let f(x) = (x\n\n2 + 2x + 2)e\n\n−x\n\n.\n\n(a) Find the open intervals on which f is increasing and decreasing.\n\n(b) Find the coordinates of its local maximums and local minimums (if any).\n\n(c) Find the open intervals on which f is concave up and concave down.\n\n(d) Find the coordinates of its inflection points (if any).\n\n"
+        },
+        {
+          "id": "5",
+          "title": "Optimization",
+          "points": 8,
+          "pages": [
+            {
+              "page": 4,
+              "image": "assets/exams/2024/q-5-p-4.webp",
+              "width": 1164,
+              "height": 386
+            }
+          ],
+          "text": "5. (8 points) The rectangle shown below has one side on the positive y-axis, one side on\n\nthe positive x-axis, and its upper-right vertex on the curve y = (ln x)/x2\n\n, x ≥ 1. What\n\nvalue of x gives the rectangle its largest area, and what is that area?\n\n"
+        },
+        {
+          "id": "6",
+          "title": "Area between Curves",
+          "points": 8,
+          "pages": [
+            {
+              "page": 4,
+              "image": "assets/exams/2024/q-6-p-4.webp",
+              "width": 1167,
+              "height": 94
+            }
+          ],
+          "text": "6. (8 points) Find the area of the region in the first quadrant bounded by the graphs of\n\nthe functions f(x) = e\n\nx\n\n, g(x) = cos x and the line x = π/2.\n\n"
+        },
+        {
+          "id": "7",
+          "title": "Volume of Revolution",
+          "points": 8,
+          "pages": [
+            {
+              "page": 4,
+              "image": "assets/exams/2024/q-7-p-4.webp",
+              "width": 1165,
+              "height": 94
+            }
+          ],
+          "text": "7. (8 points) Let R be the (finite) region bounded by y = (x − 1)2 and y = x + 1. Find\n\nthe volume of the solid obtained by rotating R about the x-axis.\n\n"
+        },
+        {
+          "id": "8",
+          "title": "Integrals",
+          "points": 36,
+          "pages": [
+            {
+              "page": 4,
+              "image": "assets/exams/2024/q-8-p-4.webp",
+              "width": 769,
+              "height": 486
+            },
+            {
+              "page": 5,
+              "image": "assets/exams/2024/q-8-p-5.webp",
+              "width": 1126,
+              "height": 653
+            }
+          ],
+          "text": "8. (36 points) Compute the following integrals\n\n(i)\n\nZ\n\ncos √\n\nx\n\n√\n\nx sin √\n\nx\n\ndx.\n\n(ii)\n\nZ\n\ndx\n\n(x + 3)(x\n\n2 + 2x + 1).\n5\n\n(iii)\n\nZ\n\ndx\n\n√\n\n4x − x\n\n2\n\n(iv)\n\nZ\n\nx ln(x + 1)dx\n\n(v)\n\nZ\n\ne\n\nxdx\n\n√\n\ne\n\n2x − 4\n\n(vi)\n\nZ\n\nsin(2x) sin(6x)dx\n\n"
+        },
+        {
+          "id": "9",
+          "title": "Work: Pumping Water",
+          "points": 10,
+          "pages": [
+            {
+              "page": 5,
+              "image": "assets/exams/2024/q-9-p-5.webp",
+              "width": 1166,
+              "height": 201
+            }
+          ],
+          "text": "9. (10 pts) The graph of y = x\n\n3 on 0 ≤ x ≤ 1 is revolved about the y-axis to form a\n\ntank that is then filled with salt water from the Dead Sea (density is approximately\n\n11400N/m3\n\n), where both x and y are measured in meters. Set up an integral for the\n\nwork needed to pump all the water to the top of the tank. Do not spend your time\n\ncomputing the integral!\n\n"
+        },
+        {
+          "id": "10",
+          "title": "Improper Integrals",
+          "points": 12,
+          "pages": [
+            {
+              "page": 5,
+              "image": "assets/exams/2024/q-10-p-5.webp",
+              "width": 1178,
+              "height": 342
+            }
+          ],
+          "text": "10. (12 points) Determine the convergence of each of the following improper integrals (you\n\nare not required to find its value if the integral is convergent).\n\n(i)\n\nZ ∞\n\n1\n\n2 + sin x\n\nx\n\ndx.\n\n(ii)\n\nZ 1\n\n0\n\n1\n\nsin(√\n\nx)\n\ndx.\n\n"
+        },
+        {
+          "id": "11",
+          "title": "Differential Equations",
+          "points": 12,
+          "pages": [
+            {
+              "page": 5,
+              "image": "assets/exams/2024/q-11-p-5.webp",
+              "width": 710,
+              "height": 213
+            }
+          ],
+          "text": "11. (12 pts) Solve the following differential equations\n\n(a) dy\n\ndx = xex\n\n2−y\n\n;\n\n(b) x\n\ndy\n\ndx − 2y = x\n\n3\n\n, x > 0, y(1) = 2.\n\n"
+        },
+        {
+          "id": "12",
+          "title": "Mixing Model",
+          "points": 10,
+          "pages": [
+            {
+              "page": 5,
+              "image": "assets/exams/2024/q-12-p-5.webp",
+              "width": 1179,
+              "height": 424
+            }
+          ],
+          "text": "12. (10 points) A tank initially contains 200 L of fresh water. A solution containing 0.08\n\nkg/L of soluble lawn fertilizer runs into the tank at the rate of 3 L/min, and the\n\nwell-mixed mixture is pumped out of the tank at the same rate. Derive a differential\n\nequation for the amount F(t) of fertilizer inside the tank at time t, and specify the initial\n\ncondition F(0). DO NOT SPEND TIME SOLVING the DIFFERENTIAL\n\nEQUATION!"
+        },
+        {
+          "id": "13",
+          "title": "Autonomous Equations and Phase Lines",
+          "points": 16,
+          "pages": [
+            {
+              "page": 6,
+              "image": "assets/exams/2024/q-13-p-6.webp",
+              "width": 1178,
+              "height": 1694
+            }
+          ],
+          "text": "13. (16 points) Consider the autonomous differential equation\n\ndP\n\ndt = 3P(9 − P)(P − 0.07),\n\nwhere P(t), measured in thousands, is the number of graduate students at CUHKSZ\n\nat time t.\n\n(i) Find all equilibrium solutions of the differential equation.\n\n(ii) Perform phase-line analysis to the equation.\n\n(iii) We know that currently CUHKSZ has 4.1 thousands graduate students. Use the\n\nresult from (ii) to predict the long-time population of graduate students on the campus,\n\ni.e., predict limt→∞ P(t).\n\n(iv) What would be the long-time population of graduate students if the university\n\nstarted off with only 60 graduate students?"
+        }
+      ]
+    }
+  ],
+  "statementAudit": {
+    "markers": [
+      {
+        "page": 58,
+        "label": "DEFINITION",
+        "context": "DEFINITION The average rate of change of y = ƒ(x) with respect to x over \r\nthe interval 3x1, x2 4 is\r\n∆y\r\n∆x = ƒ(x2) - ƒ",
+        "box": [
+          256.22198486328125,
+          396.9580078125,
+          262.0264892578125,
+          403.7409973144531
+        ],
+        "matched": true
+      },
+      {
+        "page": 66,
+        "label": "THEOREM 1",
+        "context": "THEOREM 1—Limit Laws\r\nIf L, M, c, and k are real numbers and\r\nlim\r\nxSc\r\nƒ(x) = L and lim\r\nxSc\r\ng(x) = M, then\r\n1. Sum Ru",
+        "box": [
+          255.5760040283203,
+          618.7680053710938,
+          261.0669860839844,
+          625.551025390625
+        ],
+        "matched": true
+      },
+      {
+        "page": 67,
+        "label": "THEOREM 2",
+        "context": "THEOREM 2—Limits of Polynomials\r\nIf P(x) = anxn + an-1xn-1 + g + a0, then\r\nlim\r\nxSc\r\nP(x) = P(c) = ancn + an-1cn-1 + g +",
+        "box": [
+          279.57598876953125,
+          362.869384765625,
+          285.0669860839844,
+          369.6523742675781
+        ],
+        "matched": true
+      },
+      {
+        "page": 67,
+        "label": "THEOREM 3",
+        "context": "THEOREM 3—Limits of Rational Functions\r\nIf P(x) and Q(x) are polynomials and Q(c) ≠ 0, then\r\nlim\r\nxSc\r\nP(x)\r\nQ(x) = P(c)",
+        "box": [
+          279.57598876953125,
+          277.8746032714844,
+          285.0669860839844,
+          284.6575927734375
+        ],
+        "matched": true
+      },
+      {
+        "page": 70,
+        "label": "THEOREM 4",
+        "context": "THEOREM 4—The Sandwich Theorem\r\nSuppose that g(x) … ƒ(x) … h(x) for all x in some open interval containing c, \r\nexcept p",
+        "box": [
+          255.5760040283203,
+          730.0,
+          261.0669860839844,
+          736.7830200195312
+        ],
+        "matched": true
+      },
+      {
+        "page": 75,
+        "label": "DEFINITION",
+        "context": "DEFINITION Let ƒ(x) be defined on an open interval about c, except possibly at c\r\nitself. We say that the limit of ƒ(x) ",
+        "box": [
+          279.72088623046875,
+          476.18560791015625,
+          285.525390625,
+          482.9685974121094
+        ],
+        "matched": true
+      },
+      {
+        "page": 84,
+        "label": "THEOREM 6",
+        "context": "THEOREM 6 Suppose that a function f is defined on an open interval \r\ncontaining c, except perhaps at c itself. Then ƒ(x)",
+        "box": [
+          255.5760040283203,
+          443.75,
+          261.0669860839844,
+          450.5329895019531
+        ],
+        "matched": true
+      },
+      {
+        "page": 85,
+        "label": "DEFINITIONS",
+        "context": "DEFINITIONS (a) Assume the domain of ƒ contains an interval (c, d ) to the \r\nright of c. We say that ƒ(x) has right-hand",
+        "box": [
+          279.7216796875,
+          669.2540283203125,
+          285.52618408203125,
+          676.0370483398438
+        ],
+        "matched": true
+      },
+      {
+        "page": 86,
+        "label": "THEOREM 7",
+        "context": "THEOREM 7—Limit of the Ratio sin U,U as U u 0\r\nlim\r\nuS0\r\nsin u\r\nu = 1 (u in radians) (1)\r\nProof  The plan is to show tha",
+        "box": [
+          255.07510375976562,
+          214.4755096435547,
+          260.56610107421875,
+          221.25851440429688
+        ],
+        "matched": true
+      },
+      {
+        "page": 91,
+        "label": "DEFINITIONS",
+        "context": "DEFINITIONS Let c be a real number that is either an interior point or an \r\nendpoint of an interval in the domain of ƒ.\r",
+        "box": [
+          280.22198486328125,
+          232.82000732421875,
+          286.0264892578125,
+          239.60301208496094
+        ],
+        "matched": true
+      },
+      {
+        "page": 94,
+        "label": "THEOREM 9",
+        "context": "THEOREM 9—Compositions of Continuous Functions\r\nIf ƒ is continuous at c and g is continuous at ƒ(c), then the compositio",
+        "box": [
+          255.0749969482422,
+          128.5,
+          260.56597900390625,
+          135.2830047607422
+        ],
+        "matched": true
+      },
+      {
+        "page": 94,
+        "label": "THEOREM 8",
+        "context": "THEOREM 8—Properties of Continuous Functions\r\nIf the functions ƒ and g are continuous at x = c, then the following algeb",
+        "box": [
+          255.0749969482422,
+          729.9998779296875,
+          260.56597900390625,
+          736.7828979492188
+        ],
+        "matched": true
+      },
+      {
+        "page": 95,
+        "label": "THEOREM 10",
+        "context": "THEOREM 10—Limits of Continuous Functions\r\nIf limxSc ƒ(x) = b and g is continuous at the point b, then\r\nlim\r\nxSc\r\ng(ƒ(x)",
+        "box": [
+          279.5760498046875,
+          140.50006103515625,
+          285.0670471191406,
+          147.28306579589844
+        ],
+        "matched": true
+      },
+      {
+        "page": 96,
+        "label": "THEOREM 11",
+        "context": "THEOREM 11—The Intermediate Value Theorem for Continuous Functions\r\nIf ƒ is a continuous function on a closed interval 3",
+        "box": [
+          255.5760040283203,
+          386.0400085449219,
+          261.0669860839844,
+          392.822998046875
+        ],
+        "matched": true
+      },
+      {
+        "page": 102,
+        "label": "DEFINITIONS",
+        "context": "DEFINITIONS\r\n1. We say that ƒ(x) has the limit L as x approaches infinity and write\r\nlimxSq ƒ(x) = L\r\nif, for every numb",
+        "box": [
+          256.22198486328125,
+          630.0579833984375,
+          262.0264892578125,
+          636.8410034179688
+        ],
+        "matched": true
+      },
+      {
+        "page": 103,
+        "label": "THEOREM 12",
+        "context": "THEOREM 12 All the Limit Laws in Theorem 1 are true when we replace \r\nlimxSc by limxS q or limxS - q. That is, the varia",
+        "box": [
+          279.57598876953125,
+          671.1199951171875,
+          285.0669860839844,
+          677.9030151367188
+        ],
+        "matched": true
+      },
+      {
+        "page": 104,
+        "label": "DEFINITION",
+        "context": "DEFINITION A line y = b is a horizontal asymptote of the graph of a function \r\ny = ƒ(x) if either\r\nlimxS q\r\n ƒ(x) = b or",
+        "box": [
+          256.22198486328125,
+          650.8280029296875,
+          262.0264892578125,
+          657.6110229492188
+        ],
+        "matched": true
+      },
+      {
+        "page": 108,
+        "label": "DEFINITIONS",
+        "context": "DEFINITIONS\r\n1. We say that ƒ(x) approaches infinity as x approaches c, and write\r\nlim\r\nxSc\r\n ƒ(x) = q,\r\nif for every po",
+        "box": [
+          256.22198486328125,
+          272.02996826171875,
+          262.0264892578125,
+          278.8129577636719
+        ],
+        "matched": true
+      },
+      {
+        "page": 109,
+        "label": "DEFINITION",
+        "context": "DEFINITION A line x = a is a vertical asymptote of the graph of a function \r\ny = ƒ(x) if either\r\nlimxSa+ ƒ(x) = {q or li",
+        "box": [
+          279.97149658203125,
+          311.6499938964844,
+          285.7760009765625,
+          318.4329833984375
+        ],
+        "matched": true
+      },
+      {
+        "page": 120,
+        "label": "DEFINITIONS",
+        "context": "DEFINITIONS The slope of the curve y = ƒ(x) at the point P(x0, ƒ(x0)) is the \r\nnumber\r\nlim\r\nhS0\r\nƒ(x0 + h) - ƒ(x0)\r\nh  (",
+        "box": [
+          256.22198486328125,
+          177.8000030517578,
+          262.0264892578125,
+          184.5830078125
+        ],
+        "matched": true
+      },
+      {
+        "page": 121,
+        "label": "DEFINITION",
+        "context": "DEFINITION The derivative of a function ƒ at a point x0, denoted ƒ′(x0), is\r\nƒ′(x0) = lim\r\nhS0\r\nƒ(x0 + h) - ƒ(x0)\r\nh\r\npr",
+        "box": [
+          280.22198486328125,
+          200.25,
+          286.0264892578125,
+          207.0330047607422
+        ],
+        "matched": true
+      },
+      {
+        "page": 124,
+        "label": "DEFINITION",
+        "context": "DEFINITION The derivative of the function ƒ(x) with respect to the variable x\r\nis the function ƒ′ whose value at x is\r\nƒ",
+        "box": [
+          256.22198486328125,
+          215.10589599609375,
+          262.0264892578125,
+          221.88890075683594
+        ],
+        "matched": true
+      },
+      {
+        "page": 129,
+        "label": "THEOREM 1",
+        "context": "THEOREM 1—Differentiability Implies Continuity If ƒ has a derivative at \r\nx = c, then ƒ is continuous at x = c.\r\nProof  ",
+        "box": [
+          279.57598876953125,
+          682.8320922851562,
+          285.0669860839844,
+          689.6151123046875
+        ],
+        "matched": true
+      },
+      {
+        "page": 142,
+        "label": "DEFINITION",
+        "context": "DEFINITION The instantaneous rate of change of ƒ with respect to x at x0 is \r\nthe derivative\r\nƒ′(x0) = lim\r\nhS0\r\nƒ(x0 + ",
+        "box": [
+          256.22198486328125,
+          545.2000122070312,
+          262.0264892578125,
+          551.9830322265625
+        ],
+        "matched": true
+      },
+      {
+        "page": 143,
+        "label": "DEFINITION",
+        "context": "DEFINITION Velocity (instantaneous velocity) is the derivative of position \r\nwith respect to time. If a body’s position ",
+        "box": [
+          280.22198486328125,
+          624.6110229492188,
+          286.0264892578125,
+          631.39404296875
+        ],
+        "matched": true
+      },
+      {
+        "page": 143,
+        "label": "DEFINITION",
+        "context": "DEFINITION Speed is the absolute value of velocity.\r\nSpeed = \u001c y(t)\u001c = `\r\nds\r\ndt\r\n`\r\nEXAMPLE 2  Figure 3.15 shows the gr",
+        "box": [
+          279.72198486328125,
+          361.1629943847656,
+          285.5264892578125,
+          367.94598388671875
+        ],
+        "matched": true
+      },
+      {
+        "page": 144,
+        "label": "DEFINITIONS",
+        "context": "DEFINITIONS Acceleration is the derivative of velocity with respect to time. \r\nIf a body’s position at time t is s = ƒ(t",
+        "box": [
+          256.22198486328125,
+          340.7715148925781,
+          262.0264892578125,
+          347.55450439453125
+        ],
+        "matched": true
+      },
+      {
+        "page": 160,
+        "label": "THEOREM 2",
+        "context": "THEOREM 2—The Chain Rule If ƒ(u) is differentiable at the point u = g(x)\r\nand g(x) is differentiable at x, then the comp",
+        "box": [
+          255.5760040283203,
+          729.5,
+          261.0669860839844,
+          736.2830200195312
+        ],
+        "matched": true
+      },
+      {
+        "page": 181,
+        "label": "DEFINITIONS",
+        "context": "DEFINITIONS If ƒ is differentiable at x = a, then the approximating function\r\nL(x) = ƒ(a) + ƒ′(a)(x - a)\r\nis the lineari",
+        "box": [
+          280.22198486328125,
+          418.90301513671875,
+          286.0264892578125,
+          425.6860046386719
+        ],
+        "matched": true
+      },
+      {
+        "page": 183,
+        "label": "DEFINITION",
+        "context": "DEFINITION Let y = ƒ(x) be a differentiable function. The differential dx is \r\nan independent variable. The differential",
+        "box": [
+          280.22198486328125,
+          362.0580139160156,
+          286.0264892578125,
+          368.84100341796875
+        ],
+        "matched": true
+      },
+      {
+        "page": 201,
+        "label": "DEFINITIONS",
+        "context": "DEFINITIONS Let ƒ be a function with domain D. Then ƒ has an absolute \r\nmaximum value on D at a point c if\r\nƒ(x) … ƒ(c) ",
+        "box": [
+          280.22198486328125,
+          261.8171081542969,
+          286.0264892578125,
+          268.60009765625
+        ],
+        "matched": true
+      },
+      {
+        "page": 202,
+        "label": "THEOREM 1",
+        "context": "THEOREM 1—The Extreme Value Theorem\r\nIf ƒ is continuous on a closed interval 3a, b4 , then ƒ attains both an absolute \r\n",
+        "box": [
+          255.5760040283203,
+          263.2958068847656,
+          261.0669860839844,
+          270.07879638671875
+        ],
+        "matched": true
+      },
+      {
+        "page": 203,
+        "label": "DEFINITIONS",
+        "context": "DEFINITIONS A function ƒ has a local maximum value at a point c within its \r\ndomain D if ƒ(x) … ƒ(c) for all x∊D lying i",
+        "box": [
+          280.22198486328125,
+          297.3168029785156,
+          286.0264892578125,
+          304.09979248046875
+        ],
+        "matched": true
+      },
+      {
+        "page": 204,
+        "label": "THEOREM 2",
+        "context": "THEOREM 2—The First Derivative Theorem for Local Extreme Values\r\nIf ƒ has a local maximum or minimum value at an interio",
+        "box": [
+          255.5760040283203,
+          439.6871032714844,
+          261.0669860839844,
+          446.4700927734375
+        ],
+        "matched": true
+      },
+      {
+        "page": 205,
+        "label": "DEFINITION",
+        "context": "DEFINITION An interior point of the domain of a function ƒ where ƒ′ is zero \r\nor undefined is a critical point of ƒ.\r\nTh",
+        "box": [
+          280.22198486328125,
+          604.6119995117188,
+          286.0264892578125,
+          611.39501953125
+        ],
+        "matched": true
+      },
+      {
+        "page": 209,
+        "label": "THEOREM 3",
+        "context": "THEOREM 3—Rolle’s Theorem\r\nSuppose that y = ƒ(x) is continuous over the closed interval 3a, b4 and differen￾tiable at ev",
+        "box": [
+          279.57598876953125,
+          560.2039794921875,
+          285.0669860839844,
+          566.9869995117188
+        ],
+        "matched": true
+      },
+      {
+        "page": 210,
+        "label": "THEOREM 4",
+        "context": "THEOREM 4—The Mean Value Theorem\r\nSuppose y = ƒ(x) is continuous over a closed interval 3a, b4 and differentiable \r\non t",
+        "box": [
+          255.5760040283203,
+          388.85809326171875,
+          261.0669860839844,
+          395.6410827636719
+        ],
+        "matched": true
+      },
+      {
+        "page": 211,
+        "label": "COROLLARY 1",
+        "context": "COROLLARY 1 If ƒ′(x) = 0 at each point x of an open interval (a, b), then \r\nƒ(x) = C for all x∊(a, b), where C is a cons",
+        "box": [
+          279.8609924316406,
+          209.62710571289062,
+          285.99798583984375,
+          216.72360229492188
+        ],
+        "matched": true
+      },
+      {
+        "page": 212,
+        "label": "COROLLARY 2",
+        "context": "COROLLARY 2 If ƒ′(x) = g′(x) at each point x in an open interval (a, b), then \r\nthere exists a constant C such that ƒ(x)",
+        "box": [
+          255.36099243164062,
+          617.7440185546875,
+          261.49798583984375,
+          624.8405151367188
+        ],
+        "matched": true
+      },
+      {
+        "page": 215,
+        "label": "COROLLARY 3",
+        "context": "COROLLARY 3 Suppose that ƒ is continuous on 3a, b4 and differentiable on \r\n(a, b).\r\nIf ƒ′(x) 7 0 at each point x∊(a, b),",
+        "box": [
+          279.8609924316406,
+          336.4013977050781,
+          285.99798583984375,
+          343.4978942871094
+        ],
+        "matched": true
+      },
+      {
+        "page": 221,
+        "label": "DEFINITION",
+        "context": "DEFINITION The graph of a differentiable function y = ƒ(x) is\r\n(a) concave up on an open interval I if ƒ′ is increasing ",
+        "box": [
+          280.22198486328125,
+          730.0,
+          286.0264892578125,
+          736.7830200195312
+        ],
+        "matched": true
+      },
+      {
+        "page": 221,
+        "label": "DEFINITION",
+        "context": "DEFINITION A point (c, ƒ(c)) where the graph of a function has a tangent line \r\nand where the concavity changes is a poi",
+        "box": [
+          280.22198486328125,
+          203.19000244140625,
+          286.0264892578125,
+          209.97300720214844
+        ],
+        "matched": true
+      },
+      {
+        "page": 224,
+        "label": "THEOREM 5",
+        "context": "THEOREM 5—Second Derivative Test for Local Extrema\r\nSuppose ƒ″ is continuous on an open interval that contains x = c.\r\n1",
+        "box": [
+          255.5760040283203,
+          730.0,
+          261.0669860839844,
+          736.7830200195312
+        ],
+        "matched": true
+      },
+      {
+        "page": 249,
+        "label": "DEFINITION",
+        "context": "DEFINITION A function F is an antiderivative of ƒ on an interval I if \r\nƒ′(x) = ƒ(x) for all x in I.\r\nThe process of rec",
+        "box": [
+          280.22198486328125,
+          226.42469787597656,
+          286.0264892578125,
+          233.20770263671875
+        ],
+        "matched": true
+      },
+      {
+        "page": 250,
+        "label": "THEOREM 8",
+        "context": "THEOREM 8 If F is an antiderivative of ƒ on an interval I, then the most general \r\nantiderivative of ƒ on I is\r\nF(x) + C",
+        "box": [
+          255.5760040283203,
+          550.0,
+          261.0669860839844,
+          556.7830200195312
+        ],
+        "matched": true
+      },
+      {
+        "page": 254,
+        "label": "DEFINITION",
+        "context": "DEFINITION The collection of all antiderivatives of ƒ is called the indefinite \r\nintegral of ƒ with respect to x, and is",
+        "box": [
+          256.22198486328125,
+          689.0731201171875,
+          262.0264892578125,
+          695.8561401367188
+        ],
+        "matched": true
+      },
+      {
+        "page": 284,
+        "label": "DEFINITION",
+        "context": "DEFINITION Let ƒ(x) be a function defined on a closed interval 3a, b4 . We \r\nsay that a number J is the definite integra",
+        "box": [
+          256.22198486328125,
+          661.2999877929688,
+          262.0264892578125,
+          668.0830078125
+        ],
+        "matched": true
+      },
+      {
+        "page": 285,
+        "label": "THEOREM 1",
+        "context": "THEOREM 1—Integrability of Continuous Functions\r\nIf a function ƒ is continuous over the interval 3a, b4 , or if ƒ has at",
+        "box": [
+          279.57598876953125,
+          139.5,
+          285.0669860839844,
+          146.2830047607422
+        ],
+        "matched": true
+      },
+      {
+        "page": 287,
+        "label": "THEOREM 2",
+        "context": "THEOREM 2 When ƒ and g are integrable over the interval 3a, b4 , the definite \r\nintegral satisfies the rules listed in T",
+        "box": [
+          279.57598876953125,
+          485.0,
+          285.0669860839844,
+          491.7829895019531
+        ],
+        "matched": true
+      },
+      {
+        "page": 289,
+        "label": "DEFINITION",
+        "context": "DEFINITION If y = ƒ(x) is nonnegative and integrable over a closed interval \r\n3a, b4 , then the area under the curve y =",
+        "box": [
+          280.22198486328125,
+          261.43011474609375,
+          286.0264892578125,
+          268.2131042480469
+        ],
+        "matched": true
+      },
+      {
+        "page": 291,
+        "label": "DEFINITION",
+        "context": "DEFINITION If ƒ is integrable on 3a, b4 , then its average value on 3a, b4 , \r\nwhich is also called its mean, is\r\nav(ƒ) ",
+        "box": [
+          280.72198486328125,
+          151.5,
+          286.5264892578125,
+          158.2830047607422
+        ],
+        "matched": true
+      },
+      {
+        "page": 296,
+        "label": "THEOREM 3",
+        "context": "THEOREM 3—The Mean Value Theorem for Definite Integrals\r\nIf ƒ is continuous on 3a, b4 , then at some point c in 3a, b4 ,",
+        "box": [
+          255.5760040283203,
+          430.4920959472656,
+          261.0669860839844,
+          437.27508544921875
+        ],
+        "matched": true
+      },
+      {
+        "page": 298,
+        "label": "THEOREM 4",
+        "context": "THEOREM 4—The Fundamental Theorem of Calculus, Part 1\r\nIf ƒ is continuous on 3a, b4 , then F(x) = 1\r\nx\r\na ƒ(t) dt is con",
+        "box": [
+          255.5760040283203,
+          730.0,
+          261.0669860839844,
+          736.7830200195312
+        ],
+        "matched": true
+      },
+      {
+        "page": 300,
+        "label": "THEOREM 4",
+        "context": "THEOREM 4 (Continued)—The Fundamental Theorem of Calculus, Part 2\r\nIf ƒ is continuous over 3a, b4 and F is any antideriv",
+        "box": [
+          255.5760040283203,
+          665.8770751953125,
+          261.0669860839844,
+          672.6600952148438
+        ],
+        "matched": true
+      },
+      {
+        "page": 301,
+        "label": "THEOREM 5",
+        "context": "THEOREM 5—The Net Change Theorem\r\nThe net change in a differentiable function F(x) over an interval a … x … b is the \r\ni",
+        "box": [
+          279.57598876953125,
+          382.0965881347656,
+          285.0669860839844,
+          388.87957763671875
+        ],
+        "matched": true
+      },
+      {
+        "page": 309,
+        "label": "THEOREM 6",
+        "context": "THEOREM 6—The Substitution Rule\r\nIf u = g(x) is a differentiable function whose range is an interval I, and ƒ is con￾tin",
+        "box": [
+          279.57598876953125,
+          396.0924987792969,
+          285.0669860839844,
+          402.87548828125
+        ],
+        "matched": true
+      },
+      {
+        "page": 314,
+        "label": "THEOREM 7",
+        "context": "THEOREM 7—Substitution in Definite Integrals\r\nIf g′ is continuous on the interval 3a, b4 and ƒ is continuous on the rang",
+        "box": [
+          255.5760040283203,
+          376.2546081542969,
+          261.0669860839844,
+          383.03759765625
+        ],
+        "matched": true
+      },
+      {
+        "page": 316,
+        "label": "THEOREM 8",
+        "context": "THEOREM 8 Let ƒ be continuous on the symmetric interval 3-a, a4 .\r\n(a) If ƒ is even, then L\r\na\r\n-a\r\nƒ(x) dx = 2\r\nL\r\na\r\n0",
+        "box": [
+          255.5760040283203,
+          417.9371032714844,
+          261.0669860839844,
+          424.7200927734375
+        ],
+        "matched": true
+      },
+      {
+        "page": 317,
+        "label": "DEFINITION",
+        "context": "DEFINITION If ƒ and g are continuous with ƒ(x) Ú g(x) throughout 3a, b4 , \r\nthen the area of the region between the curv",
+        "box": [
+          280.22198486328125,
+          249.0507049560547,
+          286.0264892578125,
+          255.83370971679688
+        ],
+        "matched": true
+      },
+      {
+        "page": 333,
+        "label": "DEFINITION",
+        "context": "DEFINITION The volume of a solid of integrable cross-sectional area A(x) \r\nfrom x = a to x = b is the integral of A from",
+        "box": [
+          280.22198486328125,
+          348.7449645996094,
+          286.0264892578125,
+          355.5279541015625
+        ],
+        "matched": true
+      },
+      {
+        "page": 352,
+        "label": "DEFINITION",
+        "context": "DEFINITION If ƒ′ is continuous on 3a, b4 , then the length (arc length) of \r\nthe curve y = ƒ(x) from the point A = (a, ƒ",
+        "box": [
+          256.22198486328125,
+          582.2999877929688,
+          262.0264892578125,
+          589.0830078125
+        ],
+        "matched": true
+      },
+      {
+        "page": 358,
+        "label": "DEFINITION",
+        "context": "DEFINITION If the function ƒ(x) Ú 0 is continuously differentiable on 3a, b4 ,\r\nthe area of the surface generated by rev",
+        "box": [
+          256.22198486328125,
+          342.739990234375,
+          262.0264892578125,
+          349.5229797363281
+        ],
+        "matched": true
+      },
+      {
+        "page": 363,
+        "label": "DEFINITION",
+        "context": "DEFINITION The work done by a variable force F(x) in moving an object \r\nalong the x-axis from x = a to x = b is\r\nW =\r\nL\r",
+        "box": [
+          280.22198486328125,
+          730.0,
+          286.0264892578125,
+          736.7830200195312
+        ],
+        "matched": true
+      },
+      {
+        "page": 388,
+        "label": "DEFINITION",
+        "context": "DEFINITION A function ƒ(x) is one-to-one on a domain D if ƒ(x1) ≠ ƒ(x2)\r\nwhenever x1 ≠ x2 in D.\r\nM07_HASS3220_14_GE_C07.",
+        "box": [
+          256.22198486328125,
+          128.8000030517578,
+          262.0264892578125,
+          135.5830078125
+        ],
+        "matched": true
+      },
+      {
+        "page": 389,
+        "label": "DEFINITION",
+        "context": "DEFINITION Suppose that ƒ is a one-to-one function on a domain D with range R. \r\nThe inverse function ƒ -1 is defined by",
+        "box": [
+          280.22198486328125,
+          376.0061950683594,
+          286.0264892578125,
+          382.7891845703125
+        ],
+        "matched": true
+      },
+      {
+        "page": 392,
+        "label": "THEOREM 1",
+        "context": "THEOREM 1—The Derivative Rule for Inverses\r\nIf ƒ has an interval I as domain and ƒ′(x) exists and is never zero on I, th",
+        "box": [
+          255.5760040283203,
+          228.66879272460938,
+          261.0669860839844,
+          235.45179748535156
+        ],
+        "matched": true
+      },
+      {
+        "page": 397,
+        "label": "DEFINITION",
+        "context": "DEFINITION The natural logarithm is the function given by\r\nln x =\r\nL\r\nx\r\n1\r\n1\r\nt dt, x 7 0.\r\nx\r\ny\r\n0 xx 1\r\n1\r\n1\r\n1\r\ny = ",
+        "box": [
+          280.22198486328125,
+          730.0,
+          286.0264892578125,
+          736.7830200195312
+        ],
+        "matched": true
+      },
+      {
+        "page": 397,
+        "label": "DEFINITION",
+        "context": "DEFINITION The number e is the number in the domain of the natural loga￾rithm that satisfies\r\nln (e) =\r\nL\r\ne\r\n1\r\n1\r\nt dt",
+        "box": [
+          280.22198486328125,
+          140.00001525878906,
+          286.0264892578125,
+          146.78302001953125
+        ],
+        "matched": true
+      },
+      {
+        "page": 399,
+        "label": "THEOREM 2",
+        "context": "THEOREM 2—Algebraic Properties of the Natural Logarithm\r\nFor any numbers b 7 0 and x 7 0, the natural logarithm satisfie",
+        "box": [
+          279.57598876953125,
+          643.6461181640625,
+          285.0669860839844,
+          650.4291381835938
+        ],
+        "matched": true
+      },
+      {
+        "page": 405,
+        "label": "DEFINITION",
+        "context": "DEFINITION For every real number x, we define the natural exponential \r\nfunction to be ex = exp x.\r\nFor the first time w",
+        "box": [
+          280.22198486328125,
+          520.281982421875,
+          286.0264892578125,
+          527.0650024414062
+        ],
+        "matched": true
+      },
+      {
+        "page": 407,
+        "label": "THEOREM 3",
+        "context": "THEOREM 3 For all numbers x, x1, and x2, the natural exponential ex obeys \r\nthe following laws:\r\n1. ex1 ex2 = ex1+x2 2. ",
+        "box": [
+          279.57598876953125,
+          339.2601013183594,
+          285.0669860839844,
+          346.0430908203125
+        ],
+        "matched": true
+      },
+      {
+        "page": 408,
+        "label": "DEFINITION",
+        "context": "DEFINITION For any numbers a 7 0 and x, the exponential function with \r\nbase a is\r\nax = ex ln a\r\n.\r\nWhen a = e, the defi",
+        "box": [
+          256.22198486328125,
+          589.1699829101562,
+          262.0264892578125,
+          595.9530029296875
+        ],
+        "matched": true
+      },
+      {
+        "page": 408,
+        "label": "DEFINITION",
+        "context": "DEFINITION For any x 7 0 and for any real number n,\r\nxn = en ln x\r\n.\r\nGeneral Power Rule for Derivatives\r\nFor x 7 0 and ",
+        "box": [
+          256.22198486328125,
+          325.49798583984375,
+          262.0264892578125,
+          332.2809753417969
+        ],
+        "matched": true
+      },
+      {
+        "page": 409,
+        "label": "THEOREM 4",
+        "context": "THEOREM 4—The Number e as a Limit\r\nThe number e can be calculated as the limit\r\ne = lim\r\nxS0\r\n(1 + x)\r\n1>x\r\n.\r\nM07_HASS3",
+        "box": [
+          279.57598876953125,
+          129.10000610351562,
+          285.0669860839844,
+          135.8830108642578
+        ],
+        "matched": true
+      },
+      {
+        "page": 411,
+        "label": "DEFINITION",
+        "context": "DEFINITION For any positive number a ≠ 1,\r\nloga x is the inverse function of ax\r\n.\r\nThe graph of y = loga x can be obtai",
+        "box": [
+          280.22198486328125,
+          467.860107421875,
+          286.0264892578125,
+          474.6430969238281
+        ],
+        "matched": true
+      },
+      {
+        "page": 426,
+        "label": "THEOREM 5",
+        "context": "THEOREM 5—L’Hôpital’s Rule\r\nSuppose that ƒ(a) = g(a) = 0, that ƒ and g are differentiable on an open interval \r\nI contai",
+        "box": [
+          255.5760040283203,
+          437.3916931152344,
+          261.0669860839844,
+          444.1746826171875
+        ],
+        "matched": true
+      },
+      {
+        "page": 430,
+        "label": "THEOREM 6",
+        "context": "THEOREM 6—Cauchy’s Mean Value Theorem\r\nSuppose functions ƒ and g are continuous on 3a, b4 and differentiable throughout ",
+        "box": [
+          255.5760040283203,
+          171.5,
+          261.0669860839844,
+          178.2830047607422
+        ],
+        "matched": true
+      },
+      {
+        "page": 435,
+        "label": "DEFINITION",
+        "context": "DEFINITION\r\ny = arcsin x is the number in 3-p>2, p>24 for which sin y = x.\r\ny = arccos x is the number in 30, p4 for whi",
+        "box": [
+          280.2219543457031,
+          318.5045471191406,
+          286.0264587402344,
+          325.28753662109375
+        ],
+        "matched": true
+      },
+      {
+        "page": 437,
+        "label": "DEFINITIONS",
+        "context": "DEFINITIONS\r\ny = arctan x is the number in (-p>2, p>2) for which tan y = x.\r\ny = arccot x is the number in (0, p) for wh",
+        "box": [
+          280.22198486328125,
+          511.4254150390625,
+          286.0264892578125,
+          518.2084350585938
+        ],
+        "matched": true
+      },
+      {
+        "page": 455,
+        "label": "DEFINITION",
+        "context": "DEFINITION Let ƒ(x) and g(x) be positive for x sufficiently large.\r\n1. ƒ grows faster than g as x S q if\r\nlimxSq\r\nƒ(x)\r\n",
+        "box": [
+          280.22198486328125,
+          597.1519775390625,
+          286.0264892578125,
+          603.9349975585938
+        ],
+        "matched": true
+      },
+      {
+        "page": 456,
+        "label": "DEFINITION",
+        "context": "DEFINITION A function ƒ is of smaller order than g as x S q if\r\nlimxSq\r\nƒ(x)\r\ng(x) = 0. We indicate this by writing ƒ = ",
+        "box": [
+          256.22198486328125,
+          130.0,
+          262.0264892578125,
+          136.7830047607422
+        ],
+        "matched": true
+      },
+      {
+        "page": 457,
+        "label": "DEFINITION",
+        "context": "DEFINITION Let ƒ(x) and g(x) be positive for x sufficiently large. Then ƒ is of \r\nat most the order of g as x S q if the",
+        "box": [
+          280.22198486328125,
+          627.730712890625,
+          286.0264892578125,
+          634.5137329101562
+        ],
+        "matched": true
+      },
+      {
+        "page": 507,
+        "label": "THEOREM 1",
+        "context": "THEOREM 1—Error Estimates in the Trapezoidal and Simpson’s Rules\r\nIf ƒ″ is continuous and M is any upper bound for the v",
+        "box": [
+          279.57598876953125,
+          632.4500122070312,
+          285.0669860839844,
+          639.2330322265625
+        ],
+        "matched": true
+      },
+      {
+        "page": 513,
+        "label": "DEFINITION",
+        "context": "DEFINITION Integrals with infinite limits of integration are improper inte￾grals of Type I.\r\n1. If ƒ(x) is continuous on",
+        "box": [
+          280.22198486328125,
+          329.5,
+          286.0264892578125,
+          336.2829895019531
+        ],
+        "matched": true
+      },
+      {
+        "page": 516,
+        "label": "DEFINITION",
+        "context": "DEFINITION Integrals of functions that become infinite at a point within the \r\ninterval of integration are improper inte",
+        "box": [
+          256.22198486328125,
+          442.75,
+          262.0264892578125,
+          449.5329895019531
+        ],
+        "matched": true
+      },
+      {
+        "page": 518,
+        "label": "THEOREM 2",
+        "context": "THEOREM 2—Direct Comparison Test\r\nLet ƒ and g be continuous on 3a, q) with 0 … ƒ(x) … g(x) for all x Ú a. Then\r\n1. If\r\nL",
+        "box": [
+          255.5760040283203,
+          171.5,
+          261.0669860839844,
+          178.2830047607422
+        ],
+        "matched": true
+      },
+      {
+        "page": 519,
+        "label": "THEOREM 3",
+        "context": "THEOREM 3—Limit Comparison Test\r\nIf the positive functions ƒ and g are continuous on 3a, q), and if\r\nlimxSq\r\nƒ(x)\r\ng(x) ",
+        "box": [
+          279.57598876953125,
+          199.5,
+          285.0669860839844,
+          206.2830047607422
+        ],
+        "matched": true
+      },
+      {
+        "page": 1037,
+        "label": "DEFINITION",
+        "context": "DEFINITION If dy>dx = g(y) is an autonomous differential equation, then the \r\nvalues of y for which dy>dx = 0 are called",
+        "box": [
+          280.22198486328125,
+          600.25,
+          286.0264892578125,
+          607.0330200195312
+        ],
+        "matched": true
+      }
+    ],
+    "sections": [
+      {
+        "sid": "2.1",
+        "start": 56,
+        "end": 61,
+        "count": 2
+      },
+      {
+        "sid": "2.2",
+        "start": 63,
+        "end": 71,
+        "count": 4
+      },
+      {
+        "sid": "2.4",
+        "start": 83,
+        "end": 88,
+        "count": 3
+      },
+      {
+        "sid": "2.5",
+        "start": 90,
+        "end": 99,
+        "count": 6
+      },
+      {
+        "sid": "2.6",
+        "start": 101,
+        "end": 111,
+        "count": 5
+      },
+      {
+        "sid": "3.1",
+        "start": 120,
+        "end": 122,
+        "count": 3
+      },
+      {
+        "sid": "3.2",
+        "start": 124,
+        "end": 129,
+        "count": 3
+      },
+      {
+        "sid": "3.3",
+        "start": 133,
+        "end": 139,
+        "count": 7
+      },
+      {
+        "sid": "3.4",
+        "start": 142,
+        "end": 148,
+        "count": 4
+      },
+      {
+        "sid": "3.5",
+        "start": 152,
+        "end": 156,
+        "count": 3
+      },
+      {
+        "sid": "3.6",
+        "start": 158,
+        "end": 163,
+        "count": 1
+      },
+      {
+        "sid": "3.7",
+        "start": 166,
+        "end": 169,
+        "count": 1
+      },
+      {
+        "sid": "3.8",
+        "start": 171,
+        "end": 176,
+        "count": 1
+      },
+      {
+        "sid": "3.9",
+        "start": 180,
+        "end": 189,
+        "count": 3
+      },
+      {
+        "sid": "4.1",
+        "start": 201,
+        "end": 206,
+        "count": 6
+      },
+      {
+        "sid": "4.2",
+        "start": 209,
+        "end": 213,
+        "count": 4
+      },
+      {
+        "sid": "4.3",
+        "start": 215,
+        "end": 219,
+        "count": 2
+      },
+      {
+        "sid": "4.4",
+        "start": 220,
+        "end": 228,
+        "count": 6
+      },
+      {
+        "sid": "4.5",
+        "start": 232,
+        "end": 238,
+        "count": 2
+      },
+      {
+        "sid": "4.6",
+        "start": 244,
+        "end": 247,
+        "count": 1
+      },
+      {
+        "sid": "4.7",
+        "start": 249,
+        "end": 255,
+        "count": 3
+      },
+      {
+        "sid": "5.1",
+        "start": 266,
+        "end": 274,
+        "count": 0
+      },
+      {
+        "sid": "5.2",
+        "start": 276,
+        "end": 282,
+        "count": 2
+      },
+      {
+        "sid": "5.3",
+        "start": 283,
+        "end": 292,
+        "count": 8
+      },
+      {
+        "sid": "5.4",
+        "start": 296,
+        "end": 305,
+        "count": 5
+      },
+      {
+        "sid": "5.5",
+        "start": 307,
+        "end": 313,
+        "count": 2
+      },
+      {
+        "sid": "5.6",
+        "start": 314,
+        "end": 321,
+        "count": 3
+      },
+      {
+        "sid": "6.1",
+        "start": 332,
+        "end": 339,
+        "count": 5
+      },
+      {
+        "sid": "6.3",
+        "start": 351,
+        "end": 355,
+        "count": 2
+      },
+      {
+        "sid": "6.4",
+        "start": 356,
+        "end": 360,
+        "count": 2
+      },
+      {
+        "sid": "6.5",
+        "start": 362,
+        "end": 367,
+        "count": 4
+      },
+      {
+        "sid": "7.1",
+        "start": 388,
+        "end": 394,
+        "count": 4
+      },
+      {
+        "sid": "7.2",
+        "start": 396,
+        "end": 403,
+        "count": 6
+      },
+      {
+        "sid": "7.3",
+        "start": 404,
+        "end": 412,
+        "count": 15
+      },
+      {
+        "sid": "7.5",
+        "start": 425,
+        "end": 432,
+        "count": 4
+      },
+      {
+        "sid": "7.8",
+        "start": 454,
+        "end": 458,
+        "count": 3
+      },
+      {
+        "sid": "7.6",
+        "start": 434,
+        "end": 442,
+        "count": 5
+      },
+      {
+        "sid": "8.2",
+        "start": 470,
+        "end": 475,
+        "count": 3
+      },
+      {
+        "sid": "8.3",
+        "start": 478,
+        "end": 483,
+        "count": 1
+      },
+      {
+        "sid": "8.4",
+        "start": 484,
+        "end": 488,
+        "count": 2
+      },
+      {
+        "sid": "8.5",
+        "start": 489,
+        "end": 495,
+        "count": 1
+      },
+      {
+        "sid": "8.7",
+        "start": 503,
+        "end": 510,
+        "count": 3
+      },
+      {
+        "sid": "8.8",
+        "start": 512,
+        "end": 521,
+        "count": 4
+      },
+      {
+        "sid": "16.1",
+        "start": 1016,
+        "end": 1022,
+        "count": 0
+      },
+      {
+        "sid": "7.4",
+        "start": 415,
+        "end": 423,
+        "count": 2
+      },
+      {
+        "sid": "16.2",
+        "start": 1024,
+        "end": 1028,
+        "count": 1
+      },
+      {
+        "sid": "16.3",
+        "start": 1030,
+        "end": 1035,
+        "count": 0
+      },
+      {
+        "sid": "16.4",
+        "start": 1036,
+        "end": 1042,
+        "count": 1
+      }
+    ]
+  }
+}
