@@ -2,7 +2,7 @@
 
 Study website for MAT1001 at CUHK-Shenzhen. English mathematical terminology with Russian explanations.
 
-Live site: https://u1ya.github.io/mat1001-calculus-ace/site/
+Live site: https://u1ya.github.io/course-library/courses/MAT1001/site/
 
 - 48 sections, 159 original textbook statement frames (Definitions, Theorems, Corollaries and Rules), plus 71 explained theorem/rule cards.
 - All 87 labelled statements in assigned theory ranges verified; supplemental epsilon–delta Definition from §2.3. See [coverage audit](STATEMENT-COVERAGE.md).
