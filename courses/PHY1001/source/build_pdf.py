@@ -12,6 +12,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 from curriculum import chapters, strategies, mocks
 from homework_guides import homework_guides
+from supplements import supplements
 from catalog import ROOT
 
 FONTROOT=Path('C:/Windows/Fonts')
@@ -84,6 +85,16 @@ for ch in chapters:
     for i,p in enumerate(ch['problems']):story +=[P(f'{ch["n"]}.{i+1}. '+p['q']),Spacer(1,10)]
     story +=[P('Объясни своими словами','h2')]
     for i,q in enumerate(ch['checks']):story +=[P(f'{ch["n"]}.C{i+1}. '+q['q'])]
+
+story+=[PageBreak(),P('Дополнительно к первой лекции','h1')]
+for guide in supplements:
+    story +=[P(guide['note']),P('Источник: '+guide['source']+', pp. '+guide['pages']+'.','small')]
+    for sec in guide['sections']:
+        story +=[P(sec['title'],'h2'),P(sec['formula'],'formula')]
+        story +=[P(para) for para in sec['text'].split('\n\n')]
+        story +=[P('Внимание. '+sec['trap'],'trap')]
+    story +=[P('Практика по дополнительным темам','h2')]
+    for i,problem in enumerate(guide['problems']):story +=[P(f'{i+1}. '+problem['q']),P('Решение: '+problem['solution'],'small')]
 
 def hw_story():
     result=[]

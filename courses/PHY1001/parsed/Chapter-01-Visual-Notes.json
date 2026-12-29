@@ -1,0 +1,35 @@
+{
+  "source": "materials/lectures/Chapter-01.pdf",
+  "method": "manual visual review of the locally available PDF; formula and topic notes, not OCR",
+  "context": {
+    "page": 61,
+    "note": "Additional Information, marked for interested students"
+  },
+  "entries": [
+    {
+      "page": 62,
+      "topic": "Тройное скалярное произведение",
+      "formula": "S = A·(B×C); V = |S|"
+    },
+    {
+      "page": 63,
+      "topic": "Тройное векторное произведение",
+      "formula": "A×(B×C) = B(A·C)−C(A·B)"
+    },
+    {
+      "page": 64,
+      "topic": "Градиент скалярного поля",
+      "formula": "∇f = (∂f/∂x, ∂f/∂y, ∂f/∂z); D_u f = ∇f·u"
+    },
+    {
+      "page": 64,
+      "topic": "Дивергенция векторного поля",
+      "formula": "∇·F = ∂Fₓ/∂x + ∂Fᵧ/∂y + ∂F_z/∂z"
+    },
+    {
+      "page": 64,
+      "topic": "Ротор и локальное вращение",
+      "formula": "∇×F = (∂F_z/∂y−∂Fᵧ/∂z, ∂Fₓ/∂z−∂F_z/∂x, ∂Fᵧ/∂x−∂Fₓ/∂y)"
+    }
+  ]
+}

@@ -3,6 +3,7 @@ from pathlib import Path
 import json, html, shutil, re
 from curriculum import chapters, strategies, mocks
 from homework_guides import homework_guides
+from supplements import supplements
 from catalog import ROOT
 
 E=html.escape
@@ -16,6 +17,7 @@ def chapter_html(ch):
     body=f'<article id="ch-{n}" class="view chapter" hidden><p class="eyebrow">CHAPTER {n:02} / 16 · {E(ch["en"])}</p><h1>{E(ch["title"])}</h1><p class="lead">{E(ch["lead"])}</p><div class="chapter-meta">Перед началом: {prereq} <a class="source-link" href="{source_url(n)}">Лекция ↗</a></div>'
     for i,sec in enumerate(ch['sections']):
         body+=f'<section class="theory" id="theory-{n}-{i}"><p class="section-label">{n:02}.{i+1:02} · ТЕОРИЯ</p><h2>{E(sec["title"])}</h2><div class="formula">{E(sec["formula"])}</div>{paragraphs(sec["text"])}<aside class="trap"><strong>На что обратить внимание</strong><p>{E(sec["trap"])}</p></aside></section>'
+    if n==1:body+='<aside class="source-status"><strong>Дополнительные страницы лекции</strong><p><a href="#vectors-extra">Тройные произведения, градиент, дивергенция и ротор →</a>. Отдельные объяснения и 5 задач по pp. 61–64; в слайдах это материал для интересующихся.</p></aside>'
     body+='<section class="worked"><p class="section-label">РАЗОБРАННЫЙ ПРИМЕР</p><h2>От условия к ответу</h2><p>'+E(ch['example']['q'])+'</p><ol>'+''.join('<li>'+E(step)+'</li>' for step in ch['example']['steps'])+'</ol></section>'
     body+='<section><p class="section-label">ПРАКТИКА · АВТОРСКИЕ ЗАДАЧИ</p><h2>Попробуй самостоятельно</h2><p>Вводи число в указанных единицах. Допускается округление до 2%. g = 9.8 m/s², если не указано иное.</p>'
     for i,p in enumerate(ch['problems']):body+=problem_html(p,f'{n}-{i}')
@@ -51,6 +53,7 @@ for category,label in labels.items():
         cat+=f'<div><a href="{E(link)}">{E(r["name"])}</a><span>{status}</span>'
         if r.get('parsed'):cat+=f'<a class="text-link" href="../{r["parsed"]}">JSON по страницам</a>'
         if r['path']=='materials/homework/HW-01.pdf':cat+='<a class="text-link" href="#hw-01">Разбор 10 задач →</a>'
+        if r['path']=='materials/lectures/Chapter-01.pdf':cat+='<a class="text-link" href="#vectors-extra">Дополнительные темы →</a><a class="text-link" href="../parsed/Chapter-01-Visual-Notes.json">Сверка изображений pp. 61–64</a>'
         cat+='</div>'
     cat+='</div></section>'
 
@@ -62,9 +65,18 @@ for guide in homework_guides:
         homework_html+=f'<section class="theory" id="{guide["id"]}-p{p["n"]}"><p class="section-label">HW01 · ЗАДАЧА {p["n"]:02} · ИСХОДНИК P. 1</p><h2>{E(p["title"])}</h2><p>{E(p["q"])}</p><p class="muted">Повторить теорию: {links}</p><details class="concept"><summary>Открыть пошаговое решение</summary><ol>'+''.join('<li>'+E(step)+'</li>' for step in p['steps'])+f'</ol><aside class="trap"><strong>Главная идея</strong><p>{E(p["takeaway"])}</p></aside></details></section>'
     homework_html+='<nav class="chapter-nav"><a href="#materials">← Каталог материалов</a><a href="#exam">Подготовка к экзаменам →</a></nav></article>'
 
+supplement_html=''
+for guide in supplements:
+    supplement_html+=f'<article class="view chapter" id="{guide["id"]}" hidden><p class="eyebrow">OPTIONAL / CHAPTER 01 · PP. {E(guide["pages"])}</p><h1>{E(guide["title"])}</h1><aside class="source-status"><strong>Статус в лекции</strong><p>{E(guide["note"])}</p></aside><a href="../{guide["source"]}#page=61">Открыть исходные слайды ↗</a>'
+    for i,sec in enumerate(guide['sections']):
+        supplement_html+=f'<section class="theory" id="{guide["id"]}-s{i+1}"><h2>{E(sec["title"])}</h2><div class="formula">{E(sec["formula"])}</div>{paragraphs(sec["text"])}<aside class="trap"><strong>На что обратить внимание</strong><p>{E(sec["trap"])}</p></aside></section>'
+    supplement_html+='<section><h2>Проверь понимание</h2><p>Здесь 5 авторских задач по дополнительному материалу. Они не входят в счётчик основных упражнений курса.</p>'
+    for i,problem in enumerate(guide['problems']):supplement_html+=problem_html(problem,f'{guide["id"]}-{i}')
+    supplement_html+='</section><nav class="chapter-nav"><a href="#ch-1">← Основная глава 01</a><a href="#materials">Каталог источников →</a></nav></article>'
+
 template=(ROOT/'source/shell.html').read_text(encoding='utf8')
 replacements={'NAV':nav,'CARDS':cards,'CHAPTERS':''.join(chapter_html(ch) for ch in chapters),
- 'STRATEGY':strategy,'MOCKS':mock_html,'HOMEWORK':homework_html,'CATALOG':cat,'COUNT':str(len(materials)),
+ 'STRATEGY':strategy,'MOCKS':mock_html,'HOMEWORK':homework_html,'SUPPLEMENTS':supplement_html,'CATALOG':cat,'COUNT':str(len(materials)),
  'PARSED':str(sum(x['status']=='parsed' for x in materials)),
  'FLASHCARDS':json.dumps([dict(ch=ch['n'],**q) for ch in chapters for q in ch['checks']],ensure_ascii=False).replace('</','<\\/')}
 for key,value in replacements.items():template=template.replace('{{'+key+'}}',value)
@@ -91,11 +103,20 @@ for guide in homework_guides:
         section+=['## '+str(p['n'])+'. '+p['title'],p['q']]+[f'{i+1}. {step}' for i,step in enumerate(p['steps'])]+['**Главная идея:** '+p['takeaway']]
     hw_md+=section
     (ROOT/'notes/PHY1001-HW01-Guide.md').write_text('\n\n'.join(section),encoding='utf8')
+md+=['## Дополнительные страницы первой лекции']
+for guide in supplements:
+    md+=['### '+guide['title'],guide['note'],'Источник: '+guide['source']+', pp. '+guide['pages']+'.']
+    for sec in guide['sections']:md+=['### '+sec['title'],sec['formula'],sec['text'],'**Внимание:** '+sec['trap']]
+    for i,problem in enumerate(guide['problems']):md+=[f'**Дополнительно {i+1}.** '+problem['q'],'Решение: '+problem['solution']]
 md+=['## Разбор сохранённых домашних заданий']+hw_md
 md+=['## Авторские тренировочные варианты']
 for exam in mocks:
     md+=['### '+exam['title'],exam['note']]
     for i,p in enumerate(exam['problems']):md+=[f'**{i+1}.** '+p['q'],'Решение: '+p['solution']]
 (ROOT/'notes/PHY1001-Study-Guide.md').write_text('\n\n'.join(md),encoding='utf8')
-(ROOT/'source/course-data.json').write_text(json.dumps(dict(chapters=chapters,strategies=strategies,mocks=mocks,homework_guides=homework_guides),ensure_ascii=False,indent=2),encoding='utf8')
+(ROOT/'source/course-data.json').write_text(json.dumps(dict(chapters=chapters,strategies=strategies,mocks=mocks,homework_guides=homework_guides,supplements=supplements),ensure_ascii=False,indent=2),encoding='utf8')
+visual_notes=dict(source='materials/lectures/Chapter-01.pdf',method='manual visual review of the locally available PDF; formula and topic notes, not OCR',
+ context=dict(page=61,note='Additional Information, marked for interested students'),
+ entries=[dict(page=sec['source_page'],topic=sec['title'],formula=sec['formula']) for sec in supplements[0]['sections']])
+(ROOT/'parsed/Chapter-01-Visual-Notes.json').write_text(json.dumps(visual_notes,ensure_ascii=False,indent=2),encoding='utf8')
 print('Built:',len(chapters),'chapters,',sum(len(ch['sections']) for ch in chapters),'theory blocks,',sum(len(ch['problems']) for ch in chapters),'problems.')

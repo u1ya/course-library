@@ -6,6 +6,7 @@ import json, math, re, hashlib
 from pypdf import PdfReader
 from curriculum import chapters, mocks
 from homework_guides import homework_guides
+from supplements import supplements
 from catalog import ROOT
 
 class Links(HTMLParser):
@@ -80,6 +81,14 @@ assert math.isclose(results[7]['volume_m3'],(1e9/60/1000)/19300)
 assert math.isclose(25-18*results[8]['velocity_zero_abs_s']**2,0,abs_tol=1e-10)
 assert (-2)*5*(-9)+3*5*(-6)==results[9]['dot_product']
 assert math.isclose(results[10]['angle_degrees'],math.degrees(math.acos(-1/3)),rel_tol=1e-9)
+assert len(supplements)==1 and len(supplements[0]['sections'])==5
+extra=supplements[0]['problems']
+assert len(extra)==5
+assert extra[0]['answer']==2*3*4
+assert extra[1]['answer']==-1
+assert extra[2]['answer']==3
+assert extra[3]['answer']==2*2+2
+assert extra[4]['answer']==3-(-3)
 
 for name in ['PHY1001-Study-Guide.pdf','PHY1001-Formula-Sheet.pdf','PHY1001-HW01-Guide.pdf']:
     pdf=PdfReader(ROOT/'notes'/name)
