@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | [MAT2040 · Linear Algebra](courses/MAT2040/) | 14 тем, 24 lecture chapters, assignments, tutorials, sample exams | [Сайт](https://u1ya.github.io/course-library/courses/MAT2040/site/) · [Шпаргалка PDF](courses/MAT2040/notes/MAT2040-Final-Cheat-Sheet.pdf) · [Конспекты](courses/MAT2040/notes/MAT2040-Notes.md) |
 | [MAT1001 · Calculus](courses/MAT1001/) | 48 разделов, теоремы, практика, Finals 2022–2025 | [Сайт](https://u1ya.github.io/course-library/courses/MAT1001/site/) · [Конспекты](courses/MAT1001/MAT1001-Notes.md) · [Теоремы](courses/MAT1001/MAT1001-Theorems.md) |
+| [PHY1001 · Mechanics](courses/PHY1001/) | 16 глав, 54 блока теории, 48 задач, midterm/final; оригиналы обработаны частично | [Сайт](https://u1ya.github.io/course-library/courses/PHY1001/site/) · [Пособие PDF](courses/PHY1001/notes/PHY1001-Study-Guide.pdf) · [Лист формул](courses/PHY1001/notes/PHY1001-Formula-Sheet.pdf) · [Статус источников](courses/PHY1001/COVERAGE.md) |
 
 ## Открыть и поделиться
 
@@ -23,6 +24,7 @@
 
 - `python courses/MAT2040/source/build_site.py`
 - `python courses/MAT1001/source/build_site.py`
+- `python courses/PHY1001/source/build.py` и `python courses/PHY1001/source/build_pdf.py`
 - `python scripts/check_library.py` проверяет ссылки и наличие материалов.
 - Для GitHub Pages выбери Settings → Pages → Deploy from a branch → `main`, `/ (root)`. Файл `.nojekyll` уже добавлен.
 

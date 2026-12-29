@@ -1,0 +1,263 @@
+{
+  "name": "Chapter 01.pdf",
+  "source": "https://bb.cuhk.edu.cn/bbcswebdav/pid-657640-dt-content-rid-12450265_1/xid-12450265_1",
+  "sha256": "5581a310c725833430cfc55ef2d63ab1c1ebdf72a81103a4909f779324d8e9dd",
+  "pages": [
+    {
+      "page": 1,
+      "text": "PHY1001Mechanics（力学）Instructor:  LingHan（凌晗）\nSchool of  Science and Engineering (SSE)\nThe Chinese University of  Hong Kong, Shenzhen"
+    },
+    {
+      "page": 2,
+      "text": "´Self-Learning,ASK!\n´Language: English in classes, \ntutorials, homework and \nexams.\n´Please mute your cellphones\nWelcome\n"
+    },
+    {
+      "page": 3,
+      "text": "Instructor: Dr.LingHan\n´Office: TC413a\n´Phone: 0755-23519537\n´Email: linghan@cuhk.edu.cn\n´OfficeHour:\nTueMorning10:30-11:30a.m.\nBefore Midterm/Final, extra office hours will be \nprovided"
+    },
+    {
+      "page": 4,
+      "text": "Blackboard\nnAnnouncements\nqImportant Notices, like midterm/final arrangements\nnCourse Contents\nqLecture Materials\nnThePPTfileswill be uploaded before the lectures\nqHomework Assignments \nn Online submission links. \nqTutorial Notes\nnTAs will upload their notes/detailedsolutions after \nhomeworkdeadline.\nnDiscussionBoard - asking and answering questions"
+    },
+    {
+      "page": 5,
+      "text": "AssessmentScheme\nScientific Calculator\nComponent % weight\nInLectureQuiz 10% \nHomework \nAssignments 20%\nMid term 30%\nFinal 40%"
+    },
+    {
+      "page": 6,
+      "text": "Inlecturequizzes\n´In-lecturequizzes,randompop-upquizzes\n´We will be conducting several quizzes with \nquestions about the teaching style, your learning \nexperience, and related topics. Your feedback \nwill remain anonymous, and your personal \ninformation will remain secure. This input will be \nused strictly to enhance teaching quality and \nimprove the overall learning experience. Your \ninput will be highly appreciated!"
+    },
+    {
+      "page": 7,
+      "text": "Homework Assignments\n´HomeworkwillbereleasedWeekly throughBBunless otherwise \nstated.ThedeadlineisSunevening23:59pmstatedclearlyinBB.\n´NOLATESUBMISSION!ZEROMarks\n´Youcandroptheworst.\n´Supportingmaterialsarerequiredforothercases.\n´Do homework in English and on an A4 size paper\n´Clear handwriting, scanned into PDF format\n´YoucanwriteintheIpadGoodNotesorotherapps, saved in \nPDF format.\n´TheproblemswillbecoveredinTUTbeforedeadline.\n´Tutwillstartfromthe2ndWeek!!!"
+    },
+    {
+      "page": 8,
+      "text": "Midterm/Final Examinations\n´Midterm:Chapter 1 – 10 (to be confirmed)inendofOctor\nearlyNov\n´Final Exam: Allchapters,butfocusonChapter 10 – 16,time\nanddatewillbereleasedbyRegistry.\n´Do Examinations in English with clear handwriting. Please \ndoNOT use pencil.\n´You can bring\n´An A4 size, double-sided referencepaper\n´Paper dictionaryifnecessary\n´ScientificCalculator!!!"
+    },
+    {
+      "page": 9,
+      "text": "TextbookandRecommended\nReadingMaterials\nTextbookBook: \n´H. Young and R. Freedman, Sears & Zemansky’s \nUniversity Physics: with Modern Physics (14th edition), \nPearson Education. \nRecommended:\n´• Halliday, R. Resnick, and J. Walker, Fundamentals of  \nPhysics (10th edition), John Wiley & Sons. \n´Other reading materials posted on Blackboard– Share \nyours!"
+    },
+    {
+      "page": 10,
+      "text": "Week ChaptersContents\n1 1-3 Units,PhysicalQuantities,andVectors;\nMotionAlongStraightLine;Motionin2or3Dimensions\n2 4-5 Newton’sLawofmotion;ApplyingNewton’sLaws\n3 6-7 WorkandKineticEnergy;\nPotentialEnergyandConservationofEnergy\n4 8 Momentum,Impulse,andcollisions\n5 9 RotationofRigidbodies\n6 9-10 RotationofRigidbodies;DynamicsofRotationalMotion\n7 10 DynamicsofRotationalMotion\n8 11,12 EquilibriumandElasticity;FluidMechanics\n9 13 Gravitation-I\n10 13,14 Gravitation-II;PeriodicMotion-I\n11 14 PeriodicMotion-II\n12 15 MechanicalWave-I\n13 15,16 Wave-I&SoundandHearing-I\n14 16 SoundandHearing-II\nCentralizedFinalExam"
+    },
+    {
+      "page": 11,
+      "text": "IntroductiontoPhysics\n´Whatisphysics?\n´Studiesmatteranditsmotionandbehaviorthroughspace\nandtime,therelatedentitiesofenergyandforce.\n´Mechanics: the branch of  applied mathematics dealing with \nmotion and forces producing motion.\n´Howtheworldworks/howtheuniversebehaves\n´Whatcanphysicsdo?\n´Everything！\n´Whathasitgottodowithourlife(connectionwithrealworld)?\n´Numerousapplications\n´Variouscareerpaths Notheoryiseverregardedasthefinalorultimatetruth!"
+    },
+    {
+      "page": 12,
+      "text": "墨子号卫星（ Quantum \nScience Satellite ）\n光纤（optical fibre, \nCharles kuen kao ）\nAI\n太阳能（Solar cell）\n"
+    },
+    {
+      "page": 13,
+      "text": "NewtonianMechanics\n´Physics(Mechanics):ClassicMechanics(Newtonian\nMechanics),quantummechanics,Electrodynamics,\nstatisticalthermodynamics…\n´NewtonianMechanics:Describeslowmotionof\nmacroscopicobjects\n´BasedonapplicationofNewton‘sLawsofMotionwhich\nassumethattheconceptsofdistance,time,andmass,\nareabsolute.\n´Motioninaninertialframe(惯性系)"
+    },
+    {
+      "page": 14,
+      "text": "Chapter 1: Units,Physical\nQuantities,andVectors\nChapter 1\nCopyright © 2014 John Wiley & Sons, Inc. All rights reserved."
+    },
+    {
+      "page": 15,
+      "text": "WhyneedMeasurement?\nPhysics and engineering are based on the precise \nmeasurement of physical quantities\nStandardsandUnits for measurement\nAccessible\nInvariable\nA physical quantity without \na unit is meaningless"
+    },
+    {
+      "page": 16,
+      "text": "GoodStandards\nl Accessible, so precise measurements can be taken\nl Invariable, so measurements do not change overtime"
+    },
+    {
+      "page": 17,
+      "text": "In 1971, the 14th General Conference on \nWeights and Measures picked seven quantities \nas base quantities, thereby forming the basis of \nthe International System of Units, abbreviated SI \nfrom its French name and popularly known as \nthe metric system. "
+    },
+    {
+      "page": 18,
+      "text": "Needs for accuracy in science have driven \nchanges in the standards for units\nEven a small percent \nerror can have \nspectacular results!\n"
+    },
+    {
+      "page": 19,
+      "text": "Without clocks of  extreme accuracy, the Global Positioning System \n(GPS) that is now vital to worldwide navigation would be useless.\nNeeds for accuracy in science have driven \nchanges in the standards for units\nhttps://en.wikipedia.org/wiki/Global_Positioning_Systemhttps://www.youtube.com/watch?v=FU_pY2sT\nwTA"
+    },
+    {
+      "page": 20,
+      "text": "BaseQuantities\n´7fundamentalquantities\n´AssignedstandardswithSI\nunitsasshownbelow\n´Defineotherphysical\nquantities\noVelocity\nV=Distance/Time\nUnit:m/s\noPower\n1watt=1W=1kg·m2/s3\n𝑃=!\"#$%&’(=)∗+%=’∗,∗+%\nm:mass,kg\na:acceleratingvelocity,m/s2\nS:distance,m\nt:time,s"
+    },
+    {
+      "page": 21,
+      "text": "In the past, 1 meter has been defined by:\n1.One ten-millionth of  the distance from the North \npole to the equator\n2.A platinum-iridium standard meter bar kept in \nFrance\n3.1 650 763.73 wavelengths of  an emission line of  Kr-\n86 （Krypton，氪）\nLength"
+    },
+    {
+      "page": 22,
+      "text": "Length\n´Today: \nThe meter is the length of  the path traveled by light in \nvacuum during a time interval of  1/299792458 of  a \nsecond.\nc = 299,792,458 m/s\n1s"
+    },
+    {
+      "page": 23,
+      "text": "Scale\n1nm-Tennisball\n1Tennisball-earth"
+    },
+    {
+      "page": 24,
+      "text": ""
+    },
+    {
+      "page": 25,
+      "text": ""
+    },
+    {
+      "page": 26,
+      "text": "PreviousstandardsofMass\nl The standard kilogram is a cylinder of platinum and iridium \nstored in France.\nl Accurate copies have been sent around the world; other masses \ncan be measured by comparing them against these copies\nCurrentStandard\nMass\nThe carbon-12 atom, by international agreement, has been assigned \na mass of  12 atomic mass units (u). The relation between u and \nkg is \n1 u = 1.6605402 x 10-27 kg\n1𝑢/𝑎𝑡𝑜𝑚=1\t𝑔/𝑚𝑜𝑙\n6.02×10!\"𝑎𝑡𝑜𝑚=1\t𝑚𝑜𝑙 Avogadro's number"
+    },
+    {
+      "page": 27,
+      "text": ""
+    },
+    {
+      "page": 28,
+      "text": "l Standards of  time in the past have included:\n1.Rotation of  Earth\n2.Quartz vibrations\n•In1967,the13thGeneralConferenceonWeightsandMeasures\nadoptedastandardsecondbasedontheatomicclock:\n•Atomic clocks (cesiumCs), with time signals sent out by \nradio so others can calibrate their clocks\nTime\nOne second is the time taken by 9192631770 oscillations of  \nlight(ofaspecifiedwavelength)emittedbycesium-133 atom. "
+    },
+    {
+      "page": 29,
+      "text": "The variation in the length of a day \nas measured by an atomic clock:\nl The vertical scale here amounts \nto only 3 ms, or 0.003 s.\nl This shows the precision of \natomic clocks, and the relative \nimprecision of Earth's rotation \n(affected by tides, winds)"
+    },
+    {
+      "page": 30,
+      "text": ""
+    },
+    {
+      "page": 31,
+      "text": "Unit prefixes\nTable belowshows some larger and smaller units for the  \nfundamental quantities."
+    },
+    {
+      "page": 32,
+      "text": "l Scientific notation employs powers of  10 to write large or \nsmall numbers\nl A conversion factor is\nl A ratio of  units that is equal to 1\nl Used to convert between units\nl Units obey the same algebraic rules as variables and numbers\nUsingandConvertingUnits"
+    },
+    {
+      "page": 33,
+      "text": "Density\nl Mass per unit volume is called density \n￥100，000，000in￥100àVol?\nFornew￥100,Mass=1.15g\nDensity=966kg/m3\n"
+    },
+    {
+      "page": 34,
+      "text": "Forused￥100,\nVo l .canbenearly\n2m3\n´For100millions:\n𝑉𝑜𝑙.=1×10!\n100×𝑀𝑎𝑠𝑠𝑑𝑒𝑛𝑠𝑖𝑡𝑦\n=10\"×1.15×10#$𝑘𝑔966𝑘𝑔/𝑚$\n=1.19𝑚$"
+    },
+    {
+      "page": 35,
+      "text": "UncertaintyandSignificant\nFigures\n´Ruler:135mm,onlyreliableto1mm.\n´Caliper:135.00mm\n´SignificantFigures:\nTheuncertainty\n(error)isindicated\nbynumberofdigits.\n´135mmà3significantfiguresà\nuncertaintyisabout1mm\n´135.00mmà5significantfiguresà\nuncertaintyisabout0.01mm\n´Significant figures are not decimal places\n´0.00356 has 5 decimal places, 3 significant figures"
+    },
+    {
+      "page": 36,
+      "text": "l In general, tailing zeros are not significant \nl Usually, 3000m:only 1 significant figure!  \nl Usescientific notation 3.000 x 103m(4)  or   3 x 103m (1)\nl Multiplicationordivision:\nl Resultcanhavenomoresignificantfiguresthanthefactor\nwiththefewestSF.\n1.23568×4.2=5.1898856=5.2\nl Additionorsubtraction:\nl NumberofSFisdeterminedbythetermwiththelargest\nuncertainty.\n27.153+138.2−11.74=153.6\nUncertaintyandSignificantFigures"
+    },
+    {
+      "page": 37,
+      "text": "EstimateandOrderofMagnitude\nThe world’s largest ball of  string is about 2 m in radius.  \nEstimate the total length of  the string.Diametersofthestring\nisaround0.004m.\n𝑉=4𝜋3𝑅.=𝜋(𝑑2)/𝐿\n𝐿=16𝑅.\n3𝑑/≈2.6×100\t𝑚\n≈3×100\t𝑚\t\n(1 significant figure)"
+    },
+    {
+      "page": 38,
+      "text": "Summary\nMeasurement\nl Defined by relationships to \nbase quantities\nl Each defined by a standard, \nand given a unit \nSI Units\nl International System of Units\nl Each base unit has an \naccessible standard of \nmeasurement\nLength\nl Meter is defined by the \ndistance traveled by light in \na vacuum in a specified \ntime interval\nChanging Units\nl Use chain-link conversions\nl Write conversion factors as \nunity\nl Manipulate units as \nalgebraic quantities"
+    },
+    {
+      "page": 39,
+      "text": "Summary\nTime\nl Second is defined in terms of \noscillations of light emitted \nby a cesium-133 source\nl Atomic clocks are used as \nthe time standard\nDensity\nl Mass/volume\nMass\nl Kilogram is defined in terms \nof a platinum-iridium \nstandard mass\nl Atomic-scale masses are \nmeasured in u, defined as \nmass of a carbon-12 atom"
+    },
+    {
+      "page": 40,
+      "text": "VectorsandScalars\n´A vector has both a magnitude and a \ndirection, e.g. displacement, velocity, and \nacceleration.  \neg.GPS,describingmotionin3-D\n´Physical quantities such as temperature, \npressure, energy, mass, time, etc. are \nscalars because they involve magnitudes \nonly. "
+    },
+    {
+      "page": 41,
+      "text": "Vectors\n´Displacementvector:changeofthe\nposition\n´Thepurplearrayindicatethe\ndisplacementvectorgraphically.\n´Nothingabouttheactualpath,onlythe\noveralleffectofthemotion\n´Thevectorswithsamedirectionand\nlength/magnitudecanbeshifted\n"
+    },
+    {
+      "page": 42,
+      "text": "AddingVectors\nGeometrically\n´VectorSum,Head-to-tail,fromthetailof⃗𝑎\ntotheheadof𝑏\n⃗𝑠=⃗𝑎+𝑏\n⃗𝑎+𝑏=𝑏+⃗𝑎\n´Morethan2vectors,groupatanyorders\n⃗𝑎+𝑏+⃗𝑐=⃗𝑎+(𝑏+⃗𝑐)\n"
+    },
+    {
+      "page": 43,
+      "text": "AddingVectors\nGeometrically\n´Adding-𝑏hasthesameeffectof\nsubtracting𝑏\n⃗𝑑=⃗𝑎-𝑏=⃗𝑎+(-𝑏)\n⃗𝑑+𝑏=⃗𝑎or⃗𝑎= ⃗𝑑+𝑏\n"
+    },
+    {
+      "page": 44,
+      "text": "ImportantProperties\n7or1m\n⃗𝑎+𝑏=𝑏+⃗𝑎 CommutativeLaw\n(⃗𝑎+𝑏)+⃗𝑐=⃗𝑎+(𝑏+⃗𝑐)AssociativeLaw\n⃗𝑑=⃗𝑎-𝑏=⃗𝑎+(-𝑏) VectorSubtraction"
+    },
+    {
+      "page": 45,
+      "text": "ComponentsofVectors\n´Placethevectorin\na2-dimensional\nrectangular\ncoordinatesystem\n(x-y)\n´Component:the\nprojectionofthe\nvectoronaxes\n"
+    },
+    {
+      "page": 46,
+      "text": "ComponentsofVectors\n´Thecomponentsofvectorshavesame\ndirection\nx\ny2\ny\n2\nx\nyx\na\natanandaaa\n,sinaaandcosaa\n=+=\n==\nq\nqq\n-veangle\n+veangle"
+    },
+    {
+      "page": 47,
+      "text": "UnitVectors\n´A unit vector has a magnitude of 1 and points in a \nparticular direction\n´The unit vectors in the positive directions of the x, y, and \nz axesareshownbelow\na right-hand coordinate system"
+    },
+    {
+      "page": 48,
+      "text": "UnitVectors\n⃗𝑎=𝑎3̂𝚤+𝑎ŷ𝚥"
+    },
+    {
+      "page": 49,
+      "text": "AddingVectorsby\nComponents\n´Combinetheircomponentsaxisbyaxis\n´Alsoapplytovectorsubtractions\n"
+    },
+    {
+      "page": 50,
+      "text": "Problem\n´ThreeVectors⃗𝑎,𝑏,𝑎𝑛𝑑⃗𝑐,whatisthe\nvectorsum⃗𝑟?\n,jˆ)m9.2(iˆ)m6.1(b\n,jˆ)m5.1(iˆ)m2.4(a\n+-=\n-=\n\n\n.jˆ)m7.3(c -=\nSOLUTION: \nm6.20m6.1m2.4\ncbar xxxx\n=+-=\n++=\nm3.2m7.3m9.2m5.1\ncbar yyyy\n-=-+-=\n++=\n,jˆ)m3.2(iˆ)m6.2(r -= m5.3)m3.2()m6.2(r 22 »-+=\n41m6.2 m3.2tan1 -=÷÷øöççèæ-= -q\n"
+    },
+    {
+      "page": 51,
+      "text": "MultiplyingVectors\n´Multiplyingavectorbyascalar\n´Vectorwithsameoroppositedirection\n´Multiplyingavectorbyavector\n´Thescalar(ordot)product\n´Scalar\n´Thevector(orcross)product\n´Vectorwithdirectiondeterminedby\nright-handrule"
+    },
+    {
+      "page": 52,
+      "text": "ScalarorDotProduct\nfcosbaba =×\n\nabba\n,babababa\n),kˆbjˆbiˆb()kˆajˆaiˆa(ba\nzzyyxx\nzyxzyx\n\n\n\n×=×\n++=×\n++×++=×\ncos∅=cos(360°-∅)"
+    },
+    {
+      "page": 53,
+      "text": "VectororCrossProduct\n´Magnitude\n⃗𝑐=⃗𝑎×𝑏\n𝑐=𝑎𝑏sin∅\n∅:thesmallerofthetwoangles\nbetweenthevectors,since\nsin∅≠sin(360°−∅)\n´If∅=90°,cèMax\n´If∅=0°or180°,cè0\n⃗𝑐=⃗𝑎×𝑏=0\nParallelor\nantiparallel"
+    },
+    {
+      "page": 54,
+      "text": "´Direction\n´Right-HandRule\n𝒂×𝒃=−(𝒃×𝒂)\n.ˆ)(ˆ)(ˆ)(\n),ˆˆˆ()ˆˆˆ(\nkabbajbabaiabbaba\nkbjbibkajaiaba\nyxyxzxxzzyzy\nzyxzyx\n-+-+-=´\n++´++=´\n\n"
+    },
+    {
+      "page": 55,
+      "text": "⃗𝑎×𝑏=𝑎𝑥̂𝚤+𝑎!̂𝚥+𝑎\"*𝑘×𝑏𝑥̂𝚤+𝑏!̂𝚥+𝑏\"*𝑘\n=𝑎𝑥𝑏𝑥̂𝚤×̂𝚤+𝑎𝑥𝑏𝑦̂𝚤×̂𝚥+𝑎#𝑏\"̂𝚤×*𝑘+𝑎!𝑏#̂𝚥×̂𝚤+𝑎𝑦𝑏𝑦̂𝚥×̂𝚥+\n𝑎!𝑏\"̂𝚥×*𝑘+𝑎\"𝑏#*𝑘×̂𝚤+𝑎\"𝑏!*𝑘×̂𝚥+𝑎𝑧𝑏𝑧*𝑘×*𝑘\n=𝑎𝑥𝑏𝑦*𝑘−𝑎#𝑏\"̂𝚥−𝑎!𝑏#*𝑘+𝑎!𝑏\"̂𝚤+𝑎\"𝑏#̂𝚥−𝑎\"𝑏!̂𝚤\n=𝑎𝑦𝑏𝑧−𝑎\"𝑏!̂𝚤+𝑎𝑧𝑏𝑥−𝑎#𝑏\"̂𝚥+(𝑎𝑥𝑏𝑦−𝑎!𝑏#)*𝑘\n̂𝚤×̂𝚤=̂𝚥×̂𝚥=9𝑘×9𝑘=0\n̂𝚤×̂𝚥=9𝑘=−̂𝚥×̂𝚤,\n̂ȷ×9𝑘=̂𝚤=−9𝑘×̂𝚥,\n9𝑘×̂𝚤= ̂ȷ=−̂𝚤×9𝑘"
+    },
+    {
+      "page": 56,
+      "text": "VectorProduct\n´CrossProduct\n⃗𝑐\t=\n̂𝚤 ̂𝚥 +𝑘\n𝑎! 𝑎\" 𝑎#\n𝑏! 𝑏\" 𝑏#\n=̂𝚤\n𝑎\" 𝑎#\n𝑏\" 𝑏# +̂𝚥𝑎# 𝑎!𝑏# 𝑏! ++𝑘𝑎! 𝑎\"𝑏! 𝑏\"\n=𝑎𝑦𝑏𝑧−𝑎#𝑏\"̂𝚤+𝑎𝑧𝑏𝑥−𝑎!𝑏#̂𝚥+(𝑎𝑥𝑏𝑦\n−𝑎\"𝑏!)+𝑘\nArea=𝑐=𝑎𝑏𝑠𝑖𝑛𝜃\n´*TripleProducts\n𝑉𝑜𝑙=|⃗𝐴·𝐵×⃗𝐶|=|𝐵·⃗𝐶×⃗𝐴|\n=|⃗𝐶·⃗𝐴×𝐵|\n𝜃\n⃗𝑎\n𝑏"
+    },
+    {
+      "page": 57,
+      "text": "Cross Products\n´Tips\n´Arrange vectors tail-to-tail: you must shift \nthe vectors in the tail-to-tail arrangement\n(ormovethemtothesameorigininx-y-z\ncoordinatesystem) \n´TwistyourrighthandtoapplytheRight-\nHandRule"
+    },
+    {
+      "page": 58,
+      "text": "Problem\nIf⃗𝑎=3̂𝚤−4̂𝚥and𝑏=−2̂𝚤+3-𝑘,whatis⃗𝑐=⃗𝑎×𝑏?\nSOLUTION:\n⃗𝑎×𝑏=𝑎𝑦𝑏𝑧−𝑎\"𝑏!̂𝚤+𝑎𝑧𝑏𝑥−𝑎#𝑏\"̂𝚥+(𝑎#𝑏!−𝑎!𝑏#)*𝑘\nkˆ8jˆ9iˆ12\n)kˆ3iˆ2(x)jˆ4iˆ3(c\n---=\n+--=\n/𝒄⊥2𝒂𝒂𝒏𝒅/𝒄⊥6𝒃;\nAcrossproductgivesaperpendicularvector;\nOravectorperpendiculartotheplaneformedby\n⃗𝑎𝑎𝑛𝑑𝑏"
+    },
+    {
+      "page": 59,
+      "text": "cos∅=−cos(∅+20°)\nProblem"
+    },
+    {
+      "page": 60,
+      "text": "VectorCalculationSummary\n´Additionandsubtraction:\n⃗𝑐=⃗𝑎+𝑏=𝑏+⃗𝑎and⃗𝑑=⃗𝑎-𝑏=⃗𝑎+(-𝑏)\n𝑐!=𝑎!+𝑏!,𝑐\"=𝑎\"+𝑏\",𝑐#=𝑎#+𝑏#\n´Dotproduct(Scalar)\n𝑐=⃗𝑎·b=𝑎𝑏𝑐𝑜𝑠𝜃=𝑎!𝑏!+𝑎\"𝑏\"+𝑎#𝑏#\n̂𝚤·̂𝚤=̂𝚥·̂𝚥=+𝑘·+𝑘=1\n̂𝚤·̂𝚥=̂𝚥·+𝑘=+𝑘·̂𝚤=0\n´Vectorproduct (RHRàdirection)\n⃗𝑐=⃗𝑎×𝑏=𝑎𝑦𝑏𝑧−𝑎#𝑏\"̂𝚤+𝑎𝑧𝑏𝑥−𝑎!𝑏#̂𝚥+(𝑎𝑥𝑏𝑦−𝑎\"𝑏!)+𝑘\n̂𝚤×̂𝚤=̂𝚥×̂𝚥=+𝑘×+𝑘=0\n̂𝚤×̂𝚥=+𝑘=−̂𝚥×̂𝚤,̂ȷ×+𝑘=̂𝚤=−+𝑘×̂𝚥,+𝑘×̂𝚤= ̂ȷ=−̂𝚤×+𝑘\n𝑐=𝑎𝑏𝑠𝑖𝑛𝜃=𝑐!$+𝑐\"$+𝑐#$\n𝑐!=𝑎𝑦𝑏𝑧−𝑎#𝑏\",𝑐\"=𝑎𝑧𝑏𝑥−𝑎!𝑏#, 𝑐#=𝑎𝑥𝑏𝑦−𝑎\"𝑏!\nDouble\nCheck!\n"
+    },
+    {
+      "page": 61,
+      "text": "*AdditionalInformation\n´Youcanstudyit,ifyouareinterestedinit."
+    },
+    {
+      "page": 62,
+      "text": ""
+    },
+    {
+      "page": 63,
+      "text": "Tryby\nyourselves!"
+    },
+    {
+      "page": 64,
+      "text": "Gradient(梯度),Divergence\n(散度)&Curl(旋度)\n"
+    }
+  ]
+}

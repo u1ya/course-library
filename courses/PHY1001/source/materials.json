@@ -1,0 +1,816 @@
+[
+  {
+    "id": "657640-12450265",
+    "name": "Chapter 01.pdf",
+    "category": "lectures",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-657640-dt-content-rid-12450265_1/xid-12450265_1",
+    "path": "materials/lectures/Chapter-01.pdf",
+    "status": "parsed",
+    "pages": 64,
+    "parsed": "parsed/Chapter-01.json",
+    "sha256": "5581a310c725833430cfc55ef2d63ab1c1ebdf72a81103a4909f779324d8e9dd"
+  },
+  {
+    "id": "662072-12450264",
+    "name": "Chapter 02.pdf",
+    "category": "lectures",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-662072-dt-content-rid-12450264_1/xid-12450264_1",
+    "path": "materials/lectures/Chapter-02.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "662073-12472264",
+    "name": "Chapter 03.pdf",
+    "category": "lectures",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-662073-dt-content-rid-12472264_1/xid-12472264_1",
+    "path": "materials/lectures/Chapter-03.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "666117-12472263",
+    "name": "Chapter 04.pdf",
+    "category": "lectures",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-666117-dt-content-rid-12472263_1/xid-12472263_1",
+    "path": "materials/lectures/Chapter-04.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "668491-12503456",
+    "name": "Chapter 05.pdf",
+    "category": "lectures",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-668491-dt-content-rid-12503456_1/xid-12503456_1",
+    "path": "materials/lectures/Chapter-05.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "668989-12510679",
+    "name": "Chapter 06.pdf",
+    "category": "lectures",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-668989-dt-content-rid-12510679_1/xid-12510679_1",
+    "path": "materials/lectures/Chapter-06.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "670368-12582579",
+    "name": "Chapter 07.pdf",
+    "category": "lectures",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-670368-dt-content-rid-12582579_1/xid-12582579_1",
+    "path": "materials/lectures/Chapter-07.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "671954-12582577",
+    "name": "Chapter 08.pdf",
+    "category": "lectures",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-671954-dt-content-rid-12582577_1/xid-12582577_1",
+    "path": "materials/lectures/Chapter-08.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "674261-12794685",
+    "name": "Chapter 09.pdf",
+    "category": "lectures",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-674261-dt-content-rid-12794685_1/xid-12794685_1",
+    "path": "materials/lectures/Chapter-09.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "677148-12772628",
+    "name": "Chapter 10.pdf",
+    "category": "lectures",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677148-dt-content-rid-12772628_1/xid-12772628_1",
+    "path": "materials/lectures/Chapter-10.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "680889-12922279",
+    "name": "Chapter 11.pdf",
+    "category": "lectures",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-680889-dt-content-rid-12922279_1/xid-12922279_1",
+    "path": "materials/lectures/Chapter-11.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "682218-12969815",
+    "name": "Chapter 12.pdf",
+    "category": "lectures",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-682218-dt-content-rid-12969815_1/xid-12969815_1",
+    "path": "materials/lectures/Chapter-12.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "682225-12969841",
+    "name": "Chapter 13.pdf",
+    "category": "lectures",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-682225-dt-content-rid-12969841_1/xid-12969841_1",
+    "path": "materials/lectures/Chapter-13.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "682227-12969847",
+    "name": "Chapter 14.pdf",
+    "category": "lectures",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-682227-dt-content-rid-12969847_1/xid-12969847_1",
+    "path": "materials/lectures/Chapter-14.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "682228-12969878",
+    "name": "Chapter 15.pdf",
+    "category": "lectures",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-682228-dt-content-rid-12969878_1/xid-12969878_1",
+    "path": "materials/lectures/Chapter-15.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "682229-12969886",
+    "name": "Chapter 16.pdf",
+    "category": "lectures",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-682229-dt-content-rid-12969886_1/xid-12969886_1",
+    "path": "materials/lectures/Chapter-16.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "660279-12443606",
+    "name": "HW 01.pdf",
+    "category": "homework",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-660279-dt-content-rid-12443606_1/xid-12443606_1",
+    "path": "materials/homework/HW-01.pdf",
+    "status": "parsed",
+    "pages": 1,
+    "parsed": "parsed/HW-01.json",
+    "sha256": "2edc578d9ae1574f76d726734cf5f974103ade10c89ba28398ce7acf0d941ddb"
+  },
+  {
+    "id": "660279-12510602",
+    "name": "HW 01 Solution.pdf",
+    "category": "solutions",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-660279-dt-content-rid-12510602_1/xid-12510602_1",
+    "path": "materials/homework/HW-01-Solution.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "665087-12465740",
+    "name": "HW 02.pdf",
+    "category": "homework",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-665087-dt-content-rid-12465740_1/xid-12465740_1",
+    "path": "materials/homework/HW-02.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "665087-12617847",
+    "name": "HW 02 Solution.pdf",
+    "category": "solutions",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-665087-dt-content-rid-12617847_1/xid-12617847_1",
+    "path": "materials/homework/HW-02-Solution.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "668969-12510495",
+    "name": "HW 03.pdf",
+    "category": "homework",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-668969-dt-content-rid-12510495_1/xid-12510495_1",
+    "path": "materials/homework/HW-03.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "668969-12699529",
+    "name": "HW 03 Solution.pdf",
+    "category": "solutions",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-668969-dt-content-rid-12699529_1/xid-12699529_1",
+    "path": "materials/homework/HW-03-Solution.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "672707-12617846",
+    "name": "HW 04.pdf",
+    "category": "homework",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-672707-dt-content-rid-12617846_1/xid-12617846_1",
+    "path": "materials/homework/HW-04.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "672707-12783200",
+    "name": "HW 04 Solution.pdf",
+    "category": "solutions",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-672707-dt-content-rid-12783200_1/xid-12783200_1",
+    "path": "materials/homework/HW-04-Solution.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "674985-12699528",
+    "name": "HW 05.pdf",
+    "category": "homework",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-674985-dt-content-rid-12699528_1/xid-12699528_1",
+    "path": "materials/homework/HW-05.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "674985-12905240",
+    "name": "HW 05 Solution.pdf",
+    "category": "solutions",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-674985-dt-content-rid-12905240_1/xid-12905240_1",
+    "path": "materials/homework/HW-05-Solution.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "677553-12783308",
+    "name": "HW 06.pdf",
+    "category": "homework",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677553-dt-content-rid-12783308_1/xid-12783308_1",
+    "path": "materials/homework/HW-06.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "677553-13281557",
+    "name": "HW 06 Solution.pdf",
+    "category": "solutions",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677553-dt-content-rid-13281557_1/xid-13281557_1",
+    "path": "materials/homework/HW-06-Solution.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "677691-12788041",
+    "name": "HW 07.pdf",
+    "category": "homework",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677691-dt-content-rid-12788041_1/xid-12788041_1",
+    "path": "materials/homework/HW-07.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "677691-13281558",
+    "name": "HW 07 Solution.pdf",
+    "category": "solutions",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677691-dt-content-rid-13281558_1/xid-13281558_1",
+    "path": "materials/homework/HW-07-Solution.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "677696-12788074",
+    "name": "HW 08.pdf",
+    "category": "homework",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677696-dt-content-rid-12788074_1/xid-12788074_1",
+    "path": "materials/homework/HW-08.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "677696-13281565",
+    "name": "HW 08 Solution.pdf",
+    "category": "solutions",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677696-dt-content-rid-13281565_1/xid-13281565_1",
+    "path": "materials/homework/HW-08-Solution.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "677698-12788087",
+    "name": "HW 09.pdf",
+    "category": "homework",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677698-dt-content-rid-12788087_1/xid-12788087_1",
+    "path": "materials/homework/HW-09.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "677698-13281604",
+    "name": "HW 09 Solution.pdf",
+    "category": "solutions",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677698-dt-content-rid-13281604_1/xid-13281604_1",
+    "path": "materials/homework/HW-09-Solution.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "677704-12788203",
+    "name": "HW 10.pdf",
+    "category": "homework",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677704-dt-content-rid-12788203_1/xid-12788203_1",
+    "path": "materials/homework/HW-10.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "677704-13339238",
+    "name": "HW 10 Solution.pdf",
+    "category": "solutions",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677704-dt-content-rid-13339238_1/xid-13339238_1",
+    "path": "materials/homework/HW-10-Solution.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "677705-12788212",
+    "name": "HW 11.pdf",
+    "category": "homework",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677705-dt-content-rid-12788212_1/xid-12788212_1",
+    "path": "materials/homework/HW-11.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "677705-13432824",
+    "name": "HW 11 Solution.pdf",
+    "category": "solutions",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677705-dt-content-rid-13432824_1/xid-13432824_1",
+    "path": "materials/homework/HW-11-Solution.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "677708-12788236",
+    "name": "HW 12.pdf",
+    "category": "homework",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677708-dt-content-rid-12788236_1/xid-12788236_1",
+    "path": "materials/homework/HW-12.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "677708-13532474",
+    "name": "HW 12 Solution.pdf",
+    "category": "solutions",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677708-dt-content-rid-13532474_1/xid-13532474_1",
+    "path": "materials/homework/HW-12-Solution.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "675459-12711664",
+    "name": "PHY1001_midterm_2025.pdf",
+    "category": "exams",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-675459-dt-content-rid-12711664_1/xid-12711664_1",
+    "path": "materials/exams/PHY1001_midterm_2025.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "675459-12711665",
+    "name": "PHY1001_Midterm_2510.pdf",
+    "category": "exams",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-675459-dt-content-rid-12711665_1/xid-12711665_1",
+    "path": "materials/exams/PHY1001_Midterm_2510.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "675459-12711666",
+    "name": "PHY1001_Midterm_2520_solutions and grading guideline.pdf",
+    "category": "exams",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-675459-dt-content-rid-12711666_1/xid-12711666_1",
+    "path": "materials/exams/PHY1001_Midterm_2520_solutions and grading guideline.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "675459-12711667",
+    "name": "PHY1001_Midterm_2520.pdf",
+    "category": "exams",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-675459-dt-content-rid-12711667_1/xid-12711667_1",
+    "path": "materials/exams/PHY1001_Midterm_2520.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "675459-12768940",
+    "name": "2025_PHY1001_midterm_Solution Guide.pdf",
+    "category": "exams",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-675459-dt-content-rid-12768940_1/xid-12768940_1",
+    "path": "materials/exams/2025_PHY1001_midterm_Solution Guide.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "675459-12768947",
+    "name": "PHY1001_Midterm_2510_Solution_final.pdf",
+    "category": "exams",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-675459-dt-content-rid-12768947_1/xid-12768947_1",
+    "path": "materials/exams/PHY1001_Midterm_2510_Solution_final.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "675461-12711674",
+    "name": "PHY1001_Final_2520_Solution and grading guideline..pdf",
+    "category": "exams",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-675461-dt-content-rid-12711674_1/xid-12711674_1",
+    "path": "materials/exams/PHY1001_Final_2520_Solution and grading guideline..pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "675461-12711675",
+    "name": "PHY1001_Final_2520.pdf",
+    "category": "exams",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-675461-dt-content-rid-12711675_1/xid-12711675_1",
+    "path": "materials/exams/PHY1001_Final_2520.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "675461-12711720",
+    "name": "PHY1001_Final_2025_Solutions_Guidelines.pdf",
+    "category": "exams",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-675461-dt-content-rid-12711720_1/xid-12711720_1",
+    "path": "materials/exams/PHY1001_Final_2025_Solutions_Guidelines.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "675461-12711726",
+    "name": "PHY1001_Final_2025.pdf",
+    "category": "exams",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-675461-dt-content-rid-12711726_1/xid-12711726_1",
+    "path": "materials/exams/PHY1001_Final_2025.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "687456-13164524",
+    "name": "PHY1001_Midterm_2610-V02.pdf",
+    "category": "exams",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-687456-dt-content-rid-13164524_1/xid-13164524_1",
+    "path": "materials/exams/PHY1001_Midterm_2610-V02.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "687456-13164525",
+    "name": "2610PHY1001 Midterm Exam A_Solution.pdf",
+    "category": "exams",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-687456-dt-content-rid-13164525_1/xid-13164525_1",
+    "path": "materials/exams/2610PHY1001 Midterm Exam A_Solution.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "687456-13165298",
+    "name": "2610PHY1001 Midterm Exam B_Solution.pdf",
+    "category": "exams",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-687456-dt-content-rid-13165298_1/xid-13165298_1",
+    "path": "materials/exams/2610PHY1001 Midterm Exam B_Solution.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "657642-12439280",
+    "name": "Introduction",
+    "category": "information",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-657642-dt-content-rid-12439280_1/xid-12439280_1",
+    "path": "materials/Introduction.pdf",
+    "status": "link-only"
+  },
+  {
+    "id": "657449-12438868",
+    "name": "TA Intro_PHY1001 Mechanics.pptx",
+    "category": "information",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-657449-dt-content-rid-12438868_1/xid-12438868_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "657449-12475439",
+    "name": "TA(USTF)Responsibilities_26_PHY1001.xlsx",
+    "category": "information",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-657449-dt-content-rid-12475439_1/xid-12475439_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "668491-12534805",
+    "name": "The Crash at Crush | A Short Documentary | Fascinating Horror.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-668491-dt-content-rid-12534805_1/xid-12534805_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "680889-12980154",
+    "name": "gyroscope-precession-bilingual.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-680889-dt-content-rid-12980154_1/xid-12980154_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677698-13281605",
+    "name": "HW09_P01_Gravity_in_three_dimensions.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677698-dt-content-rid-13281605_1/xid-13281605_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677698-13281606",
+    "name": "HW09_P02_Escape_speeds.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677698-dt-content-rid-13281606_1/xid-13281606_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677698-13281607",
+    "name": "HW09_P03_Jumping_off_an_asteroid.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677698-dt-content-rid-13281607_1/xid-13281607_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677698-13281608",
+    "name": "HW09_P04_Reconciling_two_potential_energies.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677698-dt-content-rid-13281608_1/xid-13281608_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677698-13281609",
+    "name": "HW09_P05_Your_weight_on_Everest.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677698-dt-content-rid-13281609_1/xid-13281609_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677698-13281610",
+    "name": "HW09_P06_On_the_planet_Mongo.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677698-dt-content-rid-13281610_1/xid-13281610_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677698-13281611",
+    "name": "HW09_P07_A_binary_star_with_equal_masses.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677698-dt-content-rid-13281611_1/xid-13281611_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677698-13281612",
+    "name": "HW09_P08_A_black_hole_the_size_of_a_proton.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677698-dt-content-rid-13281612_1/xid-13281612_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677698-13281613",
+    "name": "HW09_P09_Using_Keplers_third_law.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677698-dt-content-rid-13281613_1/xid-13281613_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677698-13281614",
+    "name": "HW09_P10_A_rod_and_a_sphere.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677698-dt-content-rid-13281614_1/xid-13281614_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677698-13281615",
+    "name": "HW09_P11_Three_stars_in_a_triangle.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677698-dt-content-rid-13281615_1/xid-13281615_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677698-13281616",
+    "name": "HW09_P12_A_flight_plan_to_Mars.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677698-dt-content-rid-13281616_1/xid-13281616_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677698-13281617",
+    "name": "HW09_P13_A_comet_at_perihelion_and_aphelion.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677698-dt-content-rid-13281617_1/xid-13281617_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677704-13339226",
+    "name": "HW10_P01_A_block_between_two_springs.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677704-dt-content-rid-13339226_1/xid-13339226_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677704-13339227",
+    "name": "HW10_P02_Two_springs_in_a_line.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677704-dt-content-rid-13339227_1/xid-13339227_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677704-13339228",
+    "name": "HW10_P03_A_pendulum_with_a_spring.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677704-dt-content-rid-13339228_1/xid-13339228_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677704-13339229",
+    "name": "HW10_P04_A_pendulum_made_of_a_disk_on_a_rod.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677704-dt-content-rid-13339229_1/xid-13339229_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677704-13339230",
+    "name": "HW10_P05_A_square_of_sticks_hung_by_a_corner.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677704-dt-content-rid-13339230_1/xid-13339230_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677704-13339231",
+    "name": "HW10_P06_A_disk_on_a_twisting_fiber.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677704-dt-content-rid-13339231_1/xid-13339231_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677704-13339234",
+    "name": "HW10_P07_A_pendulum_at_a_large_amplitude.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677704-dt-content-rid-13339234_1/xid-13339234_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677704-13339235",
+    "name": "HW10_P08_Reduced_mass_and_the_HCl_molecule.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677704-dt-content-rid-13339235_1/xid-13339235_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677704-13339236",
+    "name": "HW10_P09_Damped_oscillation.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677704-dt-content-rid-13339236_1/xid-13339236_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677704-13339237",
+    "name": "HW10_P10_A_driven_damped_oscillator.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677704-dt-content-rid-13339237_1/xid-13339237_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677705-13432825",
+    "name": "HW11_P01_Reading_a_wave_function.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677705-dt-content-rid-13432825_1/xid-13432825_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677705-13432826",
+    "name": "HW11_P02_Checking_the_wave_equation.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677705-dt-content-rid-13432826_1/xid-13432826_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677705-13432827",
+    "name": "HW11_P03_Adding_two_waves.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677705-dt-content-rid-13432827_1/xid-13432827_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677705-13432828",
+    "name": "HW11_P04_Wave_speed_and_particle_speed.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677705-dt-content-rid-13432828_1/xid-13432828_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677705-13432829",
+    "name": "HW11_P05_A_wave_on_three_strings.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677705-dt-content-rid-13432829_1/xid-13432829_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677705-13432830",
+    "name": "HW11_P06_The_power_of_a_wave_on_a_wire.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677705-dt-content-rid-13432830_1/xid-13432830_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677705-13432831",
+    "name": "HW11_P07_Standing_waves_on_a_string_with_a_weight.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677705-dt-content-rid-13432831_1/xid-13432831_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677705-13432835",
+    "name": "HW11_P08_A_wave_that_dissipates.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677705-dt-content-rid-13432835_1/xid-13432835_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677705-13432838",
+    "name": "HW11_P09_A_standing_wave.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677705-dt-content-rid-13432838_1/xid-13432838_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677705-13432839",
+    "name": "HW11_P10_Waves_of_arbitrary_shape.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677705-dt-content-rid-13432839_1/xid-13432839_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677708-13532475",
+    "name": "HW12_P01_The_speed_of_sound_in_a_liquid_and_a_metal.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677708-dt-content-rid-13532475_1/xid-13532475_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677708-13532476",
+    "name": "HW12_P02_Standing_sound_waves_in_a_pipe.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677708-dt-content-rid-13532476_1/xid-13532476_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677708-13532477",
+    "name": "HW12_P03_Two_loudspeakers_on_a_line.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677708-dt-content-rid-13532477_1/xid-13532477_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677708-13532478",
+    "name": "HW12_P04_The_faintest_sound.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677708-dt-content-rid-13532478_1/xid-13532478_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677708-13532479",
+    "name": "HW12_P05_The_wavelength_of_a_moving_siren.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677708-dt-content-rid-13532479_1/xid-13532479_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677708-13532480",
+    "name": "HW12_P06_A_song_on_Dune.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677708-dt-content-rid-13532480_1/xid-13532480_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677708-13532481",
+    "name": "HW12_P07_Moving_source_and_moving_listener.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677708-dt-content-rid-13532481_1/xid-13532481_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677708-13532482",
+    "name": "HW12_P08_Beats_from_two_train_whistles.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677708-dt-content-rid-13532482_1/xid-13532482_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677708-13532483",
+    "name": "HW12_P09_Sonar_between_two_submarines.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677708-dt-content-rid-13532483_1/xid-13532483_1",
+    "path": null,
+    "status": "link-only"
+  },
+  {
+    "id": "677708-13532484",
+    "name": "HW12_P10_The_sonic_boom_of_a_jet.mp4",
+    "category": "videos",
+    "url": "https://bb.cuhk.edu.cn/bbcswebdav/pid-677708-dt-content-rid-13532484_1/xid-13532484_1",
+    "path": null,
+    "status": "link-only"
+  }
+]
