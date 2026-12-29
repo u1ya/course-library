@@ -2,6 +2,7 @@
 from pathlib import Path
 import json, html, shutil, re
 from curriculum import chapters, strategies, mocks
+from homework_guides import homework_guides
 from catalog import ROOT
 
 E=html.escape
@@ -49,12 +50,21 @@ for category,label in labels.items():
         status=f'Разобран · {r["pages"]} стр.' if r['status']=='parsed' else 'Blackboard · нужен вход'
         cat+=f'<div><a href="{E(link)}">{E(r["name"])}</a><span>{status}</span>'
         if r.get('parsed'):cat+=f'<a class="text-link" href="../{r["parsed"]}">JSON по страницам</a>'
+        if r['path']=='materials/homework/HW-01.pdf':cat+='<a class="text-link" href="#hw-01">Разбор 10 задач →</a>'
         cat+='</div>'
     cat+='</div></section>'
 
+homework_html=''
+for guide in homework_guides:
+    homework_html+=f'<article class="view chapter" id="{guide["id"]}" hidden><p class="eyebrow">COURSE HOMEWORK / CHAPTERS 01–03</p><h1>{E(guide["title"])}</h1><p class="lead">От исходной задачи к понятному решению.</p><aside class="source-status"><strong>Источник и статус</strong><p>{E(guide["note"])}</p></aside><div class="actions"><a class="button secondary" href="../{guide["source"]}">Оригинальное задание ↗</a><a class="button secondary" href="../notes/PHY1001-HW01-Guide.md">Разбор Markdown ↓</a><a class="button secondary" href="../notes/PHY1001-HW01-Guide.pdf">Разбор PDF ↓</a></div>'
+    for p in guide['problems']:
+        links=', '.join(f'<a href="#ch-{n}">{n:02}</a>' for n in p['chapters'])
+        homework_html+=f'<section class="theory" id="{guide["id"]}-p{p["n"]}"><p class="section-label">HW01 · ЗАДАЧА {p["n"]:02} · ИСХОДНИК P. 1</p><h2>{E(p["title"])}</h2><p>{E(p["q"])}</p><p class="muted">Повторить теорию: {links}</p><details class="concept"><summary>Открыть пошаговое решение</summary><ol>'+''.join('<li>'+E(step)+'</li>' for step in p['steps'])+f'</ol><aside class="trap"><strong>Главная идея</strong><p>{E(p["takeaway"])}</p></aside></details></section>'
+    homework_html+='<nav class="chapter-nav"><a href="#materials">← Каталог материалов</a><a href="#exam">Подготовка к экзаменам →</a></nav></article>'
+
 template=(ROOT/'source/shell.html').read_text(encoding='utf8')
 replacements={'NAV':nav,'CARDS':cards,'CHAPTERS':''.join(chapter_html(ch) for ch in chapters),
- 'STRATEGY':strategy,'MOCKS':mock_html,'CATALOG':cat,'COUNT':str(len(materials)),
+ 'STRATEGY':strategy,'MOCKS':mock_html,'HOMEWORK':homework_html,'CATALOG':cat,'COUNT':str(len(materials)),
  'PARSED':str(sum(x['status']=='parsed' for x in materials)),
  'FLASHCARDS':json.dumps([dict(ch=ch['n'],**q) for ch in chapters for q in ch['checks']],ensure_ascii=False).replace('</','<\\/')}
 for key,value in replacements.items():template=template.replace('{{'+key+'}}',value)
@@ -63,7 +73,7 @@ for name in ['style.css','app.js']:shutil.copyfile(ROOT/'source'/name,ROOT/'site
 
 md=['# PHY1001 Mechanics — учебное пособие','Русские объяснения, English terms. Авторский материал по программе Lecture 1, p. 10.',
  '## Статус источников','Полностью извлечены Chapter 01 и HW01. Другие файлы пока представлены ссылками. Объяснения глав 2–16 составлены по программе, а не по полному тексту слайдов.',
- 'Midterm: главы 1–10, предварительно (Lecture 1, p. 8: to be confirmed). Final: весь курс с акцентом на 10–16. Проверь более поздние объявления. Все упражнения и варианты здесь авторские.',
+ 'Midterm: главы 1–10, предварительно (Lecture 1, p. 8: to be confirmed). Final: весь курс с акцентом на 10–16. Проверь более поздние объявления. Упражнения по главам и варианты авторские; разбор HW01 основан на сохранённом задании курса.',
  '## Метод решения']
 for a,b in strategies:md+=['### '+a,b]
 for ch in chapters:
@@ -74,10 +84,18 @@ for ch in chapters:
     for i,p in enumerate(ch['problems']):md +=[f'**{ch["n"]}.{i+1}.** '+p['q'],'Подсказка: '+p['hint'],'Решение: '+p['solution']]
     md+=['### Самопроверка']
     for q in ch['checks']:md +=['**'+q['q']+'**',q['a']]
+hw_md=[]
+for guide in homework_guides:
+    section=['# '+guide['title'],guide['note'],'Исходник: '+guide['source']+', p. '+str(guide['source_page'])+'.']
+    for p in guide['problems']:
+        section+=['## '+str(p['n'])+'. '+p['title'],p['q']]+[f'{i+1}. {step}' for i,step in enumerate(p['steps'])]+['**Главная идея:** '+p['takeaway']]
+    hw_md+=section
+    (ROOT/'notes/PHY1001-HW01-Guide.md').write_text('\n\n'.join(section),encoding='utf8')
+md+=['## Разбор сохранённых домашних заданий']+hw_md
 md+=['## Авторские тренировочные варианты']
 for exam in mocks:
     md+=['### '+exam['title'],exam['note']]
     for i,p in enumerate(exam['problems']):md+=[f'**{i+1}.** '+p['q'],'Решение: '+p['solution']]
 (ROOT/'notes/PHY1001-Study-Guide.md').write_text('\n\n'.join(md),encoding='utf8')
-(ROOT/'source/course-data.json').write_text(json.dumps(dict(chapters=chapters,strategies=strategies,mocks=mocks),ensure_ascii=False,indent=2),encoding='utf8')
+(ROOT/'source/course-data.json').write_text(json.dumps(dict(chapters=chapters,strategies=strategies,mocks=mocks,homework_guides=homework_guides),ensure_ascii=False,indent=2),encoding='utf8')
 print('Built:',len(chapters),'chapters,',sum(len(ch['sections']) for ch in chapters),'theory blocks,',sum(len(ch['problems']) for ch in chapters),'problems.')

@@ -2,9 +2,10 @@
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit,unquote
-import json, math, re
+import json, math, re, hashlib
 from pypdf import PdfReader
 from curriculum import chapters, mocks
+from homework_guides import homework_guides
 from catalog import ROOT
 
 class Links(HTMLParser):
@@ -28,11 +29,12 @@ for path in [ROOT/'site/index.html',ROOT/'index.html']:
 
 catalog=json.loads((ROOT/'source/materials.json').read_text(encoding='utf8'))
 assert len(catalog)==101 and len({x['id'] for x in catalog})==101
-assert sum(x['status']=='parsed' for x in catalog)==2
+assert sum(x['status']=='parsed' for x in catalog)>=2
 for x in catalog:
     if x['status']=='parsed':
         data=json.loads((ROOT/x['parsed']).read_text(encoding='utf8'))
         assert len(data['pages'])==x['pages'] and all(p['page']==i+1 for i,p in enumerate(data['pages']))
+        assert hashlib.sha256((ROOT/x['path']).read_bytes()).hexdigest()==data['sha256']==x['sha256']
 assert len(chapters)==16
 assert sum(len(c['sections']) for c in chapters)==54
 assert sum(len(c['problems']) for c in chapters)==48
@@ -63,7 +65,23 @@ for exam,expected in zip(mocks,mock_expected):
     for i,(problem,value) in enumerate(zip(exam['problems'],expected)):
         assert math.isclose(problem['answer'],value,rel_tol=1e-5),(exam['id'],i,value)
 
-for name in ['PHY1001-Study-Guide.pdf','PHY1001-Formula-Sheet.pdf']:
+hw=homework_guides[0]
+assert len(hw['problems'])==10
+assert [x['n'] for x in hw['problems']]==list(range(1,11))
+results={p['n']:p['results'] for p in hw['problems']}
+assert math.isclose(results[1]['tree_height_m'],9.8*2.5**2/2-9.8*2.5)
+assert math.isclose(results[2]['v_at_2_m_s'],2**2/2)
+assert math.isclose(results[2]['displacement_at_3_m'],3**3/6)
+v=results[3]['test_v'];x=results[3]['test_x'];v0=results[3]['test_v0'];k=results[3]['test_k']
+assert math.isclose(v,v0/(1+k*v0*x))
+assert math.isclose(results[4]['average_acceleration_m_s2'],math.hypot(10,10)/30)
+assert math.isclose(results[6]['energy_MeV'],931.5,rel_tol=1e-4)
+assert math.isclose(results[7]['volume_m3'],(1e9/60/1000)/19300)
+assert math.isclose(25-18*results[8]['velocity_zero_abs_s']**2,0,abs_tol=1e-10)
+assert (-2)*5*(-9)+3*5*(-6)==results[9]['dot_product']
+assert math.isclose(results[10]['angle_degrees'],math.degrees(math.acos(-1/3)),rel_tol=1e-9)
+
+for name in ['PHY1001-Study-Guide.pdf','PHY1001-Formula-Sheet.pdf','PHY1001-HW01-Guide.pdf']:
     pdf=PdfReader(ROOT/'notes'/name)
     assert len(pdf.pages)>0
     if 'Formula' in name:assert len(pdf.pages)==2

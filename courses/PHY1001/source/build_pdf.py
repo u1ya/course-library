@@ -11,6 +11,7 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 from curriculum import chapters, strategies, mocks
+from homework_guides import homework_guides
 from catalog import ROOT
 
 FONTROOT=Path('C:/Windows/Fonts')
@@ -57,7 +58,7 @@ story +=[Spacer(1,55),P('CUHK-SHENZHEN / PHY1001','tag'),P('Механика.\n�
  P('Теория с объяснениями, разобранные примеры, практика и подготовка к midterm и final.'),
  Spacer(1,20),P('16 глав · 54 блока теории · 16 примеров · 48 задач · 32 вопроса','formula'),
  Spacer(1,20),P('English terms · Объяснения на русском\n29 декабря 2026','small'),
- P('Статус источников','h2'),P('Программа подтверждена первой лекцией, p. 10. Полностью извлечены Chapter 01 и HW01. Остальные файлы представлены в каталоге ссылками; их полный текст ещё не обработан. Главы 2-16 здесь - самостоятельное учебное изложение тем программы, а не пересказ всех слайдов. Все упражнения и тренировочные варианты авторские.'),
+ P('Статус источников','h2'),P('Программа подтверждена первой лекцией, p. 10. Полностью извлечены Chapter 01 и HW01. Остальные файлы представлены в каталоге ссылками; их полный текст ещё не обработан. Главы 2-16 здесь - самостоятельное учебное изложение тем программы, а не пересказ всех слайдов. Упражнения по главам и тренировочные варианты авторские; разбор HW01 основан на сохранённом задании курса.'),
  P('Неофициальный студенческий ресурс. Права на оригинальные материалы принадлежат их авторам. Учётные данные и список рассадки не включены.','small'),PageBreak()]
 story += [P('Как пользоваться','h1'),P('Читай объяснение, проговаривай смысл формулы, затем решай задачу без подсказок. После ошибки запиши не только верный ответ, но и причину: неверная модель, проекция, знак, единицы или вычисления.'),
  P('Информация об экзаменах','h2'),P('В Lecture 1, p. 8: midterm - главы 1-10, с оговоркой to be confirmed; final - все главы с акцентом на 10-16. На том же слайде указаны A4 с двух сторон, бумажный словарь и scientific calculator. Перед экзаменом проверь новые объявления и правила конкретного экзамена: этот слайд не подтверждает актуальность всех условий.'),
@@ -84,6 +85,17 @@ for ch in chapters:
     story +=[P('Объясни своими словами','h2')]
     for i,q in enumerate(ch['checks']):story +=[P(f'{ch["n"]}.C{i+1}. '+q['q'])]
 
+def hw_story():
+    result=[]
+    for guide in homework_guides:
+        result +=[P(guide['title'],'h1'),P(guide['note']),P('Источник: '+guide['source']+', p. '+str(guide['source_page'])+'.','small')]
+        for problem in guide['problems']:
+            result +=[P(str(problem['n'])+'. '+problem['title'],'h2'),P(problem['q'])]
+            for i,step in enumerate(problem['steps']):result +=[P(str(i+1)+'. '+step)]
+            result +=[P('Главная идея. '+problem['takeaway'],'trap')]
+    return result
+
+story +=[PageBreak()]+hw_story()
 story +=[PageBreak(),P('Тренировочные варианты','h1'),P('Два варианта содержат 20 новых авторских задач, отличающихся от упражнений глав. Это не копии past papers. Реши с таймером без подсказок, затем сравни ход решения с приложением. Реальные экзамены перечислены в каталоге материалов; их содержание пока не разобрано.')]
 for exam in mocks:
     story +=[P(exam['title'],'h2'),P(str(exam['minutes'])+' минут · 100 баллов. '+exam['note'])]
@@ -110,6 +122,11 @@ doc=GuideDoc(str(out),pagesize=A4,leftMargin=48,rightMargin=48,topMargin=45,bott
  title='PHY1001 Mechanics - Study Guide',author='Course Library',pageCompression=1)
 doc.build(story,onFirstPage=footer,onLaterPages=footer)
 
+hw_pdf=ROOT/'notes/PHY1001-HW01-Guide.pdf'
+hw_doc=GuideDoc(str(hw_pdf),pagesize=A4,leftMargin=48,rightMargin=48,topMargin=45,bottomMargin=55,
+ title='PHY1001 HW01 - teaching solutions',author='Course Library',pageCompression=1)
+hw_doc.build(hw_story(),onFirstPage=footer,onLaterPages=footer)
+
 # Compact two-page reference. All text uses the same checked font fallback as the guide.
 sheet=ROOT/'notes/PHY1001-Formula-Sheet.pdf'
 cv=canvas.Canvas(str(sheet),pagesize=A4,pageCompression=1)
@@ -131,7 +148,7 @@ cv.save()
 import pypdfium2 as pdfium
 preview=ROOT/'source/.test-output'
 preview.mkdir(exist_ok=True)
-for file in [out,sheet]:
+for file in [out,sheet,hw_pdf]:
     pdf=pdfium.PdfDocument(str(file))
     indices=sorted(set([0,1,min(5,len(pdf)-1),len(pdf)//2,len(pdf)-1]))
     for i in indices:pdf[i].render(scale=1.4).to_pil().save(preview/f'{file.stem}-{i+1}.png')
