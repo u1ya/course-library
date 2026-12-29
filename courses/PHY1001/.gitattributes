@@ -1,0 +1,2 @@
+# Keep PDF byte offsets and compressed font streams unchanged on every checkout.
+*.pdf binary
