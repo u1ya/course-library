@@ -20,7 +20,7 @@ function route(){
  $$('header nav a,#chapters a').filter(a=>a.hash===`#${id}`).forEach(a=>a.setAttribute('aria-current','page'));
  $('#sidebar').classList.remove('open');$('#menu').setAttribute('aria-expanded','false');
  if(id.startsWith('ch-')){state.last=Number(id.slice(3));save();}
- document.title=`${active.querySelector('h1')?.textContent||'PHY1001'} · PHY1001`;
+ document.title=`${active.querySelector('h1')?.innerText.replace(/\s+/g,' ')||'PHY1001'} · PHY1001`;
  window.scrollTo({top:0,behavior:'instant'});progress();
 }
 window.addEventListener('hashchange',route);
